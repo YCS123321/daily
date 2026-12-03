@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-03</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-03</span><span>周四</span><span>TOP10</span></div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/Claude-BugHunter">Claude-BugHunter</a></span>
+<div class="reason">提供全面的漏洞挖掘和红队工作技能包，包含大量实用工具和模式，对安全测试人员极具价值。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/superpowers">superpowers</a></span>
+<div class="reason">一个全面的软件开发方法论，通过技能组合和自动化流程提高开发效率，对软件开发者有显著帮助。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/CLI-Anything">CLI-Anything</a></span>
+<div class="reason">集成多种软件的命令行接口，简化跨软件操作，对需要自动化审计流程的审计师非常有用。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/elementalsouls/Claude-BugHunter">Claude-BugHunter</a></span>
+  　<span class="meta">elementalsouls</span></div>
+  <div class="meta"><span class="star">⭐ 33219</span>（今日 +1595） · Python · <span class="tag">ai-security</span><span class="tag">anthropic</span><span class="tag">application-security</span><span class="tag">bug-bounty</span><span class="tag">bugbounty</span><span class="tag">bugcrowd</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2026/05/05 19:22</b> ｜ 最近提交 <b>2026/12/02 15:01</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Claude-BugHunter是一个专门为漏洞挖掘和外部红队工作设计的Claude代码技能包。它包含85个技能、16个斜杠命令和681个公开报告模式，这些模式分布在24个核心漏洞类别中。此外，它还提供了企业身份和基础设施攻击矩阵，以及参与文件夹的脚手架、Burp MCP集成，并在授权的红队和漏洞挖掘活动中进行了实战测试，同时也在公共培训平台上得到了应用（如DVWA、OWASP Juice Shop、Hacker101、testphp.vulnweb.com）。这个项目旨在帮助用户更高效地进行安全测试和漏洞挖掘工作。</p>
+  <h3>怎么设计的</h3>
+  <p>Claude-BugHunter使用Python编写，其核心架构包括技能库、命令解析器、报告模式库和攻击矩阵。技术栈包括Python、Flask、SQLAlchemy等。亮点设计包括：1）技能库的模块化设计，方便用户根据需要添加或删除技能；2）命令解析器的智能识别功能，能够快速响应用户的指令；3）报告模式库的自动化生成功能，能够根据漏洞类型自动生成相应的报告；4）攻击矩阵的动态调整功能，能够根据实际攻击场景进行调整。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的OWASP ZAP或Burp Suite，帮助用户进行安全测试和漏洞挖掘。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Claude-BugHunter可以帮助他们更高效地进行安全审计工作，发现潜在的安全漏洞。它可以作为审计工具的一部分，帮助审计师评估系统的安全性。</p>
+  <span class="plink">▸ <a href="https://github.com/elementalsouls/Claude-BugHunter">github.com/elementalsouls/Claude-BugHunter</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/obra/superpowers">superpowers</a></span>
+  　<span class="meta">obra</span></div>
+  <div class="meta"><span class="star">⭐ 331466</span>（今日 +973） · Shell · <span class="tag">ai</span><span class="tag">brainstorming</span><span class="tag">coding</span><span class="tag">obra</span><span class="tag">sdlc</span><span class="tag">skills</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2025/10/10 03:45</b> ｜ 最近提交 <b>2026/11/28 13:13</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Superpowers是一个面向编码代理的完整软件开发方法论，它基于一组可组合的技能和一些初始指令，确保代理能够使用这些技能。这个项目旨在通过提供一系列工具和框架，帮助开发者更高效地构建软件。它解决的问题包括提高开发效率、减少代码错误、简化开发流程等。典型使用场景包括软件开发、自动化测试、代码生成等。对于审计师来说，Superpowers可以帮助他们更好地理解软件开发过程，评估软件质量，以及进行代码审查。它可以帮助审计师在审计过程中发现潜在的风险点，提高审计效率。</p>
+  <h3>怎么设计的</h3>
+  <p>Superpowers使用Shell语言编写，其技术栈包括多个可组合的技能和工具，如Claude Code、Antigravity、Codex App等。核心架构是一个基于技能的框架，它允许开发者根据需要组合不同的技能来构建应用程序。这个框架的亮点设计在于其高度的可定制性和模块化，使得开发者可以根据具体需求灵活地构建软件。例如，Claude Code是一个代码编辑器，Antigravity是一个代码生成工具，它们都可以与其他工具结合使用，形成一个完整的开发环境。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的软件开发框架，如Maven或Gradle，但更专注于技能的组合和自动化开发流程。</p>
+  <h3>与你的关联</h3>
+  <p>Superpowers与审计师的工作有直接关联，因为它可以帮助审计师理解软件开发过程，评估软件质量，以及进行代码审查。审计师可以使用Superpowers来检查软件开发的合规性，识别潜在的风险点，从而提高审计效率和质量。</p>
+  <span class="plink">▸ <a href="https://github.com/obra/superpowers">github.com/obra/superpowers</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/HKUDS/CLI-Anything">CLI-Anything</a></span>
+  　<span class="meta">HKUDS</span></div>
+  <div class="meta"><span class="star">⭐ 70001</span>（今日 +577） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2026/03/08 21:52</b> ｜ 最近提交 <b>2026/11/20 18:05</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>CLI-Anything是一个开源项目，旨在让所有软件都具备代理原生能力。它通过CLI-Hub这个中心平台，将各种软件的命令行接口（CLI）集成在一起，使得用户可以通过一个统一的界面来访问和管理不同的软件。这个项目解决了在多个软件之间切换和操作时，需要记住不同软件的命令行语法的问题。对于审计师来说，它可以用来简化对多个软件的审计工作，比如在检查财务软件时，可以更方便地执行相关的命令和查询。对于备考公务员的朋友，CLI-Anything可以帮助他们更高效地使用各种学习工具和资源，比如通过命令行快速访问电子书籍、数据库等。典型使用场景包括自动化审计流程、批量处理数据、跨软件操作等。</p>
+  <h3>怎么设计的</h3>
+  <p>CLI-Anything使用Python编写，其核心架构包括CLI-Hub和一系列的插件。CLI-Hub作为中心平台，负责管理和协调各个软件的CLI插件。每个插件对应一个软件的CLI，负责解析和执行该软件的命令。技术栈包括Python、Django等。项目的亮点设计在于其插件化架构，使得扩展性和可定制性非常高。用户可以根据需要开发新的插件来支持更多的软件。此外，CLI-Anything还提供了丰富的API，方便用户进行二次开发。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Windows PowerShell，帮助用户统一管理各种软件的命令行操作。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，CLI-Anything可以简化审计流程，提高工作效率。它可以用来自动化审计脚本，批量处理审计数据，以及跨软件查询信息。对于财务专业背景的审计师，CLI-Anything可以帮助他们更高效地处理财务软件中的数据。对于备考公务员的朋友，CLI-Anything可以作为一个工具，帮助他们更方便地管理学习资源。</p>
+  <span class="plink">▸ <a href="https://github.com/HKUDS/CLI-Anything">github.com/HKUDS/CLI-Anything</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/jingyaogong/minimind">minimind</a></span>
+  　<span class="meta">jingyaogong</span></div>
+  <div class="meta"><span class="star">⭐ 74841</span>（今日 +557） · Python · <span class="tag">artificial-intelligence</span><span class="tag">large-language-model</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2024/07/27 12:34</b> ｜ 最近提交 <b>2026/11/26 16:55</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个开源的深度学习模型训练工具，它允许用户在非常短的时间内（仅需2小时）使用极低的成本（3块钱）训练出一个规模约为64M的超小语言模型MiniMind。这对于没有编程经验的审计师来说，意味着可以不需要复杂的编程知识，就能尝试自己训练一个简单的语言模型，这对于理解人工智能和机器学习的基本概念非常有帮助。在审计工作中，这可能用于分析文本数据，比如审计报告，以识别潜在的异常或模式，提高审计效率。对于备考公务员的朋友来说，这个工具可以帮助他们快速生成和练习写作题目，提高写作能力。</p>
+  <h3>怎么设计的</h3>
+  <p>minimind项目使用Python编写，其核心架构是利用了深度学习技术中的自监督学习，通过大量的无标签文本数据进行训练，从而实现模型的自动学习。项目亮点在于其轻量级的设计，即使是普通个人GPU也能快速完成训练。技术栈包括但不限于TensorFlow或PyTorch等深度学习框架。项目的设计理念是‘大道至简’，即通过简化流程和降低成本，让更多的人能够接触和使用深度学习技术。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的GPT-3，但体积更小，训练成本更低。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个工具可以帮助他们理解如何利用人工智能技术进行数据分析，提高审计效率。对于备考公务员的朋友，它可以作为写作练习的工具，帮助他们提高写作能力。</p>
+  <span class="plink">▸ <a href="https://github.com/jingyaogong/minimind">github.com/jingyaogong/minimind</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/cursor/plugins">Cursor插件</a></span>
+  　<span class="meta">cursor</span></div>
+  <div class="meta"><span class="star">⭐ 21111</span>（今日 +232） · TypeScript</div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2026/01/23 09:57</b> ｜ 最近提交 <b>2026/12/03 08:57</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Cursor插件是一套官方插件，旨在为流行的开发者工具、框架和SaaS产品提供支持。每个插件都是一个独立的目录，位于仓库根目录下，并包含自己的`.cursor-plugin/plugin.json`配置文件。这些插件可以提供技能映射、实践计划、学习回顾等学习工具，支持增量记忆更新、内部团队工作流程、代码审查、发布、本地自动化和验证等功能，以及深入的安全/正确性审计、并行子代理、热核分支审查和可选的合并准备PR流程。对于审计师来说，这些插件可以帮助他们进行代码审查和安全性审计，提高工作效率。</p>
+  <h3>怎么设计的</h3>
+  <p>Cursor插件使用TypeScript编写，采用模块化设计，每个插件都是一个独立的目录，便于管理和维护。插件的核心架构包括插件配置文件、插件逻辑和插件接口。其中，插件配置文件用于定义插件的元数据，插件逻辑实现具体的功能，插件接口提供与Cursor平台交互的接口。Cursor插件的亮点设计包括：模块化设计便于扩展和维护，插件配置文件简化了插件的配置过程，插件接口提供了丰富的API供开发者使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Visual Studio Code插件市场，为开发者提供丰富的插件选择。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Cursor插件可以帮助他们进行代码审查和安全性审计，提高工作效率。例如，`thermos`插件可以进行深入的安全/正确性审计，帮助审计师发现潜在的安全风险。</p>
+  <span class="plink">▸ <a href="https://github.com/cursor/plugins">github.com/cursor/Cursor插件</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/firecrawl/firecrawl">firecrawl</a></span>
+  　<span class="meta">firecrawl</span></div>
+  <div class="meta"><span class="star">⭐ 215470</span>（今日 +839） · TypeScript · <span class="tag">ai</span><span class="tag">ai-agents</span><span class="tag">ai-crawler</span><span class="tag">ai-scraping</span><span class="tag">ai-search</span><span class="tag">crawler</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2024/04/16 05:02</b> ｜ 最近提交 <b>2026/12/02 23:41</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Firecrawl是一个知识基础设施，旨在使您的智能代理更加智能。它将您的代理连接到互联网，以及我们的图书馆Alexandria，其中包含了所有其他内容。对于审计师来说，Firecrawl可以帮助您在审计过程中更有效地收集和分析信息，类似于在审计工作中使用互联网搜索引擎，但更加智能和高效。它可以用于自动化审计流程，例如监控财务数据的变化，检测异常交易，或者分析大量的审计数据。对于备考公务员的朋友，Firecrawl可以作为一个强大的信息收集工具，帮助他们在准备考试时获取和整理各种资料。典型使用场景包括：审计财务报告，监控公司财务状况，分析市场趋势，以及收集公务员考试的相关信息。</p>
+  <h3>怎么设计的</h3>
+  <p>Firecrawl使用TypeScript编写，其技术栈包括Node.js、Express和MongoDB等。核心架构是一个分布式系统，其中智能代理通过API与Firecrawl服务器进行通信。代理可以从互联网上抓取数据，并将其存储在MongoDB数据库中。Firecrawl的亮点设计包括：1）智能代理的自动配置和部署，简化了使用过程；2）强大的数据抓取和解析能力，能够处理各种格式的数据；3）灵活的查询接口，允许用户根据需要定制数据检索方式；4）数据可视化功能，帮助用户更直观地理解数据。这些设计使得Firecrawl成为一个高效、可扩展的知识基础设施。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的搜索引擎，但更专注于知识管理和智能代理的连接。</p>
+  <h3>与你的关联</h3>
+  <p>Firecrawl可以帮助审计师更高效地收集和分析审计数据，提高审计工作的效率和质量。对于审计财务报告、监控公司财务状况、分析市场趋势等方面，Firecrawl都能发挥作用。对于审计师来说，这是一个非常有用的工具。</p>
+  <span class="plink">▸ <a href="https://github.com/firecrawl/firecrawl">github.com/firecrawl/firecrawl</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/nginx/nginx">nginx</a></span>
+  　<span class="meta">nginx</span></div>
+  <div class="meta"><span class="star">⭐ 34255</span>（今日 +132） · C · <span class="tag">content-cache</span><span class="tag">http</span><span class="tag">http2</span><span class="tag">http3</span><span class="tag">https</span><span class="tag">load-balancer</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2015/06/23 18:26</b> ｜ 最近提交 <b>2026/11/27 23:22</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>nginx是一个开源的、高性能的Web服务器、负载均衡器、反向代理、API网关和内容缓存系统。它被广泛应用于各种场景，如网站托管、媒体流、缓存静态文件等。对于审计师来说，nginx可以帮助监控和分析网络流量，确保数据传输的安全性和效率。例如，审计师可以使用nginx来检查网站访问日志，分析用户行为，从而发现潜在的安全风险或异常操作。对于备考公务员的朋友来说，nginx可以作为一个学习资源，帮助他们了解网络架构和服务器配置的基本知识，这在现代办公环境中是非常有用的。典型使用场景包括：搭建个人博客、企业网站、电商平台等，以及构建高可用、高性能的网络服务架构。</p>
+  <h3>怎么设计的</h3>
+  <p>nginx使用C语言编写，具有高性能、稳定性、模块化等特点。其核心架构包括事件驱动模型和异步处理机制，这使得nginx能够处理高并发请求而不会降低性能。nginx的亮点设计包括：事件驱动模型，能够高效处理并发连接；模块化设计，方便扩展功能；负载均衡功能，能够优化资源利用；反向代理功能，提高安全性；缓存功能，减少服务器负载。这些设计使得nginx在处理大量请求时表现出色，并且易于维护和扩展。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Apache服务器，但nginx在性能和效率上更胜一筹。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，nginx可以帮助监控和分析网络流量，确保数据传输的安全性和效率。对于备考公务员的朋友来说，了解nginx有助于理解网络架构和服务器配置，这在现代办公环境中非常有用。</p>
+  <span class="plink">▸ <a href="https://github.com/nginx/nginx">github.com/nginx/nginx</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/openvinotoolkit/openvino">openvino</a></span>
+  　<span class="meta">openvinotoolkit</span></div>
+  <div class="meta"><span class="star">⭐ 13616</span>（今日 +157） · C++ · <span class="tag">ai</span><span class="tag">computer-vision</span><span class="tag">deep-learning</span><span class="tag">deploy-ai</span><span class="tag">diffusion-models</span><span class="tag">generative-ai</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2018/10/15 18:54</b> ｜ 最近提交 <b>2026/12/03 09:20</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenVINO™ 是一款开源工具包，旨在优化和部署人工智能推理。它可以帮助开发者将深度学习模型部署到各种硬件平台上，包括CPU、GPU、FPGA和专用神经网络处理器。对于审计师来说，OpenVINO™ 可以用来优化审计过程中的数据分析和模式识别任务，提高审计效率和准确性。例如，在审计财务报表时，可以使用OpenVINO™ 对大量数据进行快速分析，识别异常模式或潜在风险。对于备考公务员的朋友来说，OpenVINO™ 可以用于处理和分析考试数据，帮助他们更好地理解考试趋势和难点。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenVINO™ 使用C++语言编写，其核心架构包括模型优化、模型转换、模型部署和性能分析等模块。技术栈包括深度学习框架（如TensorFlow、PyTorch等）的集成、硬件加速库（如Intel MKL-DNN）的支持以及跨平台的部署能力。OpenVINO™ 的亮点设计在于其高效的模型优化和硬件加速能力，能够显著提高深度学习模型的推理速度。此外，OpenVINO™ 提供了丰富的API和工具，方便开发者进行模型转换和部署。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的TensorFlow或PyTorch</p>
+  <h3>与你的关联</h3>
+  <p>OpenVINO™ 可以帮助审计师优化审计过程中的数据分析，提高审计效率和准确性。对于财务报表的审计，OpenVINO™ 可以用于识别异常模式和潜在风险。对于备考公务员的朋友，OpenVINO™ 可以用于处理和分析考试数据，帮助他们更好地准备考试。</p>
+  <span class="plink">▸ <a href="https://github.com/openvinotoolkit/openvino">github.com/openvinotoolkit/openvino</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/cathrynlavery/diagram-design">diagram-design</a></span>
+  　<span class="meta">cathrynlavery</span></div>
+  <div class="meta"><span class="star">⭐ 77921</span>（今日 +809） · HTML · <span class="tag">agent-skills</span><span class="tag">claude-code</span><span class="tag">codex</span><span class="tag">data-visualization</span><span class="tag">diagrams</span><span class="tag">drawio</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2026/04/17 02:01</b> ｜ 最近提交 <b>2026/12/02 07:45</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个编辑器工具，专门用于设计图表。它为Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi等平台提供图表设计功能。它支持54种图表类型，并以自包含的HTML + SVG文件形式呈现，无需使用阴影或Mermaid工具。这个项目可以帮助用户快速创建高质量的图表，适用于各种文档、报告和演示文稿。例如，审计师在编写审计报告时，可以使用这个工具来设计流程图或组织结构图，以更直观地展示审计流程和公司组织结构。对于备考公务员的朋友来说，这个工具可以帮助他们制作学习笔记中的图表，提高学习效率。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用HTML技术栈，通过SVG文件实现图表的自包含设计。它不依赖于外部库或工具，如Mermaid，从而减少了复杂性和兼容性问题。核心架构包括图表模板库、图表生成引擎和用户界面。亮点设计包括54种图表类型的支持、自包含的HTML + SVG文件输出以及无需阴影的设计。这些设计使得图表设计过程更加高效和直观。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Visio或Microsoft PowerPoint中的图表工具</p>
+  <h3>与你的关联</h3>
+  <p>审计师可以使用这个工具来设计审计流程图、组织结构图等，帮助审计报告的编写更加直观和清晰。对于备考公务员的朋友，这个工具可以帮助他们制作学习笔记中的图表，提高学习效率。</p>
+  <span class="plink">▸ <a href="https://github.com/cathrynlavery/diagram-design">github.com/cathrynlavery/diagram-design</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/mvanhorn/last30days-skill">last30days-skill</a></span>
+  　<span class="meta">mvanhorn</span></div>
+  <div class="meta"><span class="star">⭐ 79615</span>（今日 +693） · Python · <span class="tag">agent-skills</span><span class="tag">artificial-intelligence</span><span class="tag">automation</span><span class="tag">bot</span><span class="tag">command-line</span><span class="tag">data-science</span></div>
+  <div class="times">
+    抓取 <b>2026/12/03 09:40</b> ｜ 仓库创建 <b>2026/01/24 04:37</b> ｜ 最近提交 <b>2026/12/03 07:03</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个高级的社交搜索引擎，它通过AI代理技能在Reddit、X（可能指Twitter）、YouTube、TikTok、HN（Hacker News）、Polymarket以及超过15个其他来源上对任何主题进行深入研究。对于审计师来说，它可以作为一个强大的信息搜集工具，帮助他们在审计过程中快速找到相关资料和讨论，从而更全面地了解被审计对象的背景和情况。例如，在审计一家公司时，审计师可以使用这个工具来搜索该公司的相关新闻、用户评论、市场分析等，以便更好地评估公司的财务状况和风险。对于备考公务员的朋友来说，这个工具可以帮助他们搜集和整理各种政策、法规、时事新闻等，提高备考效率。典型使用场景包括：审计师在审计过程中搜集证据，公务员考生准备考试时搜集相关资料。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用Python编写，其技术栈包括但不限于自然语言处理、机器学习、网络爬虫等。核心架构是一个AI代理系统，它能够自动地在多个社交平台上搜索信息，并对搜索结果进行筛选和整理。亮点设计包括：1）多源数据整合：能够从多个社交平台和新闻源中搜集信息，提供更全面的数据视角；2）智能筛选：利用AI技术对搜索结果进行筛选，提高信息的相关性和准确性；3）用户友好的界面：提供简洁直观的界面，方便用户快速找到所需信息。这些设计使得last30days-skill成为一个高效、实用的社交搜索引擎。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Google Scholar，专门针对社交媒体和新闻源的信息搜集和整理。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，last30days-skill可以帮助他们快速搜集审计所需的信息，提高审计效率和质量。对于备考公务员的朋友来说，这个工具可以帮助他们搜集和整理考试相关的资料，提高备考效果。虽然审计师和公务员考生可能不会直接使用这个工具，但它们的工作内容与信息搜集和分析紧密相关，因此这个工具对他们有一定的参考价值。</p>
+  <span class="plink">▸ <a href="https://github.com/mvanhorn/last30days-skill">github.com/mvanhorn/last30days-skill</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，Claude-BugHunter、superpowers和CLI-Anything在语言分布和star增长方面表现突出。Claude-BugHunter以Python为主，star增长迅速；superpowers以Shell为主，star增长稳定；CLI-Anything以Python为主，star增长稳定。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
