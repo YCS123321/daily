@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-07</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-07</span><span>周一</span><span>TOP10</span></div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/Strata">Strata</a></span>
+<div class="reason">Strata提供了一键安装的大型AI模型运行环境，支持多种硬件和操作系统，对于需要本地处理和分析数据的审计师和公务员考生非常有用。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/bitcoin">bitcoin</a></span>
+<div class="reason">Bitcoin Core是比特币网络的官方客户端，对于审计比特币交易记录和区块链数据的审计师来说，是一个重要的工具。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/unsloth">unsloth</a></span>
+<div class="reason">unsloth是一个桌面应用程序，允许用户运行和训练多种大型语言模型和扩散模型，对于需要测试和验证模型的审计师和公务员考生非常有用。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/Niko1221/Strata">Strata</a></span>
+  　<span class="meta">Niko1221</span></div>
+  <div class="meta"><span class="star">⭐ 54008</span>（今日 +1170） · C++</div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2026/09/25 00:40</b> ｜ 最近提交 <b>2026/12/06 05:13</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Strata是一个能够在任何消费级硬件上运行大型AI模型的项目。它提供了一个一键安装的解决方案，支持Windows、Linux和Mac操作系统。Strata推理引擎兼容所有Intel、AMD、Nvidia和Apple硬件。这个项目允许用户在自己的计算机上运行强大的AI模型，进行聊天、编码和图像处理等工作，无需依赖远程服务器。对于审计师来说，Strata可以用于本地处理和分析数据，提高工作效率，尤其是在需要处理大量数据时，可以减少对外部服务的依赖，增强数据的安全性。对于备考公务员的朋友，Strata可以帮助他们进行在线模拟测试，提高答题速度和准确性。典型使用场景包括：审计师在审计过程中使用Strata进行数据分析和模式识别，公务员考生使用Strata进行在线模拟考试训练。</p>
+  <h3>怎么设计的</h3>
+  <p>Strata使用C++语言编写，其核心架构包括一个高效的推理引擎和跨平台的安装脚本。技术栈包括但不限于C++、跨平台框架和硬件抽象层。Strata的亮点设计在于其一键安装和跨硬件兼容性，这使得即使是技术新手也能轻松部署和使用。此外，Strata的本地处理能力意味着用户无需担心数据传输的安全性和延迟问题。概述来说，Strata的设计注重易用性和性能，旨在为用户提供一个稳定、高效的AI模型运行环境。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的TensorFlow或PyTorch，Strata为用户提供了一个本地运行的AI模型环境，方便用户进行实验和开发。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Strata可以用于数据分析和模式识别，帮助他们在审计过程中发现异常和潜在问题。对于财务专业背景的审计师，Strata可以用于分析财务数据，识别潜在的财务风险。对于备考公务员的朋友，Strata可以用于模拟考试，帮助他们熟悉考试流程和提高解题速度。</p>
+  <span class="plink">▸ <a href="https://github.com/Niko1221/Strata">github.com/Niko1221/Strata</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/bitcoin/bitcoin">bitcoin</a></span>
+  　<span class="meta">bitcoin</span></div>
+  <div class="meta"><span class="star">⭐ 91717</span>（今日 +276） · C++ · <span class="tag">bitcoin</span><span class="tag">c-plus-plus</span><span class="tag">cryptocurrency</span><span class="tag">cryptography</span><span class="tag">p2p</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2010/12/19 23:16</b> ｜ 最近提交 <b>2026/12/06 20:50</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Bitcoin Core 是一个连接到比特币点对点网络的软件，它能够下载并完全验证区块和交易。对于审计师来说，这个项目可以帮助他们理解比特币网络的运作机制，验证交易的真实性和合法性。它包括一个钱包和可选的图形用户界面，使得审计师可以更直观地查看和分析比特币交易。典型使用场景包括审计比特币交易记录、分析区块链数据以及监控比特币网络的安全性和稳定性。</p>
+  <h3>怎么设计的</h3>
+  <p>Bitcoin Core 使用 C++ 编写，其核心架构包括网络通信模块、区块验证模块、钱包模块和用户界面模块。技术栈包括比特币协议、网络通信协议、加密算法等。其亮点设计包括高度的安全性和稳定性，以及强大的区块验证能力。此外，Bitcoin Core 的开发遵循严格的测试流程，确保软件的稳定性和可靠性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的比特币客户端</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Bitcoin Core 可以帮助他们深入了解比特币网络，验证交易的真实性和合法性，是审计比特币交易的重要工具。</p>
+  <span class="plink">▸ <a href="https://github.com/bitcoin/bitcoin">github.com/bitcoin/bitcoin</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/andrewyng/openworker">openworker</a></span>
+  　<span class="meta">andrewyng</span></div>
+  <div class="meta"><span class="star">⭐ 21400</span>（今日 +427） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2026/07/20 09:52</b> ｜ 最近提交 <b>2026/12/04 14:07</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenWorker是一个桌面应用程序，旨在为日常工作提供便利。它允许用户在已经使用的工具中进行研究、写作、代码审查和执行任务。此外，OpenWorker还提供了一个 Harness SDK，用于构建自己的智能桌面和Web应用程序。这个项目解决了在多个工具之间切换时的工作效率问题，同时也为开发者提供了一个平台来创建自己的智能应用。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenWorker使用Python编写，其技术栈可能包括图形用户界面库、网络请求库和人工智能模型集成。核心架构可能包括一个用户界面，用于展示各种工具和任务，以及一个后端服务，用于处理用户输入和执行任务。亮点设计可能包括跨平台兼容性、用户权限设置和智能代理的灵活配置。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Microsoft Office或Google Workspace，但专注于提高工作效率和集成人工智能功能。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，OpenWorker可以帮助提高日常工作的效率，例如在多个审计工具之间切换时。虽然它不是直接针对审计工作的，但其提高工作效率的特性可能会间接帮助审计师更好地管理他们的工作。</p>
+  <span class="plink">▸ <a href="https://github.com/andrewyng/openworker">github.com/andrewyng/openworker</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/jundot/omlx">oMLX</a></span>
+  　<span class="meta">jundot</span></div>
+  <div class="meta"><span class="star">⭐ 24769</span>（今日 +306） · Python · <span class="tag">apple-silicon</span><span class="tag">inference-server</span><span class="tag">llm</span><span class="tag">macos</span><span class="tag">mlx</span><span class="tag">openai-api</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2026/02/13 22:13</b> ｜ 最近提交 <b>2026/12/07 00:06</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>oMLX是一个为Mac优化的LLM推理服务器，它通过连续批处理和分层键值缓存来提高性能。这个项目旨在解决在Mac上运行大型语言模型时的性能瓶颈，使得审计师和公务员等用户能够更高效地处理复杂的数据分析和文本处理任务。典型使用场景包括审计报告的自动生成、财务数据的智能分析以及公务员考试的资料整理和复习。对于审计师来说，它可以用来快速处理大量的审计数据，提高工作效率；对于公务员考生，它可以辅助进行资料整理和智能搜索，提高备考效率。</p>
+  <h3>怎么设计的</h3>
+  <p>oMLX使用Python编写，针对Apple Silicon进行了优化。其核心架构包括连续批处理和分层KV缓存机制，能够有效管理推理过程中的数据流和缓存。技术栈包括Python、Apple Silicon优化等。亮点设计在于其菜单栏管理方式，用户可以直接从菜单栏进行操作，无需打开单独的应用程序窗口。此外，其分层KV缓存机制能够根据数据使用频率动态调整缓存策略，提高缓存效率。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的TensorFlow Serving</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，oMLX可以帮助处理大量的审计数据，提高工作效率。它可以用于审计报告的自动生成、财务数据的智能分析等。对于公务员考生，它可以辅助进行资料整理和智能搜索，提高备考效率。</p>
+  <span class="plink">▸ <a href="https://github.com/jundot/omlx">github.com/jundot/oMLX</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/jesdga95/basalt">basalt</a></span>
+  　<span class="meta">jesdga95</span></div>
+  <div class="meta"><span class="star">⭐ 3447</span>（今日 +304） · C++</div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2026/10/07 06:17</b> ｜ 最近提交 <b>2026/12/07 09:39</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Basalt是一个本地推理引擎，专为大型语言模型设计，如Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash等。它可以在NVIDIA Blackwell GPU上运行，支持Linux和Windows x64操作系统，以及DGX Spark（GB10, Arm64）。Basalt能够处理不适合VRAM的数据，将其存储在系统RAM中，并可选择在更多GPU上运行。服务器支持OpenAI和Anthropic API。它适用于需要快速、高效处理大型语言模型推理的场景，例如审计师在分析大量文本数据时，可以使用Basalt来加速处理速度，提高工作效率。典型使用场景包括文本分析、自然语言处理、智能问答等。</p>
+  <h3>怎么设计的</h3>
+  <p>Basalt使用C++语言编写，其核心架构包括本地推理引擎和GPU加速模块。技术栈包括NVIDIA CUDA和cuDNN库，用于优化GPU计算性能。Basalt的亮点设计在于其高效的内存管理，能够处理大型模型的数据，同时保持较低的内存占用。此外，Basalt支持多种大型语言模型，并能够通过OpenAI和Anthropic API与其他服务进行交互，提高了其灵活性和可用性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的TensorFlow或PyTorch，为大型语言模型的推理提供高效、可靠的解决方案。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Basalt可以帮助快速处理和分析大量文本数据，提高审计效率。在审计过程中，审计师可能需要分析合同、财务报表等大量文本，Basalt可以加速这一过程，减少人工工作量。同时，Basalt的GPU加速特性可以帮助审计师在处理复杂模型时，提高计算速度，降低成本。</p>
+  <span class="plink">▸ <a href="https://github.com/jesdga95/basalt">github.com/jesdga95/basalt</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/Infisical/infisical">infisical</a></span>
+  　<span class="meta">Infisical</span></div>
+  <div class="meta"><span class="star">⭐ 32606</span>（今日 +702） · TypeScript · <span class="tag">acme</span><span class="tag">agents</span><span class="tag">ai-agents</span><span class="tag">certificate-management</span><span class="tag">devsecops</span><span class="tag">environment-variables</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2022/08/05 21:50</b> ｜ 最近提交 <b>2026/12/07 04:14</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Infisical是一个开源平台，旨在保护秘密、证书、访问权限和AI代理。它帮助用户集中管理敏感信息，如密码、API密钥、数据库凭据等，确保这些信息在开发、测试和生产环境中得到安全保护。对于审计师来说，这个项目可以帮助他们更好地审计和管理组织的秘密和访问权限，确保合规性。对于备考公务员的朋友，了解这个工具可以帮助他们理解现代网络安全的重要性，这在公务员工作中也是一个关键技能。</p>
+  <h3>怎么设计的</h3>
+  <p>Infisical使用TypeScript编写，其核心架构包括秘密管理、证书管理、访问控制和AI代理访问。它的工作机制类似于一个集中的安全中心，用户可以在这里创建、存储、共享和审计敏感信息。亮点设计包括自动化的秘密同步、细粒度的访问控制和强大的审计日志功能。这些设计使得Infisical成为一个高效且安全的秘密管理工具。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的HashiCorp Vault</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Infisical可以帮助他们审计组织的秘密和访问权限，确保信息安全符合相关法规和标准。它可以提供详细的审计日志，帮助审计师追踪和验证访问活动。对于备考公务员的朋友，了解Infisical有助于他们理解现代网络安全的重要性，这在公务员工作中是一个重要的技能。</p>
+  <span class="plink">▸ <a href="https://github.com/Infisical/infisical">github.com/Infisical/infisical</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">chrome-devtools-mcp</a></span>
+  　<span class="meta">ChromeDevTools</span></div>
+  <div class="meta"><span class="star">⭐ 61367</span>（今日 +405） · TypeScript · <span class="tag">browser</span><span class="tag">chrome</span><span class="tag">chrome-devtools</span><span class="tag">debugging</span><span class="tag">devtools</span><span class="tag">mcp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2025/09/11 18:39</b> ｜ 最近提交 <b>2026/12/03 23:55</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个Chrome DevTools的扩展，允许开发者通过编程方式控制并检查实时的Chrome浏览器。对于审计师来说，它可以用来自动化审计流程，比如模拟用户操作来检查网页的交互性和安全性。它解决的问题包括提高审计效率、减少人工错误和提供深入的性能分析。典型使用场景包括自动化测试网页的响应时间、检查数据加载的准确性以及监控用户交互是否合规。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用TypeScript编写，采用了Model-Context-Protocol (MCP)作为服务器协议，并提供了命令行界面（CLI）。核心架构包括与Chrome DevTools的集成、自动化脚本执行和性能数据分析。亮点设计包括使用puppeteer进行可靠的自动化，以及通过Chrome DevTools的强大功能提供深入的调试和性能分析。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Selenium，但专门针对Chrome浏览器和DevTools进行优化。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个工具可以用来模拟用户行为，检查网页的交互性和安全性，提高审计效率和准确性。与审计工作直接相关，可以帮助审计师自动化测试流程，减少人工检查的工作量。</p>
+  <span class="plink">▸ <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">github.com/ChromeDevTools/chrome-devtools-mcp</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/RinDig/icm-architect">icm-architect</a></span>
+  　<span class="meta">RinDig</span></div>
+  <div class="meta"><span class="star">⭐ 7360</span>（今日 +2723） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2026/07/18 22:11</b> ｜ 最近提交 <b>2026/10/24 10:19</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>icm-architect是一个将任何流程、想法或问题设计成ICM工作空间（以文件夹结构作为代理架构）的工具，或者将现有的文件夹、仓库或保险库重构为ICM工作空间。它遵循开放的[代理技能](https://agentskills.io)格式，因此可以在任何读取`SKILL.md`（Codex、Gemini CLI、Hermes Agent、Claude Code、Cursor、GitHub Copilot等）的代理中工作，也可以在任何你将文件夹交给它的模型中工作。ICM（可解释上下文方法）用结构代替编排代码：编号文件夹承载顺序，层次承载上下文范围，纯Markdown文件承载状态。一个代理，在正确的时间读取正确的文件，可以完成多代理框架的工作，并且任何人都可以打开任何文件夹并看到系统处于什么状态。对于审计师来说，这可以用来设计审计流程，将审计步骤和检查点组织成结构化的文件夹，便于跟踪和管理审计工作。对于备考公务员的朋友来说，可以将学习计划或备考步骤组织成ICM工作空间，提高学习效率和计划性。</p>
+  <h3>怎么设计的</h3>
+  <p>icm-architect使用Python编写，遵循开放的代理技能格式。其核心架构包括：1. 提取现有工作描述中的结构（阶段、检查点、稳定与运行时变化等）；2. 选择一种形式，并构建相应的文件夹结构；3. 使用编号文件夹来承载顺序，层次结构来承载上下文范围，Markdown文件来承载状态。其亮点设计在于将复杂的流程和想法以结构化的形式呈现，使得任何人在任何代理中都可以轻松理解和执行。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的流程管理工具，如Jira或Trello，但更专注于文件夹结构和上下文管理。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，icm-architect可以帮助设计审计流程，将审计步骤和检查点组织成结构化的文件夹，便于跟踪和管理审计工作。对于备考公务员的朋友来说，可以将学习计划或备考步骤组织成ICM工作空间，提高学习效率和计划性。</p>
+  <span class="plink">▸ <a href="https://github.com/RinDig/icm-architect">github.com/RinDig/icm-architect</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/unslothai/unsloth">unsloth</a></span>
+  　<span class="meta">unslothai</span></div>
+  <div class="meta"><span class="star">⭐ 81683</span>（今日 +476） · Python · <span class="tag">agent</span><span class="tag">ai</span><span class="tag">chatgpt</span><span class="tag">deepseek</span><span class="tag">fine-tuning</span><span class="tag">gemma</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2023/11/30 00:50</b> ｜ 最近提交 <b>2026/12/07 09:32</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个桌面应用程序，它允许用户运行和训练大型语言模型（LLMs）和扩散模型。它支持多种模型，如GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。对于审计师来说，这个项目可以用来测试和验证模型的输出，确保它们在处理财务数据时的一致性和准确性。例如，审计师可以使用unsloth来模拟不同的财务场景，检查模型是否能够正确识别和报告异常。对于备考公务员的朋友来说，这个工具可以帮助他们进行模拟测试，提高对复杂问题的分析和解决能力。典型使用场景包括：审计师在审查财务报告时使用模型来识别潜在的欺诈行为，或者公务员在准备考试时使用模型来练习处理和分析大量数据的能力。</p>
+  <h3>怎么设计的</h3>
+  <p>unsloth的设计基于Python语言，它提供了一个本地用户界面，使得用户可以轻松地运行和训练各种模型。技术栈包括但不限于GUI框架和机器学习库。核心架构包括模型选择、训练、评估和部署的流程。亮点设计包括跨平台兼容性、直观的用户界面和丰富的文档支持。例如，它的用户界面设计得非常直观，即使是没有任何编程经验的审计师也能快速上手。此外，它提供了详细的文档和示例，帮助用户理解如何使用不同的模型和功能。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Jupyter Notebook，但专注于模型训练和运行，而不是数据分析和可视化。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，unsloth可以作为一个工具来辅助他们的工作，特别是在处理复杂的财务数据和模型验证方面。它可以增强审计师对模型输出结果的审查能力，提高审计效率。对于备考公务员的朋友，虽然直接关联较弱，但使用模型进行模拟测试的能力对于提高分析和解决问题的能力是有帮助的。</p>
+  <span class="plink">▸ <a href="https://github.com/unslothai/unsloth">github.com/unslothai/unsloth</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/thesysdev/openui">OpenUI</a></span>
+  　<span class="meta">thesysdev</span></div>
+  <div class="meta"><span class="star">⭐ 19368</span>（今日 +1056） · TypeScript · <span class="tag">ag-ui</span><span class="tag">agent</span><span class="tag">agents</span><span class="tag">ai</span><span class="tag">generative-ui</span><span class="tag">javascript</span></div>
+  <div class="times">
+    抓取 <b>2026/12/07 09:49</b> ｜ 仓库创建 <b>2024/12/02 18:40</b> ｜ 最近提交 <b>2026/12/07 08:21</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenUI是一个全栈的、用于生成用户界面的开源标准。它旨在简化开发过程，通过提供一套统一的API和组件库，让开发者能够快速构建响应式和可交互的Web界面。对于审计师来说，OpenUI可以用来开发内部审计工具或系统，提高审计工作的效率和准确性。例如，审计师可以创建一个界面来监控财务数据，通过OpenUI的组件和布局能力，可以轻松实现数据可视化，帮助审计师更好地理解财务状况。对于备考公务员的朋友，OpenUI可以帮助他们开发在线学习平台，通过丰富的UI组件和交互设计，提升学习体验。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenUI使用TypeScript编写，采用了模块化和组件化的设计理念。它包含了一套丰富的UI组件，如按钮、表单、表格等，以及响应式布局和动画效果。核心架构包括组件库、样式引擎和渲染引擎。组件库提供了多种可复用的UI组件，样式引擎负责管理样式和主题，渲染引擎则负责将组件渲染到页面上。OpenUI的亮点设计在于其高度的可定制性和易用性，开发者可以通过简单的配置和组合来创建复杂的界面。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Bootstrap，为开发者提供了丰富的UI组件和布局工具。</p>
+  <h3>与你的关联</h3>
+  <p>OpenUI可以帮助审计师开发审计工具，实现数据监控和可视化，提高审计效率。对于审计过程中的数据分析和报告，OpenUI也能提供相应的界面支持。</p>
+  <span class="plink">▸ <a href="https://github.com/thesysdev/openui">github.com/thesysdev/OpenUI</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，Strata、bitcoin和unsloth在语言分布和star增长方面表现突出。Strata在C++语言项目中的star增长显著，bitcoin作为比特币网络的官方客户端，其star增长稳定，unsloth则因其多功能性在Python语言项目中受到关注。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
