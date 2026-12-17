@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-17</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-17</span><span>周四</span><span>TOP10</span></div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/OpenAI Plugins">OpenAI Plugins</a></span>
+<div class="reason">提供了丰富的Codex插件示例，涵盖多种开发场景，对开发者非常实用。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/HyperFrames">HyperFrames</a></span>
+<div class="reason">开源AI视频编辑器，支持多种视频编辑功能，适用于审计报告和教学视频制作。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/Rusty Teams">Rusty Teams</a></span>
+<div class="reason">快速的原生Microsoft Teams客户端，提供轻量级、性能优异的替代方案，方便用户访问和参与Teams的聊天和会议。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/openai/plugins">OpenAI Plugins</a></span>
+  　<span class="meta">openai</span></div>
+  <div class="meta"><span class="star">⭐ 10134</span>（今日 +620） · JavaScript</div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/03/05 05:52</b> ｜ 最近提交 <b>2026/12/15 06:05</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenAI Plugins 是一个由 OpenAI 提供的插件库，它包含了多个 Codex 插件示例。这些插件可以帮助用户在编写代码时进行各种操作，如使用 Figma 进行设计系统规则、使用 Notion 进行规划、研究、会议和知识捕获、构建 iOS 和 macOS 应用程序、部署 Web 应用程序以及开发 Expo 和 React Native 应用程序等。这个项目解决了开发者需要在不同场景下进行代码编写时，如何快速找到合适的工具和资源的问题，为开发者提供了便利。典型使用场景包括：审计师在审查软件系统时，可以使用这些插件来辅助进行代码审查和性能分析；财务专业人士在开发自动化财务报告系统时，可以利用这些插件来提高开发效率和系统稳定性；备考公务员的朋友在编写编程题时，可以使用这些插件来快速学习和掌握相关技术。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenAI Plugins 使用 JavaScript 语言编写，其核心架构包括插件目录结构、插件配置文件、插件资源文件等。每个插件都包含一个 `.codex-plugin/plugin.json` 配置文件，用于定义插件的名称、版本、描述、图标等信息。插件资源文件包括 `skills/`、`.app.json`、`.mcp.json`、插件级别的 `agents/`、`commands/`、`hooks.json`、`assets/` 等文件，用于实现插件的特定功能。项目的亮点设计包括：1. 插件目录结构清晰，便于管理和查找；2. 插件配置文件灵活，支持自定义插件功能；3. 插件资源文件丰富，满足不同场景下的开发需求。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 Visual Studio Code 插件市场，为开发者提供丰富的插件资源。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这些插件可以帮助他们更好地理解软件系统的内部逻辑和性能表现，从而提高审计效率和质量；对于财务专业人士来说，这些插件可以帮助他们开发出更加高效和稳定的自动化财务报告系统；对于备考公务员的朋友来说，这些插件可以帮助他们快速学习和掌握编程知识，提高解题能力。</p>
+  <span class="plink">▸ <a href="https://github.com/openai/plugins">github.com/openai/OpenAI Plugins</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/danieldaeschle/rusty-teams">Rusty Teams</a></span>
+  　<span class="meta">danieldaeschle</span></div>
+  <div class="meta"><span class="star">⭐ 2628</span>（今日 +825） · Rust · <span class="tag">artcraft</span><span class="tag">gpui</span><span class="tag">ms-teams</span><span class="tag">rust</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/10/08 00:00</b> ｜ 最近提交 <b>2026/12/17 06:21</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Rusty Teams是一个快速的原生Microsoft Teams聊天客户端，它允许用户在Windows、Linux和macOS操作系统上登录并使用Microsoft Teams服务。这个项目旨在提供一个轻量级、性能优异的替代方案，让用户无需打开浏览器即可访问和参与Teams的聊天和会议。对于审计师来说，它可以作为一个工具来监控和记录团队沟通，尤其是在审计过程中需要跟踪团队成员之间的交流时。对于备考公务员的朋友来说，它可以帮助他们与学习小组保持沟通，共享资料和讨论问题。典型使用场景包括审计团队内部沟通、跨部门协作以及学习小组的在线交流。</p>
+  <h3>怎么设计的</h3>
+  <p>Rusty Teams使用Rust语言编写，这是一个注重性能和安全的系统编程语言。它采用了GPUI库来构建用户界面，这是一个基于Rust的GUI框架。核心架构包括一个轻量级的客户端，它通过Web APIs与Microsoft Teams服务进行通信。这个设计亮点在于其跨平台兼容性和高性能，同时保持了代码的简洁和安全。项目没有提供详细的架构图，但基于描述，可以合理概述其设计为模块化、易于扩展，并且注重用户体验。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Microsoft Teams客户端</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Rusty Teams可以帮助他们更方便地监控和记录团队沟通，尤其是在审计过程中需要跟踪团队成员之间的交流时。对于备考公务员的朋友，它可以帮助他们与学习小组保持沟通，共享资料和讨论问题。虽然与审计的直接关联性不强，但它在提高工作效率和沟通透明度方面具有一定的帮助。</p>
+  <span class="plink">▸ <a href="https://github.com/danieldaeschle/rusty-teams">github.com/danieldaeschle/Rusty Teams</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/heygen-com/hyperframes">hyperframes</a></span>
+  　<span class="meta">heygen-com</span></div>
+  <div class="meta"><span class="star">⭐ 108630</span>（今日 +2118） · TypeScript · <span class="tag">agent-skills</span><span class="tag">ai</span><span class="tag">ai-agents</span><span class="tag">ai-video</span><span class="tag">ai-video-editor</span><span class="tag">animation</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/03/10 09:51</b> ｜ 最近提交 <b>2026/12/17 09:35</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>HyperFrames 是一个开源的 AI 视频编辑器，它允许用户编辑自己的视频素材，或者使用 Claude Code、Codex 或免费的 Studio 应用程序创建和重新制作任何视频。它支持编写 HTML 代码并渲染 MP4 格式的视频。对于审计师来说，HyperFrames 可以用来制作演示视频，展示审计过程或财务报告，帮助解释复杂的财务数据和审计流程。例如，可以将审计过程中的关键步骤制作成视频，以便于向非专业人士解释审计工作。对于备考公务员的朋友，HyperFrames 可以用来制作学习资料视频，将学习内容以更生动的方式呈现，提高学习效率。典型使用场景包括制作审计报告视频、财务分析演示、公务员考试学习资料等。</p>
+  <h3>怎么设计的</h3>
+  <p>HyperFrames 使用 TypeScript 语言编写，其技术栈包括前端框架、后端服务、AI 模型等。核心架构包括视频处理模块、AI 模型接口、用户界面和文件管理系统。亮点设计包括支持多种 AI 模型进行视频编辑，提供丰富的视频编辑功能，如剪辑、合并、特效等，以及支持 HTML 代码编写，使得视频编辑更加灵活和高效。此外，HyperFrames 还提供了丰富的文档和示例代码，方便用户学习和使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 Adobe Premiere Pro 或 Final Cut Pro，但更专注于 AI 视频编辑功能。</p>
+  <h3>与你的关联</h3>
+  <p>HyperFrames 对于审计师来说，可以用来制作审计报告视频，展示审计过程和结果，提高审计工作的透明度和效率。对于财务专业背景的审计师，可以使用 HyperFrames 制作财务分析演示，将复杂的财务数据以视频形式呈现，便于理解和交流。对于备考公务员的朋友，HyperFrames 可以用来制作学习资料视频，提高学习效率。</p>
+  <span class="plink">▸ <a href="https://github.com/heygen-com/hyperframes">github.com/heygen-com/hyperframes</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/shanraisshan/claude-code-best-practice">claude-code-best-practice</a></span>
+  　<span class="meta">shanraisshan</span></div>
+  <div class="meta"><span class="star">⭐ 71350</span>（今日 +753） · HTML · <span class="tag">agentic-ai</span><span class="tag">agentic-coding</span><span class="tag">agentic-engineering</span><span class="tag">agentic-workflow</span><span class="tag">ai</span><span class="tag">ai-agents</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2025/10/31 22:15</b> ｜ 最近提交 <b>2026/12/16 14:33</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个关于编码最佳实践的集合，旨在从感觉编码到代理工程，通过实践使Claude更加完美。它提供了一系列的编码技巧、最佳实践和代理工程的方法，帮助开发者提高编码效率和代码质量。对于审计师来说，这个项目可以帮助他们理解软件开发过程中的最佳实践，从而在审计软件系统时更加高效和准确。例如，审计师可以参考这些最佳实践来评估软件系统的内部控制和风险管理。对于备考公务员的朋友来说，这个项目可以帮助他们了解编程和软件开发的基本概念，这对于理解现代信息技术和电子政务有一定的帮助。典型使用场景包括：审计师在审计软件系统时参考编码最佳实践，公务员在学习信息技术时了解编程基础。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用HTML语言进行设计，其核心架构包括编码最佳实践的集合、代理工程的方法和技巧。技术栈主要包括HTML和相关的标记语言。项目的工作机制是通过提供一系列的编码最佳实践和代理工程的方法，帮助开发者提高编码效率和代码质量。亮点设计包括：提供多种编码技巧的分类标签，如代理（Agents）、命令（Commands）和技能（Skills），方便开发者快速查找所需信息；通过更新日志展示项目的最新动态，如Claude Code的更新。这些设计使得项目内容丰富、易于使用，有助于开发者快速提升编码能力。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的编码最佳实践指南</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们了解软件开发过程中的最佳实践，从而在审计软件系统时更加高效和准确。对于公务员来说，这个项目可以帮助他们了解编程和软件开发的基本概念，这对于理解现代信息技术和电子政务有一定的帮助。</p>
+  <span class="plink">▸ <a href="https://github.com/shanraisshan/claude-code-best-practice">github.com/shanraisshan/claude-code-best-practice</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/mattpocock/skills">skills</a></span>
+  　<span class="meta">mattpocock</span></div>
+  <div class="meta"><span class="star">⭐ 349649</span>（今日 +1313） · Shell</div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/02/03 19:15</b> ｜ 最近提交 <b>2026/12/16 16:07</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个Shell脚本集合，旨在帮助真正的工程师在日常工作中提高效率。它提供了一系列实用的技能，比如GSD（Get Shit Done，完成工作）、BMAD（Build, Measure, Adapt，构建、度量、适应）和Spec-Kit等，这些技能可以帮助工程师更好地管理项目流程，减少错误，并提高工作效率。对于审计师来说，这个项目可以帮助他们更好地管理审计流程，提高审计效率；对于备考公务员的朋友，这个项目可以帮助他们提高日常工作的效率，更好地准备考试。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用Shell脚本编写，技术栈主要是Shell脚本。它的核心架构是提供一系列可组合的技能，这些技能可以独立使用，也可以组合使用。项目亮点在于其模块化和可定制性，用户可以根据自己的需求调整和扩展这些技能。此外，该项目基于多年的工程经验，提供了实用的解决方案。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Git，帮助工程师更好地管理代码和项目。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们更好地管理审计流程，提高审计效率；对于备考公务员的朋友，这个项目可以帮助他们提高日常工作的效率，更好地准备考试。</p>
+  <span class="plink">▸ <a href="https://github.com/mattpocock/skills">github.com/mattpocock/skills</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/BitterSecurity/Decepticon">Decepticon</a></span>
+  　<span class="meta">BitterSecurity</span></div>
+  <div class="meta"><span class="star">⭐ 17994</span>（今日 +2614） · Python · <span class="tag">agent</span><span class="tag">ai</span><span class="tag">ai-penetration-testing</span><span class="tag">autonomous-exploit-testing</span><span class="tag">cybersecurity</span><span class="tag">generative-ai</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2025/06/06 20:55</b> ｜ 最近提交 <b>2026/12/17 09:31</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Decepticon是一个用于红队（Red Team）的自主黑客代理工具。它可以帮助安全团队模拟攻击者的行为，自动执行渗透测试，并生成详细的报告。对于审计师来说，Decepticon可以用来模拟网络攻击，检测系统的安全漏洞，从而提高审计工作的效率和准确性。在财务领域，它可以用来模拟黑客攻击财务系统，确保财务数据的安全。对于备考公务员的朋友，Decepticon可以帮助他们理解网络安全的重要性，这在当今数字化时代是一个重要的技能。典型使用场景包括网络安全审计、系统漏洞检测和网络安全意识培训。</p>
+  <h3>怎么设计的</h3>
+  <p>Decepticon使用Python编写，其技术栈包括网络扫描、数据分析和报告生成。核心架构包括一个代理模块，用于执行渗透测试任务，一个控制模块，用于管理代理，以及一个报告模块，用于生成测试结果。亮点设计包括模块化架构，便于扩展和维护；自动化的测试流程，减少人工操作；以及直观的报告界面，便于审计师快速理解测试结果。目前，项目正在将所有功能迁移到Rust语言，以提高性能和安全性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Metasploit，Decepticon为用户提供了类似的渗透测试功能，但更加专注于自动化和报告生成。</p>
+  <h3>与你的关联</h3>
+  <p>Decepticon与审计师的工作紧密相关，可以帮助他们检测和评估系统的安全风险。在审计过程中，可以使用Decepticon模拟攻击，验证安全控制措施的有效性。对于财务专业背景的审计师，Decepticon可以帮助他们识别和防范针对财务系统的攻击。</p>
+  <span class="plink">▸ <a href="https://github.com/BitterSecurity/Decepticon">github.com/BitterSecurity/Decepticon</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/Zaneris/passenger">passenger</a></span>
+  　<span class="meta">Zaneris</span></div>
+  <div class="meta"><span class="star">⭐ 1908</span>（今日 +523） · C# · <span class="tag">avalonia</span><span class="tag">csharp</span><span class="tag">debugger</span><span class="tag">dotnet</span><span class="tag">ide</span><span class="tag">mcp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/10/12 07:52</b> ｜ 最近提交 <b>2026/12/17 00:30</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Passenger 是一个开源的 C# 和 .NET 集成开发环境（IDE），它使用 Avalonia 构建，支持 Windows、macOS 和 Linux 系统。这个 IDE 提供了强大的功能，包括基于 Roslyn 的编辑器、内置的调试器和热重载功能、CPU 和内存分析器、Avalonia 和 WPF 的 XAML 工具，以及用于编码代理的 MCP 服务器。它允许开发者查看和编辑代码，同时跟踪代码的执行过程，分析性能，以及实时查看和修改 XAML 设计。对于审计师来说，这个工具可以帮助他们更高效地审查和测试代码，尤其是在进行软件审计或评估软件安全性时。对于备考公务员的朋友，Passenger 可以帮助他们更高效地编写和调试代码，提高编程能力，这对于公务员考试中的编程题目非常有帮助。典型使用场景包括：审计师在审查软件代码时，可以实时调试和监控代码执行；公务员考生在备考编程相关题目时，可以使用该工具进行代码编写和调试。</p>
+  <h3>怎么设计的</h3>
+  <p>Passenger 使用 C# 语言开发，基于 .NET 11 平台，支持 C# 15 语言特性。它采用了模块化的设计，包括编辑器、调试器、性能分析器等模块。编辑器基于 Roslyn，提供了强大的代码补全和智能提示功能。调试器支持热重载，允许开发者在不重启应用程序的情况下修改代码。性能分析器可以帮助开发者识别和优化代码中的性能瓶颈。XAML 工具支持 Avalonia 和 WPF，使得开发者可以方便地设计和调试界面。MCP 服务器允许开发者创建和管理编码代理。这些设计亮点使得 Passenger 成为一个功能强大且易于使用的 IDE。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 Visual Studio</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Passenger 可以帮助他们更高效地审查和测试代码，特别是在进行软件审计或评估软件安全性时。对于备考公务员的朋友，这个工具可以帮助他们提高编程能力，这对于公务员考试中的编程题目非常有帮助。</p>
+  <span class="plink">▸ <a href="https://github.com/Zaneris/passenger">github.com/Zaneris/passenger</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/horizon-rust/horizon">Horizon</a></span>
+  　<span class="meta">horizon-rust</span></div>
+  <div class="meta"><span class="star">⭐ 14839</span>（今日 +1040） · Rust · <span class="tag">game-engine</span><span class="tag">gamedev</span><span class="tag">linux</span><span class="tag">minecraft</span><span class="tag">minecraft-java</span><span class="tag">reimplementation</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2026/10/04 01:08</b> ｜ 最近提交 <b>2026/12/17 09:29</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Horizon是一个使用Rust语言重写的Minecraft 26.3版本。它允许玩家在现有的世界和服务器上玩游戏。对于审计师来说，这个项目可能不是直接相关的工具，但它可以作为一个技术革新的例子，展示如何使用Rust这样的现代编程语言来重写经典游戏。对于备考公务员的朋友来说，这个项目可以作为一个技术实现的案例，了解如何从零开始构建一个复杂系统。典型使用场景包括：想要体验Minecraft新版本特性的玩家，或者对Rust编程语言感兴趣的程序员。</p>
+  <h3>怎么设计的</h3>
+  <p>Horizon项目使用Rust语言进行开发，这是一个注重性能和安全的系统编程语言。其核心架构包括对Minecraft游戏逻辑的重写，以及对游戏引擎的优化。亮点设计包括：利用Rust的内存安全特性来减少游戏运行时的错误，以及通过并发和多线程来提高游戏性能。由于README中没有详细的技术栈描述，这里是对核心架构的合理概述。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Minecraft服务器软件，如Spigot或Bukkit，但使用Rust语言编写，提供了不同的性能和安全性优势。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Horizon项目可能没有直接的应用价值，但它可以作为一个案例研究，了解如何通过技术手段提高系统的安全性和性能。对于财务专业背景的审计师，这个项目可以展示技术如何影响业务流程和系统设计。对于备考公务员的朋友，这个项目可以作为技术实现的一个例子，了解如何将理论应用到实践中。</p>
+  <span class="plink">▸ <a href="https://github.com/horizon-rust/horizon">github.com/horizon-rust/Horizon</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/jamwithai/production-agentic-rag-course">production-agentic-rag-course</a></span>
+  　<span class="meta">jamwithai</span></div>
+  <div class="meta"><span class="star">⭐ 10917</span>（今日 +173） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2025/08/07 03:52</b> ｜ 最近提交 <b>2026/06/05 15:23</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个专注于学习者的AI项目，旨在通过动手实践来构建一个完整的研究助手系统。这个系统可以自动抓取学术论文，并理解其内容。对于审计师来说，这可能意味着能够通过这个系统快速检索和分析大量的学术文献，从而在审计过程中提高效率和准确性。对于备考公务员的朋友来说，这个项目可以帮助他们更有效地研究和准备相关的政策法规和理论知识。典型使用场景包括：审计师在审计过程中需要快速查找和分析特定领域的文献，或者公务员在准备考试时需要高效地检索和理解政策法规文献。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用Python语言开发，技术栈包括FastAPI、OpenSearch和Docker Compose。核心架构是一个基于RAG（检索增强生成）的现代AI系统，它通过检索和生成技术来构建。亮点设计包括：使用FastAPI构建快速、高效的API接口；利用OpenSearch进行高效的数据检索；通过Docker Compose实现系统的容器化部署，便于扩展和维护。这些设计使得系统能够快速响应，同时保持高度的灵活性和可扩展性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的学术文献检索和分析工具，如EndNote或Zotero，但更专注于AI技术的应用。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们更高效地检索和分析审计相关的学术文献，提高审计工作的专业性和效率。对于备考公务员的朋友，这个项目可以帮助他们更好地理解和准备政策法规相关的知识。虽然与审计师和公务员的直接工作关联性不强，但通过提高信息检索和分析能力，间接地提升了工作效率和质量。</p>
+  <span class="plink">▸ <a href="https://github.com/jamwithai/production-agentic-rag-course">github.com/jamwithai/production-agentic-rag-course</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/vllm-project/vllm-ascend">vllm-ascend</a></span>
+  　<span class="meta">vllm-project</span></div>
+  <div class="meta"><span class="star">⭐ 3372</span>（今日 +6） · Python · <span class="tag">inference</span><span class="tag">llm</span><span class="tag">llm-serving</span><span class="tag">llmops</span><span class="tag">mlops</span><span class="tag">model-serving</span></div>
+  <div class="times">
+    抓取 <b>2026/12/17 09:40</b> ｜ 仓库创建 <b>2025/01/29 18:44</b> ｜ 最近提交 <b>2026/12/17 09:28</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>vLLM Ascend 插件是一个社区维护的硬件插件，专为华为Ascend设备上的vLLM设计。这个项目旨在解决在华为Ascend设备上运行vLLM时的硬件兼容性和性能优化问题。它可以用来提升vLLM在Ascend设备上的运行效率，尤其是在处理大量数据时。典型使用场景包括：审计师在分析大量财务数据时，可以使用这个插件来加速数据处理，提高工作效率；公务员在备考时，可以利用这个插件来处理复杂的计算任务，节省时间。</p>
+  <h3>怎么设计的</h3>
+  <p>vLLM Ascend 插件采用Python编写，其技术栈包括但不限于：底层的硬件接口库、Python的优化库以及与vLLM框架的集成。核心架构包括硬件接口层、数据处理层和性能优化层。亮点设计包括：硬件接口层的模块化设计，使得插件可以轻松适配不同的Ascend设备；数据处理层的并行处理能力，能够显著提升数据处理速度；性能优化层通过算法优化，确保了插件在处理大数据时的稳定性。这些设计使得插件在处理复杂任务时，能够提供高效、稳定的性能。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的华为Ascend硬件优化工具</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个插件可以帮助他们在处理大量财务数据时，提高数据分析的效率，尤其是在进行数据比对和趋势分析时。对于公务员备考，这个插件可以辅助处理复杂的计算问题，如统计分析和财务模型构建。</p>
+  <span class="plink">▸ <a href="https://github.com/vllm-project/vllm-ascend">github.com/vllm-project/vllm-ascend</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，OpenAI Plugins、HyperFrames和Rusty Teams在语言分布和star增长方面表现突出。OpenAI Plugins提供了丰富的Codex插件示例，HyperFrames是一个开源AI视频编辑器，Rusty Teams是一个快速的原生Microsoft Teams客户端。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
