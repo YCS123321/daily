@@ -1,0 +1,441 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-21</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-21</span><span>周一</span><span>TOP10</span></div>
+
+<div class="note">今日数据源：GitHub API 热门榜（Trending 限流降级）（Trending 页限流，star 数据可能缺"今日新增"）</div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/build-your-own-x">build-your-own-x</a></span>
+<div class="reason">通过重建技术从零开始学习编程，适合所有编程学习者。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/Awesome">Awesome</a></span>
+<div class="reason">收集了各种有趣主题的精选列表库，是查找资源的便捷入口。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/rea">rea</a></span>
+<div class="reason">强大的逆向工程工具，帮助理解应用程序和网站的工作原理。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/codecrafters-io/build-your-own-x">build-your-own-x</a></span>
+  　<span class="meta">codecrafters-io</span></div>
+  <div class="meta"><span class="star">⭐ 570196</span> · Markdown · <span class="tag">awesome-list</span><span class="tag">free</span><span class="tag">programming</span><span class="tag">tutorial-code</span><span class="tag">tutorial-exercises</span><span class="tag">tutorials</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2018/05/09 20:03</b> ｜ 最近提交 <b>2026/11/19 13:32</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目旨在通过从头开始重建我们喜欢的技术，来掌握编程技能。它提供了一系列精心编写的、逐步指导的指南，帮助用户从零开始构建各种技术，如3D渲染器、AI模型、增强现实、BitTorrent客户端、区块链/加密货币、机器人、命令行工具、数据库、分布式系统、Docker、模拟器/虚拟机、前端框架/库、游戏、Git、内存分配器、网络栈等。这种方式不仅能够加深对编程的理解，还能培养解决问题的能力。对于审计师来说，这个项目可以帮助他们理解技术背后的原理，从而更好地评估和审计相关的技术系统。例如，通过自己构建一个简单的区块链系统，审计师可以更深入地了解区块链的工作机制，从而在审计过程中更加准确和高效。对于备考公务员的朋友来说，这个项目可以作为一个学习编程的辅助工具，帮助他们拓宽知识面，提高解决问题的能力。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目采用Markdown语言编写，以清晰、简洁的方式呈现。每个技术指南都包含详细的步骤和解释，使得即使是编程新手也能跟随指南逐步完成技术重建。技术栈涵盖了从基础的数据结构到复杂的系统架构，如网络栈、数据库和分布式系统。核心架构是分步骤的指南，每个步骤都有详细的说明和代码示例。亮点设计包括：1）易于理解的指南结构，每个技术都有独立的指南；2）丰富的代码示例，帮助用户更好地理解技术实现；3）逐步学习的方式，适合不同水平的编程学习者。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的编程学习指南，如《编程珠玑》或《代码大全》</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们理解技术背后的原理，提高审计技术系统的准确性和效率。对于备考公务员的朋友来说，这个项目可以作为学习编程的辅助工具，拓宽知识面，提高解决问题的能力。</p>
+  <span class="plink">▸ <a href="https://github.com/codecrafters-io/build-your-own-x">github.com/codecrafters-io/build-your-own-x</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/sindresorhus/awesome">Awesome</a></span>
+  　<span class="meta">sindresorhus</span></div>
+  <div class="meta"><span class="star">⭐ 555906</span> · 语言未知 · <span class="tag">awesome</span><span class="tag">awesome-list</span><span class="tag">lists</span><span class="tag">resources</span><span class="tag">unicorns</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2014/07/11 21:42</b> ｜ 最近提交 <b>2026/09/02 10:10</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这是一个收集了各种有趣主题的精选列表库。它为用户提供了一个方便的入口，可以快速找到关于特定主题的优质资源。对于审计师来说，它可以作为一个资源库，帮助他们在审计过程中快速查找相关的工具、标准和案例。例如，审计师可以在这里找到关于财务报告、内部控制、风险管理等方面的资料。对于备考公务员的朋友来说，Awesome 提供了关于公务员考试、政策法规、时事热点等方面的信息，有助于他们更好地准备考试。典型使用场景包括：审计师在审计过程中查找相关资料，公务员考生准备考试时查找学习资源。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用 Markdown 格式组织内容，通过 GitHub 仓库进行管理。用户可以通过提交 Pull Request 的方式贡献新的列表。技术栈主要包括 GitHub、Markdown 和 Git。核心架构是利用 GitHub 的仓库功能，将各种主题的列表组织起来，方便用户查找。亮点设计包括：1. 灵活的列表组织方式，用户可以根据自己的需求创建和编辑列表；2. 丰富的主题覆盖，包括技术、编程、设计、生活等多个领域；3. 社区驱动的贡献模式，鼓励用户共同维护和更新列表。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的维基百科，提供各种主题的精选列表和资源。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Awesome 可以作为查找审计相关资料的工具，提高工作效率。对于备考公务员的朋友来说，Awesome 提供了丰富的学习资源，有助于他们更好地准备考试。</p>
+  <span class="plink">▸ <a href="https://github.com/sindresorhus/awesome">github.com/sindresorhus/Awesome</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/morluto/rea">rea</a></span>
+  　<span class="meta">morluto</span></div>
+  <div class="meta"><span class="star">⭐ 505704</span> · TypeScript · <span class="tag">agent-skills</span><span class="tag">ai</span><span class="tag">android</span><span class="tag">claude-code</span><span class="tag">cli</span><span class="tag">cpp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2026/04/14 08:51</b> ｜ 最近提交 <b>2026/12/21 09:20</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>【这是什么，≥300字】REA是一个强大的逆向工程工具，它允许用户深入理解任何应用程序、游戏或网站的功能和工作原理。对于审计师来说，这可能意味着能够检查软件中的潜在漏洞，理解复杂的财务软件如何处理数据，或者分析竞争对手的软件以寻找改进的机会。通过REA，审计师可以查看软件的底层代码，理解其逻辑和数据处理方式，这对于确保软件的准确性和安全性至关重要。对于备考公务员的朋友来说，这种工具可以帮助他们理解复杂的系统和工作流程，比如在审计和财务管理系统中的操作，从而在考试中更好地应对相关题目。</p>
+  <h3>怎么设计的</h3>
+  <p>【怎么设计的，≥200字】REA使用TypeScript编写，它提供了一个用户友好的界面，允许用户通过简单的命令行界面或图形用户界面进行逆向工程。其核心架构包括一个模块化的设计，允许用户针对不同的目标进行定制。REA的工作机制是通过解析目标应用程序的代码和行为，然后提供详细的报告和分析。它的亮点设计之一是能够处理从简单的应用程序到复杂的原生二进制文件的各种类型的目标。此外，REA还提供了强大的搜索和过滤功能，帮助用户快速定位到感兴趣的部分。</p>
+  <h3>类比成熟工具</h3>
+  <p>【类比成熟工具，1-2句】相当于开源版的Wireshark，用于网络数据包分析，REA则是用于软件行为和代码的逆向分析。</p>
+  <h3>与你的关联</h3>
+  <p>【与读者的关联，2-3句】对于审计师来说，REA可以帮助他们更深入地理解审计对象背后的软件逻辑，从而提高审计的准确性和效率。对于备考公务员的朋友，REA可以作为一个工具来帮助他们理解复杂的系统和工作流程，这在公务员考试中可能会涉及到。</p>
+  <span class="plink">▸ <a href="https://github.com/morluto/rea">github.com/morluto/rea</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/public-apis/public-apis">public-apis</a></span>
+  　<span class="meta">public-apis</span></div>
+  <div class="meta"><span class="star">⭐ 505680</span> · Python · <span class="tag">api</span><span class="tag">apis</span><span class="tag">dataset</span><span class="tag">development</span><span class="tag">free</span><span class="tag">list</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2016/03/21 07:49</b> ｜ 最近提交 <b>2026/12/21 05:01</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个集合了众多免费API的列表，它为开发者提供了一个方便的途径来查找和测试各种API服务。对于审计师来说，这个项目可以用来验证和测试财务数据来源的准确性，比如通过IP地理位置API来检查数据来源的真实性，或者使用股票价格API来验证财务报表中的数据。对于备考公务员的朋友，这个项目可以帮助他们了解和测试在线服务API，比如政府公开数据查询API，这对于政策研究和案例分析非常有帮助。典型使用场景包括：审计师在审查财务报告时，可以使用API来验证数据来源的可靠性；公务员在准备考试时，可以通过API获取最新的政策文件和统计数据。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用Python编写，其核心是一个包含大量API信息的数据库。技术栈包括但不限于Python的Flask框架用于API的提供，以及可能的后端数据库如SQLite或MySQL来存储API信息。项目的亮点设计在于其易于访问的API列表，用户可以通过简单的HTTP请求来获取所需的信息。此外，项目可能还提供了搜索和过滤功能，以便用户能够快速找到他们需要的API。由于README片段中没有详细的技术架构描述，以上内容为合理概述。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的API大全，帮助开发者快速找到所需的API服务。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们验证数据来源的可靠性，提高审计效率；对于备考公务员的朋友，这个项目可以提供政策研究和案例分析的数据支持。</p>
+  <span class="plink">▸ <a href="https://github.com/public-apis/public-apis">github.com/public-apis/public-apis</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp</a></span>
+  　<span class="meta">freeCodeCamp</span></div>
+  <div class="meta"><span class="star">⭐ 460430</span> · TypeScript · <span class="tag">careers</span><span class="tag">certification</span><span class="tag">community</span><span class="tag">curriculum</span><span class="tag">d3</span><span class="tag">education</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2014/12/25 01:49</b> ｜ 最近提交 <b>2026/12/20 12:31</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>freeCodeCamp是一个开源的编程学习平台，它提供了一个完整的编程学习课程，包括数学、编程和计算机科学。这个平台旨在帮助成千上万的忙碌成年人免费过渡到技术领域。它提供全栈Web开发和机器学习课程，课程内容完全免费且可以自主安排学习进度。通过这个平台，用户可以学习编程，提高自己的技术能力，为将来在技术行业找到工作打下基础。对于审计师来说，这个平台可以帮助他们了解编程和计算机科学的基础知识，这对于审计工作中可能涉及到的IT系统审计和数据分析非常有帮助。对于备考公务员的朋友来说，掌握一定的编程技能可能会在公务员考试中增加竞争力，尤其是在一些与信息技术相关的职位上。</p>
+  <h3>怎么设计的</h3>
+  <p>freeCodeCamp使用TypeScript作为主要编程语言，其技术栈包括Node.js、Express、MongoDB等。平台的核心架构是一个模块化的学习系统，它将课程内容分解成多个小模块，每个模块都包含理论学习和实践练习。这种设计使得学习过程更加灵活和互动。平台的亮点设计之一是其互动性，用户可以通过编写代码来实践所学知识，并且可以实时看到代码运行的结果。此外，freeCodeCamp还提供了一个强大的社区支持系统，用户可以在社区中提问、解答问题，与其他学习者交流。这些设计使得学习过程更加高效和有趣。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Codecademy或Coursera的编程课程部分</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，freeCodeCamp提供的技术知识可以帮助他们更好地理解IT系统的运作，从而在审计过程中进行更深入的分析。对于备考公务员的朋友，这个平台可以帮助他们提升技术背景，增加在公务员考试中的优势，尤其是在与信息技术相关的职位上。</p>
+  <span class="plink">▸ <a href="https://github.com/freeCodeCamp/freeCodeCamp">github.com/freeCodeCamp/freeCodeCamp</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/EbookFoundation/free-programming-books">free-programming-books</a></span>
+  　<span class="meta">EbookFoundation</span></div>
+  <div class="meta"><span class="star">⭐ 404042</span> · Python · <span class="tag">books</span><span class="tag">education</span><span class="tag">hacktoberfest</span><span class="tag">list</span><span class="tag">resource</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2013/10/11 14:50</b> ｜ 最近提交 <b>2026/12/17 12:14</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这是一个收集了多种编程语言和技术的免费学习资源的列表。它旨在帮助编程爱好者、初学者和专业人士找到适合他们的学习材料。这个项目解决了在互联网上寻找高质量编程书籍的难题，提供了一个集中式的资源库，用户可以通过这个平台找到从基础到高级的编程书籍，这些书籍涵盖了从Python到其他多种编程语言。对于审计师来说，这个项目可以帮助他们了解编程基础知识，尤其是在审计过程中涉及到的IT系统和软件方面。对于备考公务员的朋友，这个资源可以帮助他们扩展知识面，尤其是对于需要处理数据分析和系统审计的职位。典型使用场景包括：审计师在审计IT系统时需要了解编程概念，或者公务员在处理数据分析和系统安全时需要额外的学习资源。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用Python编写，利用GitHub仓库来存储和更新书籍列表。其核心架构包括一个Markdown格式的仓库，其中包含书籍的分类和详细信息。用户可以通过搜索功能快速找到所需书籍。亮点设计包括：1）多语言支持，方便不同国家的用户使用；2）动态搜索网站，提供实时搜索和书籍信息展示；3）开源许可，允许用户自由使用和修改书籍列表。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的编程书籍大全</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们了解编程基础知识，尤其是在审计IT系统和软件时。对于财务专业人士，了解编程有助于更好地理解财务软件的工作原理。对于备考公务员的朋友，这个资源可以帮助他们扩展知识面，尤其是对于需要处理数据分析和系统审计的职位。</p>
+  <span class="plink">▸ <a href="https://github.com/EbookFoundation/free-programming-books">github.com/EbookFoundation/free-programming-books</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/openclaw/openclaw">openclaw</a></span>
+  　<span class="meta">openclaw</span></div>
+  <div class="meta"><span class="star">⭐ 396536</span> · TypeScript · <span class="tag">ai</span><span class="tag">assistant</span><span class="tag">crustacean</span><span class="tag">molty</span><span class="tag">openclaw</span><span class="tag">own-your-data</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2025/11/24 18:16</b> ｜ 最近提交 <b>2026/12/21 09:49</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenClaw 是一款人工智能助手，它可以在任何操作系统和平台上运行，旨在为用户提供便捷的服务。这款工具能够处理各种任务，从简单的信息查询到复杂的自动化操作，它就像一只灵活的龙虾，能够在各种环境中自如地工作。对于审计师来说，OpenClaw 可以帮助他们在日常工作中处理大量的数据分析和报告生成，提高工作效率。对于备考公务员的朋友，它可以作为一个智能的助手，提供学习资料、模拟测试和复习计划，帮助他们更好地准备考试。典型使用场景包括：审计师在审查财务报表时，可以使用 OpenClaw 自动识别异常数据；公务员考生在复习时，可以利用 OpenClaw 获取最新的政策解读和模拟试题。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenClaw 使用 TypeScript 编写，其技术栈包括 Node.js 和各种 AI 相关库。核心架构包括自然语言处理、任务调度和设备集成。它的亮点设计在于其高度的可定制性和跨平台兼容性。OpenClaw 通过自然语言理解与用户交互，能够根据用户的指令自动执行任务，如数据提取、报告生成等。此外，它还支持多种设备集成，使得用户可以在不同的设备上使用它。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 Siri 或 Alexa，为用户提供个性化的智能服务。</p>
+  <h3>与你的关联</h3>
+  <p>OpenClaw 对于审计师来说，可以作为一个强大的工具来辅助数据分析和报告生成，提高审计工作的效率和准确性。对于财务专业背景的审计师来说，它可以帮助他们处理大量的财务数据，减少人为错误。对于备考公务员的朋友，OpenClaw 可以提供学习辅助，帮助他们更高效地准备考试。</p>
+  <span class="plink">▸ <a href="https://github.com/openclaw/openclaw">github.com/openclaw/openclaw</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/donnemartin/system-design-primer">system-design-primer</a></span>
+  　<span class="meta">donnemartin</span></div>
+  <div class="meta"><span class="star">⭐ 380899</span> · Python · <span class="tag">design</span><span class="tag">design-patterns</span><span class="tag">design-system</span><span class="tag">development</span><span class="tag">interview</span><span class="tag">interview-practice</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2017/02/27 00:15</b> ｜ 最近提交 <b>2026/09/15 09:10</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目旨在帮助读者学习如何设计大规模系统，并准备系统设计面试。它不仅提供了丰富的学习材料，还包括了Anki闪卡辅助记忆功能。对于审计师来说，理解系统设计对于评估和审计复杂的信息系统至关重要。这个项目可以帮助审计师更好地理解系统的架构和设计，从而在审计过程中识别潜在的风险和问题。对于备考公务员的朋友来说，掌握系统设计知识可以增加在面试中的竞争力，尤其是在涉及信息技术和项目管理等方面。典型使用场景包括：审计师在评估企业信息系统时，公务员在准备与信息技术相关的职位面试时。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用Python编写，技术栈包括但不限于Django、Flask等Web框架，以及Redis、MongoDB等数据库。核心架构是一个模块化的设计，它将系统设计分解为多个可重用的组件。亮点设计包括：使用Anki闪卡辅助记忆，帮助用户巩固学习内容；提供多种语言的文档，方便不同背景的用户使用。这些设计使得项目既适合自学，也适合作为培训材料。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的系统设计指南，为读者提供了一个全面的学习资源。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们理解系统的架构和设计，从而在审计过程中更好地识别潜在的风险和问题。对于公务员，掌握系统设计知识有助于他们在面试中展示技术能力。</p>
+  <span class="plink">▸ <a href="https://github.com/donnemartin/system-design-primer">github.com/donnemartin/system-design-primer</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/nilbuild/developer-roadmap">developer-roadmap</a></span>
+  　<span class="meta">nilbuild</span></div>
+  <div class="meta"><span class="star">⭐ 374198</span> · TypeScript · <span class="tag">angular-roadmap</span><span class="tag">backend-roadmap</span><span class="tag">blockchain-roadmap</span><span class="tag">computer-science</span><span class="tag">dba-roadmap</span><span class="tag">developer-roadmap</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2017/03/15 21:45</b> ｜ 最近提交 <b>2026/12/19 01:30</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>developer-roadmap是一个基于TypeScript开发的互动式职业成长路线图平台。它为开发者提供了社区驱动的职业发展路线图、文章和资源，旨在帮助开发者在其职业生涯中不断成长。这个平台解决的问题是如何让开发者更有效地规划自己的学习路径和职业发展，提供了一种直观的方式来探索和学习新的技术领域。典型使用场景包括：开发者想要学习一门新技术，可以通过roadmap.sh找到相关的学习资源和路线图；开发者想要了解某个技术领域的职业发展路径，也可以在这里找到相应的信息。对于审计师来说，这个平台可以帮助他们了解技术发展的趋势，为审计工作提供技术背景；对于备考公务员的朋友来说，这个平台可以提供一种职业规划的工具，帮助他们更好地规划自己的未来职业道路。</p>
+  <h3>怎么设计的</h3>
+  <p>developer-roadmap使用TypeScript作为主要编程语言，其核心架构包括一个前端界面和后端服务。前端界面负责展示交互式的路线图和资源，后端服务则负责处理用户请求和提供数据。这个平台的亮点设计在于其交互式的路线图，用户可以通过点击节点来获取更多关于某个技术或领域的详细信息。此外，平台还提供了社区驱动的文章和资源，使得开发者可以分享自己的经验和知识，共同成长。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的职业发展平台，如LinkedIn Learning或Coursera，但更加专注于技术领域的职业发展。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个平台可以帮助他们了解技术发展的趋势，为审计工作提供技术背景。对于备考公务员的朋友来说，这个平台可以提供一种职业规划的工具，帮助他们更好地规划自己的未来职业道路。虽然与审计师的工作直接关联性不强，但了解技术发展趋势对于审计工作是有益的。</p>
+  <span class="plink">▸ <a href="https://github.com/nilbuild/developer-roadmap">github.com/nilbuild/developer-roadmap</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/jwasham/coding-interview-university">coding-interview-university</a></span>
+  　<span class="meta">jwasham</span></div>
+  <div class="meta"><span class="star">⭐ 365901</span> · 语言未知 · <span class="tag">algorithm</span><span class="tag">algorithms</span><span class="tag">coding-interview</span><span class="tag">coding-interviews</span><span class="tag">computer-science</span><span class="tag">data-structures</span></div>
+  <div class="times">
+    抓取 <b>2026/12/21 09:49</b> ｜ 仓库创建 <b>2016/06/06 10:34</b> ｜ 最近提交 <b>2026/11/08 00:03</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个完整的计算机科学学习计划，旨在帮助学习者成为软件工程师。它提供了一个详尽的学习主题清单，涵盖了从基础到高级的计算机科学知识，包括数据结构、算法、编程语言等。通过这个学习计划，学习者可以准备面试，尤其是在亚马逊、Facebook、谷歌和微软等大型软件公司的工作面试。这个项目适用于那些想要进入软件工程领域的人，尤其是那些希望通过技术面试进入这些公司的人。它类似于一个开源版的职业培训课程，为那些没有编程背景但希望转行的人提供了一个清晰的路径。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目的技术栈主要是文档和指南，没有特定的编程语言或框架。核心架构是一个详细的课程列表，这些课程按照难度和相关性组织。亮点设计在于其结构化和系统化的学习路径，它将复杂的计算机科学概念分解成易于理解的小部分。此外，项目还包括了学习者的成功案例，这为其他学习者提供了动力和方向。没有特别的技术亮点，但它的设计理念是清晰、实用和易于遵循的。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的职业培训课程</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可能关联较弱，但它可以帮助审计师了解技术面试的过程和所需的知识点，这对于审计师在工作中与IT团队合作或评估IT系统时可能是有用的。此外，审计师的朋友在备考公务员时，这个项目可以作为技术岗位的备选学习资源。</p>
+  <span class="plink">▸ <a href="https://github.com/jwasham/coding-interview-university">github.com/jwasham/coding-interview-university</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，build-your-own-x、Awesome和rea三个项目在编程学习、资源查找和逆向工程方面表现突出，值得重点关注。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
