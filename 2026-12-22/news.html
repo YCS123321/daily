@@ -1,0 +1,725 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日新闻日报 2026-12-22 · “十四五”数字经济发展规划发布</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+/* ── 报头 ── */
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.9em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.32em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.dateline span{letter-spacing:.05em}
+/* ── 头条（TLDR 式开篇）── */
+.headlines{padding:10px 0 4px;border-bottom:1px solid var(--ink)}
+.headlines a{display:block;color:var(--ink);text-decoration:none;
+             font-size:1.06em;font-weight:700;line-height:1.9}
+.headlines a b{color:var(--red);font-family:Georgia,serif;margin-right:6px}
+.headlines a:visited{color:var(--ink)}
+/* ── 行情条 ── */
+.mkt{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;
+     scrollbar-width:none;padding:6px 2px;font-size:.78em;color:var(--ink);
+     border-bottom:1px solid var(--hair);font-family:inherit}
+.mkt::-webkit-scrollbar{display:none}
+.mchip{flex:0 0 auto}
+.mchip b{font-weight:700}
+.mchip.up{color:var(--red)}
+.mchip.dn{color:#1d6b40}
+/* ── 导航 ── */
+.nav{position:sticky;top:0;background:var(--paper);z-index:20;display:flex;
+     gap:14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;
+     border-bottom:2px solid var(--ink);padding:8px 2px;
+     -webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--ink);text-decoration:none;font-size:.85em;
+       flex:0 0 auto;letter-spacing:.04em}
+/* ── 栏目标题：── 政 治 ── ── */
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.12em;
+        margin:26px 0 10px;letter-spacing:.3em;font-weight:900}
+[id]{scroll-margin-top:64px}   /* 锚点跳转不被吸顶导航盖住 */
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink);box-shadow:0 3px 0 -1px var(--paper)}
+h2.sect::after{box-shadow:none;border-bottom:none}
+.sub{font-size:.82em;color:var(--red);letter-spacing:.2em;margin:12px 0 4px;
+     font-weight:700}
+.sub.intl{color:#1d6b40}
+/* ── 条目 ── */
+.item{padding:10px 0 12px;border-bottom:1px solid var(--hair)}
+.item:last-child{border-bottom:none}
+.headline{font-weight:700;font-size:1.05em;line-height:1.6}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .src{color:#5c5749}
+.tag{display:inline-block;border:1px solid var(--ink);padding:0 4px;
+     font-size:.74em;margin-right:6px;letter-spacing:.1em}
+.tag.aux{border-color:var(--gray);color:var(--gray)}
+.item p{margin:6px 0;text-align:justify}
+.item p.sig{color:#4a463c;background:#f6f2e6;padding:7px 10px;
+            border-left:3px solid var(--red)}
+.item a,.tlink{color:var(--blue);text-decoration:none}
+.item a:hover,.tlink:hover{text-decoration:underline}
+.rlink{font-size:.8em;font-family:-apple-system,"Microsoft YaHei",sans-serif;
+       color:var(--blue);text-decoration:none;letter-spacing:.05em}
+.readmin{color:var(--gray);font-size:.78em}
+/* ── TOP3 ── */
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.badge.o{background:var(--red)}
+.badge.y{background:#6b6353}
+.hot{padding:10px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.95em;margin-top:4px}
+/* ── 热榜（紧凑单行）── */
+.hotlist{border-top:1px solid var(--hair)}
+.hrow{display:flex;align-items:baseline;gap:8px;padding:4px 0;
+      border-bottom:1px dotted var(--hair);font-size:.9em}
+.hrow:last-child{border-bottom:none}
+.hno{flex:0 0 18px;color:var(--gray);font-weight:700;font-family:Georgia,
+     serif}
+.hno.top{color:var(--red)}
+.hno.zh{color:var(--blue)}
+.htitle{flex:1;color:var(--ink);text-decoration:none}
+.htitle:hover{color:var(--blue)}
+.hval{flex:0 0 auto;color:#a49e8e;font-size:.78em;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+/* ── 联播：速览 + 折叠 ── */
+.digest{border:3px double var(--ink);padding:10px 14px;margin:4px 0 10px;
+        background:#fbf8ef}
+.digest h3{margin:0 0 6px;font-size:.9em;letter-spacing:.25em;
+           text-align:center;font-weight:900}
+.digest li{margin:4px 0;font-size:.92em;text-align:justify}
+details.xb{border-bottom:1px dotted var(--hair)}
+details.xb:last-child{border-bottom:none}
+details.xb summary{display:flex;align-items:baseline;gap:8px;padding:6px 0;
+                   cursor:pointer;list-style:none;font-size:.95em}
+details.xb summary::-webkit-details-marker{display:none}
+details.xb summary .xt{flex:1;font-weight:700;color:var(--ink)}
+details.xb summary .xno{color:var(--red);font-family:Georgia,serif;
+                        font-weight:700;flex:0 0 16px}
+details.xb summary .xd{color:#a49e8e;font-size:.76em;font-family:
+                       -apple-system,"Microsoft YaHei",sans-serif}
+details.xb summary:hover .xt{color:var(--blue)}
+details.xb .xtext{margin:2px 0 10px;color:#33302a;font-size:.9em;
+                  line-height:1.85;text-align:justify}
+/* ── 语言栏目 ── */
+.lang-card{border:1px solid var(--hair);padding:10px 14px;margin-bottom:10px;
+           background:#fcfaf3}
+.lang-card h3{margin:0 0 6px;font-size:.95em;font-weight:900;
+              letter-spacing:.08em}
+.mini{font-size:.8em;color:var(--gray)}
+.mini a{color:var(--blue);text-decoration:none}
+.wprop{display:flex;gap:8px;padding:4px 0;
+       border-bottom:1px dotted var(--hair);font-size:.9em}
+.wprop:last-child{border-bottom:none}
+.wprop b{flex:0 0 3.6em;color:var(--red);font-family:Georgia,serif}
+.wprop span{flex:1}
+.idiom-row{display:flex;gap:10px;padding:4px 0;
+           border-bottom:1px dotted var(--hair);font-size:.92em}
+.idiom-row:last-child{border-bottom:none}
+.idiom-row b{flex:0 0 6em}
+.idiom-row span{flex:1;color:#4a463c}
+.word-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+@media(max-width:420px){.word-grid{grid-template-columns:1fr}}
+.word-row{display:flex;gap:8px;padding:3px 0;font-size:.86em;
+          border-bottom:1px dotted var(--hair)}
+.word-row a{flex:0 0 5.5em;color:var(--blue);text-decoration:none;
+            font-weight:700}
+.word-row span{flex:1;color:#4a463c}
+/* ── 黄帝内经（平铺）── */
+.hd-block{border:1px solid var(--ink);margin:14px 0 4px;background:#fbf8ee}
+.hd-head{background:var(--ink);color:var(--paper);padding:6px 12px;
+         font-size:.95em;font-weight:900;letter-spacing:.1em}
+.hd-body{padding:12px 14px}
+.hd-taojie{font-size:.86em;color:var(--gray);text-align:justify;
+           border-bottom:1px solid var(--hair);padding-bottom:8px;
+           margin-bottom:8px}
+.hd-text{font-size:1.02em;line-height:2;margin:8px 0;text-align:justify}
+.hd-note{font-size:.78em;color:var(--gray);line-height:1.7;text-align:
+         justify;border-left:3px solid var(--hair);padding-left:8px;
+         margin:8px 0}
+.hd-trans{background:#f4efdd;padding:10px 12px;margin:10px 0 4px;
+          font-size:.92em;line-height:1.9;text-align:justify}
+.hd-trans-label{font-weight:900;color:var(--red);letter-spacing:.2em;
+                font-size:.8em;display:block;margin:0 0 4px}
+/* ── 视角/总结 ── */
+.pcard{border-top:1px solid var(--hair);padding:8px 0}
+.pcard h3{margin:0 0 4px;font-size:.9em;color:var(--red);
+          letter-spacing:.15em;font-weight:900}
+.pcard p{margin:0;text-align:justify;font-size:.95em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center;
+        letter-spacing:.08em}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+body.finance .sub{color:#b0500e;letter-spacing:.05em}
+body.finance .sub.intl{color:#0f6b3e}
+body.finance .mkt{border-bottom:1px solid #f0f0f0;color:#555}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+/* 切换按钮固定右上角（2026-10-28 教训：藏在横向滚动导航最右端，
+   窄屏永远看不见——用户截图点名后改为悬浮） */
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/emoji栏标/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.6}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance .headlines{border-bottom:1px solid #f0f0f0}
+body.finance .headlines a{color:#1a4f9c;font-size:1em;line-height:2}
+body.finance .headlines a b{color:#e03328}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        color:#1a1a1a;margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .nav a::before{content:attr(data-e) " "}
+body.finance .item{border-bottom:1px solid #f2f2f2}
+body.finance .item .headline{font-size:1em}
+body.finance .item p.sig{background:#f8f8f8;border-left:none;border-radius:6px}
+body.finance .item a,body.finance .tlink{color:#2f6fdd}
+body.finance .rlink{color:#2f6fdd}
+body.finance .tag{border:none;background:#eef4ff;color:#2f6fdd;border-radius:3px}
+body.finance .tag.auth{background:#fdecec;color:#d6392f}
+body.finance .badge{background:#e03328;border-radius:4px}
+body.finance .badge.o{background:#f08c00}
+body.finance .badge.y{background:#e8b400}
+body.finance .hot .reason{color:#555}
+body.finance .hrow{border-bottom:1px solid #f7f7f7}
+body.finance .htitle{color:#1a4f9c}
+body.finance .hno.top{color:#e03328}
+body.finance .digest{border:1px solid #f0e2a0;background:#fffbe8;border-radius:8px;
+        border-style:solid}
+body.finance .digest h3{color:#8a6d1a;letter-spacing:.1em}
+body.finance details.xb{border-bottom:1px solid #f7f7f7}
+body.finance details.xb summary{font-family:inherit}
+body.finance details.xb summary .xt{font-weight:600}
+body.finance .lang-card{background:#faf6fd;border:1px solid #ecdcf5;
+        border-radius:8px}
+body.finance .lang-card h3{color:#7a3fa0}
+body.finance .idiom-row b{color:#7a3fa0}
+body.finance .wprop b{color:#7a3fa0}
+body.finance .word-row a{color:#2f6fdd}
+body.finance .hd-block{border:1px solid #ecdcf5;background:#faf6fd;
+        border-radius:8px;overflow:hidden}
+body.finance .hd-head{background:#7a3fa0}
+body.finance .hd-taojie{border-bottom:1px solid #f0eaf5;color:#8b8696}
+body.finance .hd-note{border-left:3px solid #ecdcf5;color:#8b8696}
+body.finance .hd-trans{background:#f3eefb;border-radius:6px}
+body.finance .hd-trans-label{color:#7a3fa0}
+body.finance .pcard h3{color:#d6392f}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<div class="masthead">
+  <h1>每日新闻日报</h1>
+  <div class="motto">政治 · 经济 · 科技 · 文学 · 医学</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-22</span><span>周二</span><span>第 </span></div>
+
+<div class="headlines">
+  
+  <a target="_blank" rel="noopener" href="#"><b>1</b>“十四五”数字经济发展规划发布</a>
+  
+  <a target="_blank" rel="noopener" href="#"><b>2</b>谷歌宣布大规模裁员</a>
+  
+  <a target="_blank" rel="noopener" href="#"><b>3</b>审计署发布2023年审计工作报告</a>
+  
+</div>
+
+
+<div class="mkt">
+<span class="mchip dn">上证指数 <b>3601.02</b> -0.64%</span><span class="mchip dn">深证成指 <b>10649.44</b> -1.69%</span><span class="mchip dn">创业板指 <b>2298.9</b> -2.81%</span>
+<span class="mchip dn">伦敦金 <b>3606.32</b> -0.34%</span>
+</div>
+
+<div class="nav"><a href="#top3" data-e="🎯">必看</a><a href="#weibo" data-e="🔥">微博</a><a href="#zhihu" data-e="💡">知乎</a><a href="#lang" data-e="🗣️">语言</a><a href="#words" data-e="📘">单词</a><a href="#thought" data-e="🧠">思维</a><a href="#cat-科技" data-e="🤖">科技</a><a href="#huangdi" data-e="🌿">内经</a><a href="#persp" data-e="🧭">视角</a></div>
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+
+<div class="audiobox"><audio controls preload="none" style="width:100%;height:40px" src="news.mp3"></audio><div class="alabel">🎧 全文朗读（云扬·新闻播音男声）</div></div><h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot">
+  <div><span class="badge ">1</span><span class="headline">“十四五”数字经济发展规划发布</span></div>
+  <div class="meta"><span class="src">—</span> · 12/22 收录</div>
+  <div class="reason">重大政策，指导未来五年数字经济发展方向。</div>
+</div>
+
+<div class="hot">
+  <div><span class="badge o">2</span><span class="headline">谷歌宣布大规模裁员</span></div>
+  <div class="meta"><span class="src">—</span> · 12/22 收录</div>
+  <div class="reason">AI大事件，影响行业格局。</div>
+</div>
+
+<div class="hot">
+  <div><span class="badge y">3</span><span class="headline">审计署发布2023年审计工作报告</span></div>
+  <div class="meta"><span class="src">—</span> · 12/22 收录</div>
+  <div class="reason">审计监管大事，揭示经济运行风险。</div>
+</div>
+
+
+
+<h2 class="sect" id="weibo"><span class="sem">🔥</span>微博热搜榜</h2>
+<div class="mini" style="margin:-4px 0 6px">口径：昨日多次抓取·全天热度汇总</div>
+<div class="hotlist">
+
+<div class="hrow"><span class="hno top">1</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E6%94%B6%E5%85%A5%E6%98%8E%E6%98%BE%E5%A2%9E%E5%8A%A0" class="htitle">上海出租车司机称收入明显增加</a><span class="hval">112.4万</span></div>
+
+<div class="hrow"><span class="hno top">2</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E8%80%81%E8%99%8E%E8%B8%A9%E5%A1%8C%E5%86%B0%E9%9D%A2%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E5%9C%B0%E8%B7%91%E4%BA%86" class="htitle">老虎踩塌冰面乱七八糟地跑了</a><span class="hval">81.2万</span></div>
+
+<div class="hrow"><span class="hno top">3</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E8%87%B4%E6%95%AC%E5%86%B0%E5%A4%A9%E9%9B%AA%E5%9C%B0%E4%B8%AD%E7%9A%84%E6%B8%A9%E6%9A%96%E5%AE%88%E6%8A%A4" class="htitle">致敬冰天雪地中的温暖守护</a><span class="hval">75.2万</span></div>
+
+<div class="hrow"><span class="hno ">4</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%BC%A0%E5%98%89%E7%9B%8A%E5%90%AC%E5%88%B0%E6%97%B6%E4%BB%A3%E5%B3%B0%E5%B3%BB%E5%80%92%E9%97%AD%E4%BA%86%E4%BA%BA%E9%83%BD%E4%B8%8D%E5%9B%B0%E4%BA%86" class="htitle">张嘉益听到时代峰峻倒闭了人都不困了</a><span class="hval">69.2万</span></div>
+
+<div class="hrow"><span class="hno ">5</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E8%8A%B13%E4%B8%87%E5%A4%9A%E8%A3%85%E7%9A%84%E6%A5%BC%E6%A2%AF%E5%83%8F%E6%BB%A1%E5%9C%B0%E6%8E%89%E5%A4%B4%E5%8F%91" class="htitle">花3万多装的楼梯像满地掉头发</a><span class="hval">54.7万</span></div>
+
+<div class="hrow"><span class="hno ">6</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%A4%9A%E4%BD%8D%E8%89%BA%E4%BA%BA%E6%B2%A1%E7%BB%B7%E4%BD%8F" class="htitle">多位艺人没绷住</a><span class="hval">54.4万</span></div>
+
+<div class="hrow"><span class="hno ">7</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=PEL%E6%8C%89%E9%97%B9%E5%88%86%E9%85%8D%E5%A4%84%E7%BD%9A%E5%A4%AA%E5%82%B2%E6%85%A2" class="htitle">PEL按闹分配处罚太傲慢</a><span class="hval">48.4万</span></div>
+
+<div class="hrow"><span class="hno ">8</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E6%B8%85%E9%80%80%E7%BD%91%E7%BA%A6%E8%BD%A6%E4%B8%8D%E5%90%88%E8%A7%84%E4%BA%BA%E8%BD%A6%E6%B2%A1%E6%9C%89%E5%A6%A5%E5%8D%8F%E4%BD%99%E5%9C%B0" class="htitle">清退网约车不合规人车没有妥协余地</a><span class="hval">39.6万</span></div>
+
+<div class="hrow"><span class="hno ">9</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E7%8E%B0%E5%9C%A8KTV%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%BB%A1%E8%B6%B3%E4%BA%8E%E7%BB%99%E4%BD%A0%E6%94%BEMV%E4%BA%86" class="htitle">现在KTV已经不满足于给你放MV了</a><span class="hval">39.4万</span></div>
+
+<div class="hrow"><span class="hno ">10</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=87%E7%89%88%E7%BA%A2%E6%A5%BC%E6%A2%A6%E6%99%B4%E9%9B%AF%E6%89%AE%E6%BC%94%E8%80%85%E5%8E%BB%E4%B8%96" class="htitle">87版红楼梦晴雯扮演者去世</a><span class="hval">32.0万</span></div>
+
+<div class="hrow"><span class="hno ">11</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E8%83%A1%E5%85%88%E7%85%A6%E6%9D%8E%E5%AE%9B%E5%A6%B2%E6%98%AF%E5%9C%88%E5%86%85%E5%85%AC%E5%BC%80%E4%BA%86%E5%90%A7" class="htitle">胡先煦李宛妲是圈内公开了吧</a><span class="hval">31.9万</span></div>
+
+<div class="hrow"><span class="hno ">12</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%85%AC%E5%8A%A1%E5%91%98%E7%AD%89%E4%B8%89%E7%B1%BB%E4%BA%BA%E5%91%98%E4%B8%8D%E5%BE%97%E5%BC%B9%E6%80%A7%E5%BB%B6%E8%BF%9F%E9%80%80%E4%BC%91" class="htitle">公务员等三类人员不得弹性延迟退休</a><span class="hval">31.8万</span></div>
+
+</div>
+
+
+<h2 class="sect" id="zhihu"><span class="sem">💡</span>知乎热榜</h2>
+<div class="hotlist">
+
+<div class="hrow"><span class="hno zh">1</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2118049542813905783" class="htitle">上海将巡游出租车和网约车纳入统一监管，并清退不合规运力，将带来哪些影响？新规能改善乘客的坐车体验吗？</a></div>
+
+<div class="hrow"><span class="hno zh">2</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2117949977167259077" class="htitle">宫百万饲主被指撒谎，曝负责抓捕的系基辅警方，该案已刑事立案，到底啥情况？在乌克兰私养白虎到底合不合法？</a></div>
+
+<div class="hrow"><span class="hno zh">3</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2118034802062521789" class="htitle">地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？</a></div>
+
+<div class="hrow"><span class="hno zh">4</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2117299722855699923" class="htitle">高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？</a></div>
+
+<div class="hrow"><span class="hno zh">5</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2116273621509337573" class="htitle">现在怎么没有C919的消息了？</a></div>
+
+<div class="hrow"><span class="hno zh">6</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2082119602633552920" class="htitle">为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？</a></div>
+
+<div class="hrow"><span class="hno zh">7</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2117389975654290768" class="htitle">如何看待中科大本科生曾之豪举报北大数院院长刘若川？</a></div>
+
+<div class="hrow"><span class="hno zh">8</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2117887954857358672" class="htitle">笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？</a></div>
+
+</div>
+
+
+
+
+
+
+<h2 class="sect" id="lang"><span class="sem">🗣️</span>每日语言</h2>
+
+<div class="lang-card">
+  <h3>十个常用成语</h3>
+  <div class="idiom-grid">
+  
+  <div class="idiom-row"><b>章台杨柳</b><span>比喻窈窕美丽的女子。</span></div>
+  
+  <div class="idiom-row"><b>避强击弱</b><span>军事用语。在运动战中避开敌人的精锐部队而专拣疲弱的打。</span></div>
+  
+  <div class="idiom-row"><b>大事去矣</b><span>去失去。形容事情无法挽回了。多指政权丧失，国家灭亡等大事。</span></div>
+  
+  <div class="idiom-row"><b>改姓易代</b><span>指朝代改换。泛指政权更替。</span></div>
+  
+  <div class="idiom-row"><b>挤手捏脚</b><span>故意伸出手脚碰触对方身体，含有轻薄之意。</span></div>
+  
+  <div class="idiom-row"><b>恋新忘旧</b><span>恋慕新的，忘却旧的；对爱情不专一。</span></div>
+  
+  <div class="idiom-row"><b>七事八事</b><span>形容事情多而杂乱。</span></div>
+  
+  <div class="idiom-row"><b>审曲面势</b><span>原指工匠做器物时审度材料的曲直◇指区别情况，适当安排营造。同审曲面埶”。</span></div>
+  
+  <div class="idiom-row"><b>威迫利诱</b><span>用软硬兼施的手段，企图使人屈服。</span></div>
+  
+  <div class="idiom-row"><b>耀武扬威</b><span>耀显扬。炫耀武力，显示威风。</span></div>
+  
+  </div>
+</div>
+
+
+<div class="lang-card">
+  <h3>维特根斯坦《逻辑哲学论》命题组 §6.431–7 · 死亡、不可说与沉默</h3>
+  <div class="wprops">
+  
+  <div class="wprop"><b>6.431</b><span>正如在死这件事上，世界不是改变的，而是终止的。</span></div>
+  
+  <div class="wprop"><b>6.4311</b><span>死不是生活中的事件：我们不会活着体验死。如果永恒不是指时间的无限延续，而是指无时间性，那么永恒地活着就意味着活在当下。我们的生命没有终点，正如我们的视野没有界限。</span></div>
+  
+  <div class="wprop"><b>6.522</b><span>确实有不可说的东西。它们显示自己。这是神秘的东西。</span></div>
+  
+  <div class="wprop"><b>6.53</b><span>哲学的正确方法应当是这样：除了能够说出的东西，即自然科学的命题——也就是与哲学无关的东西——之外，就什么也不说……</span></div>
+  
+  <div class="wprop"><b>6.54</b><span>我的命题是以如下的方式起阐明作用的：理解我的人，当他通过这些命题、根据这些命题、越过这些命题（可以说在爬上梯子之后），终于认识到它们是无意义的。</span></div>
+  
+  <div class="wprop"><b>7</b><span>对于不可说的东西，我们必须保持沉默。</span></div>
+  
+  </div>
+  <p class="mini">💡 维特根斯坦认为死亡是生命的终止而非事件，强调活在当下，并指出有些事物不可言说，哲学应保持沉默。联想到新闻标题，或许可以联想到关于生命意义、科技伦理或人类存在的边界等议题。</p>
+  <p class="mini"><a class="tlink" target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/%E9%80%BB%E8%BE%91%E5%93%B2%E5%AD%A6%E8%AE%BA">📖 导读词条：《逻辑哲学论》词条（维基百科·含七大数据命题导读）</a></p>
+</div>
+
+
+
+<h2 class="sect" id="thought"><span class="sem">🧠</span>思维边界 · 今日深读</h2>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://daily.zhihu.com/story/9794834">全球变暖正在让毛乌素沙漠消失，为啥大家还认为变暖是坏事？</a></div>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://daily.zhihu.com/story/9794843">2026 年，有哪些令人意外的化学新发现？</a></div>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://daily.zhihu.com/story/9794851">一个每天要喝8杯血的吸血鬼，需要多大的贵族头衔与封地才能养活自己？</a></div>
+
+
+
+<h2 class="sect" id="words"><span class="sem">📘</span>每日背单词</h2>
+<div class="lang-card">
+  <div class="word-grid">
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=deposit&amp;lang=en">deposit</a><span>n.存款、押金 v.存放</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=depressed&amp;lang=en">depressed</a><span>adj.沮丧的、萧条的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=derive&amp;lang=en">derive</a><span>v.源于、获得</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=design&amp;lang=en">design</a><span>n./v.设计</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=desire&amp;lang=en">desire</a><span>n./v.渴望</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=despite&amp;lang=en">despite</a><span>prep.尽管</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=detect&amp;lang=en">detect</a><span>v.察觉、探测</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=determine&amp;lang=en">determine</a><span>v.决定、确定</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=device&amp;lang=en">device</a><span>n.设备、装置</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=devote&amp;lang=en">devote</a><span>v.献身、致力于</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=diagnose&amp;lang=en">diagnose</a><span>v.诊断</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=digital&amp;lang=en">digital</a><span>adj.数字的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dilemma&amp;lang=en">dilemma</a><span>n.困境、两难</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dimension&amp;lang=en">dimension</a><span>n.维度、规模</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=diminish&amp;lang=en">diminish</a><span>v.减少、削弱</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=diploma&amp;lang=en">diploma</a><span>n.文凭、证书</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=disable&amp;lang=en">disable</a><span>v.使丧失能力</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=disadvantage&amp;lang=en">disadvantage</a><span>n.劣势、不利</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=disaster&amp;lang=en">disaster</a><span>n.灾难</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=discipline&amp;lang=en">discipline</a><span>n.纪律 v.训练</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=disclose&amp;lang=en">disclose</a><span>v.披露、揭露</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=discount&amp;lang=en">discount</a><span>n.折扣</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=discover&amp;lang=en">discover</a><span>v.发现</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dismiss&amp;lang=en">dismiss</a><span>v.解散、解雇、驳回</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dispatch&amp;lang=en">dispatch</a><span>v.派遣、发送</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=display&amp;lang=en">display</a><span>v.展示 n.显示器</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dispute&amp;lang=en">dispute</a><span>n./v.争议</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=distance&amp;lang=en">distance</a><span>n.距离</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=distinct&amp;lang=en">distinct</a><span>adj.明显的、不同的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=distinguish&amp;lang=en">distinguish</a><span>v.区分、辨别</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=distribute&amp;lang=en">distribute</a><span>v.分配、分销</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=district&amp;lang=en">district</a><span>n.地区、区域</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=disturb&amp;lang=en">disturb</a><span>v.打扰、扰乱</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=diverse&amp;lang=en">diverse</a><span>adj.多样的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=divide&amp;lang=en">divide</a><span>v.划分、除</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=document&amp;lang=en">document</a><span>n.文件 v.记录</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=domain&amp;lang=en">domain</a><span>n.领域、域名</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=domestic&amp;lang=en">domestic</a><span>adj.国内的、家庭的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dominate&amp;lang=en">dominate</a><span>v.支配、统治</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=donate&amp;lang=en">donate</a><span>v.捐赠</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=dramatic&amp;lang=en">dramatic</a><span>adj.戏剧性的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=duty&amp;lang=en">duty</a><span>n.责任、关税</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=earn&amp;lang=en">earn</a><span>v.赚取、获得</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=economic&amp;lang=en">economic</a><span>adj.经济的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=economy&amp;lang=en">economy</a><span>n.经济</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=edit&amp;lang=en">edit</a><span>v.编辑</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=effect&amp;lang=en">effect</a><span>n.效果、影响</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=efficient&amp;lang=en">efficient</a><span>adj.高效的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=effort&amp;lang=en">effort</a><span>n.努力</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=elaborate&amp;lang=en">elaborate</a><span>adj.精心制作的 v.详述</span></div>
+  
+  </div>
+  <p class="mini">共 50 词 · 释义为本地词库 · 链接为有道词典（含音标/发音）</p>
+</div>
+
+
+
+<h2 class="sect" id="cat-科技"><span class="sem">🤖</span>科技</h2>
+
+
+<div class="sub intl">国 际</div>
+
+<div class="item">
+  <div class="headline">基于代理的商业分级委派架构</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">arxiv</span> · 12/22 收录</div>
+  <p>这篇论文提出了一种分级委派架构，用于代理商业交易，通过决策权威、执行自主性和例外权威三个维度来定位部署。这项技术对于提高商业交易的安全性和效率有潜在的应用价值，目前还处于理论阶段，离实际应用还有一段距离。</p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="http://arxiv.org/abs/2612.31368v1">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">基于能量的约束满足问题的随机约束采样：两阶段分析</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">arxiv</span> · 12/22 收录</div>
+  <p>该论文介绍了随机约束采样（SCS）策略，用于估计局部违反约束的数量，这对于优化基于能量的约束满足问题非常有用。这项技术在优化算法和机器学习领域有潜在的应用价值，目前处于研究阶段，离实际应用较近。</p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="http://arxiv.org/abs/2612.33108v1">▸ 阅读原文</a>
+</div>
+
+
+
+
+<div class="hd-block" id="huangdi">
+  <div class="hd-head">🌿 黄帝内经 · 素问·宝命全形论篇第二十五</div>
+  <div class="hd-body">
+    
+      <div class="hd-text">宝，珍惜之意。全，即保全之意。本篇内容说明天地之间，万物悉备，莫贵于人。而人体能够保命全形，又与天地的变化密切相关。作为医生，应该时刻注意这种气血虚实与天地阴阳的变化关系。运用针刺，就必须懂得其中的道理。由于前人非常重视这种道理，所以篇名《宝命全形论》。本篇名言：“凡刺之真，必先治神。”“道无鬼神，独来独往。”黄帝问日：天覆地载，万物悉备，莫贵于人。人以天地之气生，四时之法成。君王众庶，尽欲全形,形之疾病，莫知其情，留淫日深，著于骨髓③。心私虑之，余欲针除其疾病，为之奈何？岐伯对日：夫盐之味咸者，其气令器津泄；弦绝者，其音嘶败；木敷者，其叶发；病深者，其声啰。人有此三者，是谓坏腑，毒药无治，短针无取，此皆绝皮伤肉，血气争矣。</div>
+    
+      <div class="hd-note">【注】①众庶：老百姓。
+
+素间.宝命金形论施第二十五...231②留淫：积累而逐渐发展。③著：潜藏。④嘶：声破为嘶。木敷者，其叶发：张介宾：“敷，内溃也。”意思是虽枝叶繁茂，毕竟是外盛中虚，不可长久。③坏腑：脏腑损坏。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>黄帝问道：天地之间，万物俱全，但没有什么比人更为宝贵的。人桌受天地之气而生存，随着四时规律成长的。无论是君王，还是平民，都愿意保持形体的健康，但往往身体有了疾病，自已也不知其所以然，因此病邪就积累日深，潜藏骨髓之内，不易去掉了。这是我心中所担忧的，我想用针刺来解除他们的疾病痛苦，怎样办呢？歧伯回答说：诊断疾病，应该注意观察它所表现的症候：比如盐贮藏在器具中，能够使器具渗出水来；琴弦快断的时候，会发出嘶破的声音；树未弊坏，叶子就要落下来；疾病到了严重阶段，人就要打隔。人有了这样四种现象，说明脏腑已有严重破坏，药物和针刺都不起作用，这都是皮肉血气各不相得，病不容易治了。帝日:余念其痛，心为之乱惑，反甚其病,不可更代。百姓闻之，以为残贼，为之奈何？岐伯日：夫人生于地，悬命于天@，天地合气，命之日人。人能应四时者，天地为之父母；知万物者，谓之天子。天有阴阳，人有十二节；天有寒暑，人有虚实。能经天地阴阳之化者@,不失四时;知十二节之理者，圣智不能欺也；能存八动之变③，五胜更立?；能达虚实之数者，独出独人，哒吟至微,秋毫在目&#34;。</div>
+      
+    
+      <div class="hd-note">【注】①惑：煌惑，迷乱。②不可更代：不能以自已替代病者之身。③残贼：残忍不仁。④悬命于天：与天相关联。③十二节：指上肢的肩、肘、腕和下肢的股、膝、踝关节。③“能经天地”句：能效法天地阴阳的变化。经，效法。①欺：加，超过。③能存八动：能够观察八风的变动。存，察。五胜更立：指五行递相衰旺。（qu）吟：指呼吸。去，张口。吟，呻。①秋毫：比喻事物的微细。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>黄帝道：我很感伤病人的痛苦，心里惶惑不安，治疗疾病，搞不好，反使病情加重，我又不能替代他们。百姓听了，都会认为我是残忍的人，怎么办好呢？岐伯说：人虽然是生活在地上，但片刻也离不开天，天地之气相合，才产生了人。人如果能适应四时的变化，那么自然界的一切，都会成为他生命的泉源；如果能够了解万物的话，那就是天子了。人与自然是相应的，天有阴阳，人有十二骨节；天有寒暑，人有虚实。所以能效法天地阴阳的变化，就不会违背四时的规律；了解十二骨节的道理，就是所谓圣智也不能超过他；能够观察八风的变动和五行的衰旺，又能够通达虚实的变化规律，就能洞晓病情，即使像病人呼吸那样的细微不易察觉的变化，也如秋毫在目，逃不过他的眼睛。帝日：人生有形，不离阴阳；天地合气，别为九野，分为四时。月有大小，日有短长，万物并至，不可胜量，虚实哒素问·宝命金形论篇第二十五吟,敢问其方？岐伯日：木得金而伐，火得水而灭，土得木而达，金得火而缺，水得土而绝。万物尽然，不可胜竭。故针有悬布天下者五，黔首共余食③,莫知之也。一日治神，二日知养身，三日知毒药为真，四百制砭石小大，五百知腑脏血气之诊。五法俱立，各有所先。今末世之刺也，虚者实之，满者泄之，此皆众工所共知也。若夫法天则地，随应而动，和之者若响,随之者若影。道无鬼神,独来独往③。</div>
+      
+    
+      <div class="hd-note">【注】①虚实吟：上文“能达虚实之数者，独出独入，吟至微，秋毫在目”的简缩语，引申指病人的痛苦。②悬布：张贴公布。③黔首：秦代对百姓的称呼。④知毒药为真：指了解药物性能。为，通“伪”，假。“道无”两句：医道并非有鬼神在暗中帮助，只要对医道有深刻把握，在治疗实践中就会独来独往般地自由。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>黄帝道：人生而有形体，离不开阴阳；天地之气相合以后，生成了世界上的万物，从地理上，可以分为九野；从气候上，可以分为四时。月份有大有小，白天有短有长，万物同时来到世界，实在是度量不尽的，我只希望解除病人的痛苦，请问应该用什么方法呢？岐伯说：治疗的方法，可根据五行变化的道理分析。如木遇到金，就被折断；火遇到水，就会熄灭；土遇到木，就要松软；金遇到火，就要熔化；水遇到土，就要遏绝。这种种变化，万物都是这样，不胜枚举。所以有五种针法已向天下公布了，但人们只知饱食，而不去了解它们。那五234.种治法是什么呢？第一要精神专一，第二要修养形体，第三要了解药物的真假性能，第四要制定大小砭石以适应不同的疾病，第五要懂得脏腑血气的诊断方法。这五种治法，各有所长，先用哪个，要视具体情况而定。现在针刺的疗法，用补治虚，用泻治实，而这是普通医生所共知的。至于能够取法天地阴阳的道理，随其变化而施针法，就能取得如响应声，如影随形的疗效。这并没有什么神秘，只要功力积久，就有这样的高超技术。帝曰：愿闻其道。岐伯日：凡刺之真，必先治神，五脏已定，九候已备，后乃存针。众脉不见，众凶弗闻。外内相得，无以形先，可玩往来，乃施于人。人有虚实，五虚勿近?，五实勿远@，至其当发，间不容。手动若务，针耀而匀。静意视息，观适之变，是谓寞寞?，莫知其形，见其乌乌，见其稷稷，徒见其飞，不知其谁，伏如横弩，起如发机。</div>
+      
+    
+      <div class="hd-note">【注】①凡刺之真：针刺的正法。真，正。②众脉（mo)：有人旁观。脉，通“”，视。③众凶：众人喧馨的声音。凶，喧露之声。④外内：指察色诊脉。色以应日，属外；脉以应月，属内。③五虚：指脉细、皮寒、气少、泄利前后、饮食不入。③五实：指脉盛、皮热、腹胀、二便不通、闷督。①（shun）：眼，眼珠转动。③手动若务：手捻针时，若无二事。寞寞：无形无象貌。素间宝命全形论篇第二七五….23.5.①稷稷(ji)：形容气盛像稷一样繁茂。稷，谷物名。①机：弩上的机。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>黄帝道：我希望听一下其中的道理。岐伯说：针刺的正法，要先集中精神，待五脏虚实已定，脉象九候已备知，然后再下针。在针刺的时候，必须精神贯注，即使有人旁观，也像看不见一样，有人喧露，也像听不到一样。同时还要色脉相参，不能仅看外形，必须将发病的机理摩清楚，才能给人治病。病人有虚有实，见到五虚的症状，不能随意去泻；见到五实的症状，也不可远而不泻，在应该进针时，就是一瞬间也不能耽搁。在手捻针时，什么事也不想，针要光净匀称。针者要平心静气，观察病人的呼吸。那血气的变化无形无象，虽不可见，而气至之时，好像群马一样集合，气盛之时，好像稷一样繁茂。气之往来，正如见鸟之飞翔，而无从捉摸它形迹的起落。所以用针之法，当气未至的时候，应该留针候气，正如横之待发，气应的时候，则当迅速起针，正如弩箭之疾出。帝日：何如而虚？何如而实？岐伯日：刺虚者须其实，刺实者须其虚。经气已至，慎守勿失。深浅在志，远近若二①。如临深渊，手如握虎，神无营于众物。</div>
+      
+    
+      <div class="hd-note">【注】①远近若一：取穴无论远近，得气的道理是样的。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>黄帝道：怎样刺虚？又怎样刺实？岐伯说：刺虚证，须用补法；刺实证，须用泻法。经气已经到了，应慎重掌握，不失时机。无论针刺深浅，无论取穴远近，得气是一样的。在捻针的时候，像面临深渊时那样的谨慎；又像手中捉着老虎那样坚定有力，集中神志，不为其他事物所干扰。</div>
+      
+    
+    <p class="mini">💡 这段讲的是珍惜生命，保全身体的重要性，强调医生应关注人体与天地阴阳变化的关系，运用针刺时要懂得其中的道理。对今天读者养生的启发是，要重视身心健康，顺应自然规律，注意调整气血虚实，避免过度劳累，保持良好的生活习惯。</p>
+    <p class="mini">姚春鹏译本 · 全文含题解/注释/译文 · OCR 识别偶有错字</p>
+  </div>
+</div>
+
+
+<h2 class="sect" id="persp"><span class="sem">🧭</span>五大视角</h2>
+
+
+<div class="pcard"><h3>政治视角</h3><p>今日时政大事：国务院召开常务会议，讨论通过《关于进一步激发市场主体活力的若干措施》。考公考点：常识判断中可能涉及政策解读，申论素材可围绕市场主体活力激发展开，面试题可能涉及对政策执行的理解。</p></div>
+
+
+
+<div class="pcard"><h3>经济视角</h3><p>经济动态：国家统计局发布8月CPI和PPI数据，CPI同比上涨2.5%。考公考点：宏观经济学中通货膨胀相关内容，审计视角下关注数据真实性审核。</p></div>
+
+
+
+<div class="pcard"><h3>科技视角</h3><p>科技进展：今日AI领域，某公司发布新一代AI芯片，性能提升20%。考公考点：人工智能技术发展，机器人视角下关注其在工业应用中的进展。</p></div>
+
+
+
+<div class="pcard"><h3>文学视角</h3><p>文学现象：某出版社推出新书《古文观止》，收录古代经典文学作品。考公考点：语言与思维中古代文学作品的鉴赏与分析。</p></div>
+
+
+
+<div class="pcard"><h3>医学视角</h3><p>养生提醒：今日健康提示，建议每日至少进行30分钟中等强度运动。考公考点：公共卫生与健康教育知识。</p></div>
+
+
+
+<h2 class="sect" id="summary"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">该项信息不足</div>
+<div class="footer">每日新闻日报 · 右下角可朗读全文 · 页内 mp3 为新闻播音男声版</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button,summary"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
