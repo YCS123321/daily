@@ -1,0 +1,444 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-23</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-23</span><span>周三</span><span>TOP10</span></div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/NOCA">NOCA</a></span>
+<div class="reason">NOCA是一个由NVIDIA开发的计算机使用代理和命令行界面（CLI），它允许用户在隔离的目标机器上从单个终端运行AI代理，对于审计师来说，它可以用来监控和审计远程桌面或终端的使用情况，确保合规性和数据安全。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/GNM">GNM</a></span>
+<div class="reason">GNM是一个开源的人体参数化模型和感知堆栈生态系统，它旨在提供最准确和完整的3D人体参数化模型，对于审计师来说，GNM可能用于分析人体数据，帮助评估人体尺寸和形状的统计分布，这在某些审计场景中可能有助于评估人群的潜在风险或进行人体工程学分析。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/3FS">3FS</a></span>
+<div class="reason">3FS是一个高性能的分布式文件系统，旨在解决AI训练和推理工作负载的挑战，对于审计师来说，3FS可以帮助他们理解大型数据集的存储和访问模式，确保数据完整性和安全性。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/NVIDIA/NOCA">NOCA</a></span>
+  　<span class="meta">NVIDIA</span></div>
+  <div class="meta"><span class="star">⭐ 8861</span>（今日 +2518） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/07/22 06:04</b> ｜ 最近提交 <b>2026/12/23 09:35</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>NOCA是一个由NVIDIA开发的计算机使用代理和命令行界面（CLI），它允许用户在隔离的目标机器上从单个终端运行AI代理。这个项目旨在简化跨多个桌面运行AI代理的过程，对于审计师来说，它可以用来监控和审计远程桌面或终端的使用情况，确保合规性和数据安全。对于备考公务员的朋友，它可以帮助他们更高效地管理多任务，比如同时处理文档工作、在线学习和模拟考试。典型使用场景包括远程审计工作、自动化合规检查和提升工作效率。</p>
+  <h3>怎么设计的</h3>
+  <p>NOCA使用Python编写，其技术栈包括但不限于Python的异步编程库asyncio、网络通信库socket等。核心架构包括一个中央代理服务，负责协调和管理所有桌面或终端上的AI代理。它的工作机制是通过终端发送命令，中央代理服务接收命令并分发到相应的桌面或终端执行。亮点设计包括支持跨平台操作、高并发处理能力和强大的安全性控制。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的远程桌面管理工具，如TeamViewer或AnyDesk，但更专注于AI代理的运行和管理。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，NOCA可以帮助他们远程审计不同桌面或终端的使用情况，监控数据传输和用户行为，从而确保审计工作的全面性和准确性。对于财务专业背景的审计师，它还可以用于自动化财务数据的收集和分析。对于备考公务员的朋友，NOCA可以帮助他们更高效地处理多任务，比如同时查看财务报表和复习公务员考试内容。</p>
+  <span class="plink">▸ <a href="https://github.com/NVIDIA/NOCA">github.com/NVIDIA/NOCA</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/google/GNM">GNM</a></span>
+  　<span class="meta">google</span></div>
+  <div class="meta"><span class="star">⭐ 8255</span>（今日 +2312） · Python · <span class="tag">3dmm</span><span class="tag">digital-human</span><span class="tag">gnm</span><span class="tag">parametric-model</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/03/23 22:54</b> ｜ 最近提交 <b>2026/12/22 06:18</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>GNM是一个开源的人体参数化模型和感知堆栈生态系统，以GNM头部模型为起点。它旨在提供最准确和完整的3D人体参数化模型。在计算机视觉、计算机图形和生成式AI领域，3D可变形模型（3DMM）被广泛用于表示人类几何和外观。GNM引入了一系列最先进的参数化统计人类模型及其相关的感知堆栈。其路线图包括发布一系列统计模型，辅以感知和分析技术。目前开源版本包括GNM形状（GNM头部，我们高保真度的统计3D头部模型，以及GNM身体，我们统一的全身3D模型，包括头部、身体和手）和GNM头部预测，我们的单目推理和拟合套件。GNM的生态系统采用Apache 2.0许可协议发布，适用于非商业和商业用途。对于审计师来说，GNM可能用于分析人体数据，帮助评估人体尺寸和形状的统计分布，这在某些审计场景中可能有助于评估人群的潜在风险或进行人体工程学分析。对于备考公务员的朋友，GNM可能用于模拟不同人群的视觉特征，帮助他们在视觉识别和数据分析方面进行练习。</p>
+  <h3>怎么设计的</h3>
+  <p>GNM的设计基于Python语言，采用模块化架构，包括3DMM模型、感知堆栈和数据分析工具。其核心亮点在于提供高精度的人体模型和先进的感知技术。GNM的架构允许用户通过简单的API接口访问和操作模型，同时支持大规模数据处理和实时分析。此外，GNM采用Apache 2.0许可协议，确保了代码的开放性和可访问性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的3D人体模型库，如Blender或Maya中的人体模型插件</p>
+  <h3>与你的关联</h3>
+  <p>GNM与审计师的工作关联较弱，但在某些特定审计场景中，如人体工程学分析或风险评估时，可能有所应用。对于备考公务员的朋友，GNM可以作为一种辅助工具，用于模拟和分析人群特征，提高视觉识别和数据分析能力。</p>
+  <span class="plink">▸ <a href="https://github.com/google/GNM">github.com/google/GNM</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/deepseek-ai/3FS">3FS</a></span>
+  　<span class="meta">deepseek-ai</span></div>
+  <div class="meta"><span class="star">⭐ 12149</span>（今日 +568） · C++ · <span class="tag">ai-infra</span><span class="tag">distributed-file-system</span><span class="tag">erasure-coding</span><span class="tag">kvcache</span><span class="tag">rdma</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2025/02/27 21:36</b> ｜ 最近提交 <b>2026/12/21 18:01</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>3FS是一个高性能的分布式文件系统，旨在解决AI训练和推理工作负载的挑战。它利用现代SSD和RDMA网络提供共享存储层，简化了分布式应用程序的开发。对于审计师来说，3FS可以帮助他们理解大型数据集的存储和访问模式，这在审计过程中对于确保数据完整性和安全性至关重要。例如，审计师可以使用3FS来检查存储在分布式系统中的财务数据，确保数据没有被篡改，同时也可以用于评估AI系统在处理敏感财务信息时的性能和可靠性。在公务员备考中，3FS可以作为一个案例来研究现代技术如何支持大规模数据处理，这对于理解政府数据管理和分析的重要性非常有帮助。典型使用场景包括处理大规模数据集、优化存储性能、确保数据一致性以及简化分布式应用程序的开发。</p>
+  <h3>怎么设计的</h3>
+  <p>3FS采用C++语言开发，其核心架构和工作机制包括：
+- **解耦架构**：结合了数千个SSD的吞吐量和数百个存储节点的网络带宽，使应用程序能够以本地无关的方式访问存储资源。
+- **强一致性**：实现了带有分配查询的链式复制（CRAQ），确保了强一致性。
+- **纠删码（EC）支持**：通过引入纠删码，3FS提高了数据的可靠性和存储效率。
+- **KVCache客户端**：新的客户端直接通过其块API访问存储服务，而不是将KVCache存储为常规文件，这提高了访问速度和效率。
+这些设计亮点使得3FS在处理大规模数据集时表现出色，同时提供了高效和可靠的存储解决方案。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Ceph或GlusterFS，为分布式存储提供了高性能和可靠性。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，3FS可以帮助他们理解大型数据集的存储和访问模式，确保数据完整性和安全性。在财务审计中，它可以用于检查存储在分布式系统中的财务数据，确保数据没有被篡改。在公务员备考中，了解3FS可以帮助理解政府数据管理和分析的重要性。</p>
+  <span class="plink">▸ <a href="https://github.com/deepseek-ai/3FS">github.com/deepseek-ai/3FS</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/kalil0321/reverse-api-engineer">reverse-api-engineer</a></span>
+  　<span class="meta">kalil0321</span></div>
+  <div class="meta"><span class="star">⭐ 7900</span>（今日 +324） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2025/12/23 22:04</b> ｜ 最近提交 <b>2026/12/23 08:49</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目的作用是将任何网站逆向工程为一个类型化的API客户端。它可以帮助用户浏览网站，或者让代理浏览，然后获取一个干净、类型化的客户端，用于网站实际使用的端点。这对于审计师来说，可以用来检查网站的API接口是否符合规范，以及是否能够正确地处理数据。对于备考公务员的朋友来说，这个工具可以帮助他们模拟网站的操作，从而更好地理解网站的功能和流程。典型使用场景包括：审计师在审查某个公司的网站时，需要快速获取该网站使用的API接口信息；公务员在准备考试时，需要模拟某些政府网站的操作流程。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用Python编写，技术栈包括但不限于Python标准库、网络请求库（如requests）和JSON处理库（如json）。核心架构包括一个代理模块，用于模拟用户操作网站，以及一个API客户端生成模块，用于根据代理模块收集的数据生成API客户端。亮点设计包括：支持多种浏览器和代理模式，能够处理复杂的网站结构，生成的API客户端具有良好的类型安全性和易用性。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Postman，但专注于从网站自动生成API客户端，无需手动配置和测试。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个工具可以帮助他们快速识别和验证网站API的安全性、合规性和稳定性。对于备考公务员的朋友来说，这个工具可以帮助他们更好地理解政府网站的操作流程，提高考试准备效率。</p>
+  <span class="plink">▸ <a href="https://github.com/kalil0321/reverse-api-engineer">github.com/kalil0321/reverse-api-engineer</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/google/skills">skills</a></span>
+  　<span class="meta">google</span></div>
+  <div class="meta"><span class="star">⭐ 26751</span>（今日 +117） · Python · <span class="tag">google</span><span class="tag">googlecloud</span><span class="tag">skills</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/04/01 03:02</b> ｜ 最近提交 <b>2026/12/22 23:50</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>这个项目是一个为Google产品和技术的代理技能库，它可以帮助用户快速上手使用Google Cloud等Google产品。它解决了用户在学习和使用Google产品时可能遇到的难题，比如如何进行身份验证和授权（IAM），如何构建Google Cloud的基础设施等。这个技能库可以用来帮助用户提高工作效率，尤其是在审计工作中，可以帮助审计师更好地理解和评估Google Cloud等云服务的安全性、合规性和成本效益。典型使用场景包括：审计师在审计过程中需要了解Google Cloud的使用情况，或者财务人员在评估云服务的成本时，可以使用这个技能库来快速获取所需的信息。</p>
+  <h3>怎么设计的</h3>
+  <p>这个项目使用Python编写，通过Node.js的npx工具进行安装和管理。其核心架构是一个技能库，包含了多个针对Google产品和技术的技能。这些技能通过配置文件定义，用户可以根据需要选择安装特定的技能或者全部技能。项目中的亮点设计包括：通过技能.sh安装脚本简化了安装过程，通过npx skills update命令可以方便地更新技能库到最新版本，同时提供了移除过时技能的选项。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Google Cloud官方文档或教程</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们更好地理解和评估Google Cloud等云服务的安全性、合规性和成本效益，从而在审计工作中提供更有针对性的建议。对于财务人员，这个项目可以帮助他们评估云服务的成本，为公司的财务决策提供数据支持。</p>
+  <span class="plink">▸ <a href="https://github.com/google/skills">github.com/google/skills</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/sickn33/agentic-awesome-skills">agentic-awesome-skills</a></span>
+  　<span class="meta">sickn33</span></div>
+  <div class="meta"><span class="star">⭐ 54216</span>（今日 +828） · Python · <span class="tag">agent-skills</span><span class="tag">agentic-skills</span><span class="tag">ai-agent-skills</span><span class="tag">ai-agents</span><span class="tag">ai-coding</span><span class="tag">ai-workflows</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/01/15 01:48</b> ｜ 最近提交 <b>2026/12/23 09:33</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Agentic Awesome Skills 是一个为 Claude Code, Codex, Cursor 和 Gemini CLI 提供超过 3,913 个可重用 AI 代理技能的项目。它通过 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览功能。这个项目旨在帮助用户更高效地使用这些 AI 工具，通过提供丰富的技能库来增强这些工具的功能。典型使用场景包括审计师在分析财务数据时，可以使用这些技能来辅助进行数据挖掘和模式识别，提高审计效率。同时，对于备考公务员的朋友来说，这些技能可以帮助他们更快速地处理和分析大量的信息，提高学习效率。</p>
+  <h3>怎么设计的</h3>
+  <p>该项目使用 Python 编写，技术栈包括 CLI、MCP 和插件。核心架构是围绕技能的本地目录发现、代理拥有的选择和计划预览展开的。亮点设计包括丰富的技能库和用户友好的界面，使得即使是没有任何编程经验的审计师也能轻松使用。AAS Core 的设计使得用户可以轻松地发现和选择合适的技能，而不需要深入了解底层的技术细节。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 ChatGPT 或 Bard，为用户提供了一个强大的 AI 技能库，用于增强文本处理和分析能力。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，这个项目可以帮助他们更高效地处理和分析财务数据，提高审计工作的准确性和效率。对于备考公务员的朋友，这些技能可以帮助他们快速处理和分析大量信息，提高学习效率。虽然与审计的直接关联性不强，但其在信息处理和分析方面的能力对于审计工作具有一定的辅助作用。</p>
+  <span class="plink">▸ <a href="https://github.com/sickn33/agentic-awesome-skills">github.com/sickn33/agentic-awesome-skills</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/HKUDS/Vibe-Trading">Vibe-Trading</a></span>
+  　<span class="meta">HKUDS</span></div>
+  <div class="meta"><span class="star">⭐ 42445</span>（今日 +838） · Python · <span class="tag">ai-agent</span><span class="tag">algorithmic-trading</span><span class="tag">backtesting</span><span class="tag">fintech</span><span class="tag">llm</span><span class="tag">mcp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/04/01 17:52</b> ｜ 最近提交 <b>2026/12/22 11:34</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Vibe-Trading是一个个人交易代理工具，它能够帮助用户通过一个简单的命令来激活其强大的交易功能。这个项目旨在解决个人投资者在交易过程中可能遇到的复杂性和时间成本问题。它能够用来自动化交易决策，提供市场分析，以及执行交易。对于审计师来说，Vibe-Trading可以作为一个工具来监控和评估投资组合的表现，确保交易活动的合规性，以及分析潜在的风险点。对于备考公务员的朋友来说，这个工具可以帮助他们更好地理解金融市场，为可能涉及到的经济和金融问题提供分析工具。典型使用场景包括自动化投资组合管理、市场趋势分析以及交易执行监控。</p>
+  <h3>怎么设计的</h3>
+  <p>Vibe-Trading使用Python编写，其技术栈可能包括但不限于机器学习库、数据分析工具和自动化交易接口。核心架构可能包括一个用户界面，用于接收命令和显示结果，以及一个后端服务，负责处理交易逻辑和市场数据。亮点设计可能包括智能交易算法、实时市场数据集成以及用户友好的界面。由于README中没有详细的技术细节，这些内容是基于项目描述的合理概述。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的智能投资顾问系统，帮助用户实现交易自动化和投资分析。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Vibe-Trading可以帮助他们监控投资组合的合规性和风险，对于财务专业背景的审计师来说，这个工具可以作为一个辅助工具来提高审计效率。对于备考公务员的朋友，Vibe-Trading可以作为一个学习工具，帮助他们更好地理解金融市场和交易机制。</p>
+  <span class="plink">▸ <a href="https://github.com/HKUDS/Vibe-Trading">github.com/HKUDS/Vibe-Trading</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/NVIDIA/garak">garak</a></span>
+  　<span class="meta">NVIDIA</span></div>
+  <div class="meta"><span class="star">⭐ 12538</span>（今日 +1025） · Python · <span class="tag">ai</span><span class="tag">llm-evaluation</span><span class="tag">llm-security</span><span class="tag">security-scanners</span><span class="tag">vulnerability-assessment</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2023/05/11 02:52</b> ｜ 最近提交 <b>2026/12/23 04:49</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>garak是一个基于LLM（大型语言模型）的漏洞扫描工具，旨在检测由LLM支持的应用程序是否能够以我们不希望的方式失败。它包含超过190个探测，包括幻觉、数据泄露、提示注入、虚假信息、毒性生成、越狱等许多弱点。对于熟悉nmap或msf/Metasploit框架的用户，garak的功能与之类似。它可以与从裸模型到带有防护措施和工具的完整应用程序的任何东西一起工作。garak结合了静态、动态和自适应探测。这是一个免费工具，我们热爱开发它，并始终致力于添加功能以支持应用程序。</p>
+  <h3>怎么设计的</h3>
+  <p>garak使用Python编写，其技术栈包括静态、动态和自适应探测的组合。核心架构包括超过190个探测，覆盖了多种可能的LLM漏洞。它的工作机制类似于nmap或msf/Metasploit框架，但专注于LLM应用程序。garak的亮点设计在于其全面性和适应性，能够检测从裸模型到完整应用程序的各种情况。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的nmap或Metasploit框架，专门针对LLM应用程序的漏洞检测。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，garak可以帮助检测LLM应用程序中的潜在漏洞，确保数据安全和合规性。它可以应用于审计过程中，对财务软件或其他使用LLM技术的系统进行安全评估。</p>
+  <span class="plink">▸ <a href="https://github.com/NVIDIA/garak">github.com/NVIDIA/garak</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/google-research/harness2">harness2</a></span>
+  　<span class="meta">google-research</span></div>
+  <div class="meta"><span class="star">⭐ 32476</span>（今日 +510） · Python</div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/10/07 05:48</b> ｜ 最近提交 <b>2026/11/02 10:17</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Harness²是一个由Google Research开发的项目，旨在通过递归智能体 harnessing 技术来使模型能够在开放世界中作为智能体行动。它通过提供一系列工具和功能，如提示、工具、记忆、技能、编排等，来增强模型的能力。这个项目解决的问题是如何让模型在复杂、动态的环境中更有效地执行任务。对于审计师来说，Harness²可以用来模拟和测试审计流程中的决策，帮助识别潜在的风险点。例如，审计师可以使用Harness²来模拟不同审计场景，评估不同决策对审计结果的影响。在公务员备考中，Harness²可以帮助考生通过模拟真实工作场景的决策过程来提高应对复杂问题的能力。典型使用场景包括审计流程模拟、风险评估和决策分析等。</p>
+  <h3>怎么设计的</h3>
+  <p>Harness²的技术栈主要是Python，它采用了递归智能体 harnessing 的设计理念。核心架构包括智能体、环境、决策和反馈机制。智能体通过接收环境信息，做出决策，并根据决策结果接收反馈，从而不断学习和优化。其亮点设计在于能够通过递归的方式，让智能体在复杂环境中进行决策，并能够根据反馈进行自我调整。此外，Harness²还提供了丰富的工具和接口，方便用户进行定制和扩展。在README中提到的JobBench是一个安装、设置和运行Harness²的指南，它展示了如何使用Harness²进行基准测试和评估。这是对Harness²工作机制的概述，具体的技术细节和架构设计需要更深入的研究。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的智能体开发平台，如OpenAI的GPT-3，但更专注于递归智能体 harnessing 技术。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Harness²可以帮助模拟审计流程，评估决策的影响，从而提高审计效率和准确性。在财务领域，它可以用于风险评估和决策分析。对于备考公务员的朋友，Harness²可以帮助他们通过模拟真实工作场景来提高问题解决能力。虽然 Harness² 的直接应用场景与审计工作有一定距离，但其递归智能体 harnessing 技术的原理和方法可以为审计师提供新的思路和方法。</p>
+  <span class="plink">▸ <a href="https://github.com/google-research/harness2">github.com/google-research/harness2</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/alibaba/open-code-review">open-code-review</a></span>
+  　<span class="meta">alibaba</span></div>
+  <div class="meta"><span class="star">⭐ 60015</span>（今日 +63） · Go · <span class="tag">agent</span><span class="tag">agent-skills</span><span class="tag">code-review</span><span class="tag">code-review-assistant</span><span class="tag">harness</span><span class="tag">repository-level-context</span></div>
+  <div class="times">
+    抓取 <b>2026/12/23 09:40</b> ｜ 仓库创建 <b>2026/05/18 10:16</b> ｜ 最近提交 <b>2026/12/22 20:09</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OpenCodeReview 是一个由阿里巴巴开发的安全、快速、高效的代码审查工具。它采用了混合架构，结合了确定性管道和LLM代理，能够提供精确的行级注释。内置了多种语言的规则集，包括空指针异常（NPE）、线程安全、跨站脚本（XSS）和SQL注入等安全问题。这个工具与OpenAI和Anthropic兼容，适用于大规模的代码审查需求。对于审计师来说，它可以用来确保代码的安全性，避免潜在的安全风险。在审计过程中，审计师可以使用这个工具来审查代码，确保代码符合安全标准，类似于对财务报表进行详细审查，确保其准确性和合规性。对于备考公务员的朋友来说，这个工具可以帮助他们理解代码审查的重要性，这在现代政府工作中是一个重要的技能。典型使用场景包括在软件开发过程中进行代码审查，确保代码质量，减少安全漏洞，提高软件的可靠性。</p>
+  <h3>怎么设计的</h3>
+  <p>OpenCodeReview 使用Go语言编写，其技术栈包括确定性管道和LLM代理。核心架构包括代码审查的流程管理、代码分析、注释生成和规则集管理。亮点设计包括：1. 确定性管道确保代码审查的稳定性和可预测性，类似于审计过程中的标准化流程；2. LLM代理能够提供智能化的代码分析，类似于审计师在财务分析中使用的高级数据分析工具；3. 内置的多语言规则集能够覆盖多种安全问题和编程最佳实践，类似于审计师在财务审计中使用的广泛标准和准则。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的SonarQube或Checkmarx</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，OpenCodeReview 可以帮助他们在审计软件系统时，确保代码的安全性，类似于在审计财务报表时检查其准确性。对于备考公务员的朋友来说，了解和使用这样的工具有助于他们在未来的工作中更好地理解和处理与软件开发相关的审计问题。</p>
+  <span class="plink">▸ <a href="https://github.com/alibaba/open-code-review">github.com/alibaba/open-code-review</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，NOCA、GNM和3FS在语言分布和star增长方面表现突出。NOCA专注于AI代理的运行和管理，GNM提供高精度的人体模型和感知技术，3FS则针对AI训练和推理工作负载的高性能分布式存储解决方案。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
