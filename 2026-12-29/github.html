@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHub 每日热门 2026-12-29</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.7em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.3em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.note{border:1px solid var(--hair);padding:6px 10px;font-size:.8em;
+      color:#7a6208;background:#fbf6e4;margin:8px 0}
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.1em;
+        margin:24px 0 10px;letter-spacing:.3em;font-weight:900}
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink)}
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.hot{padding:9px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.92em;margin-top:4px}
+.pname{font-weight:700;font-size:1.04em}
+.pname a{color:var(--ink);text-decoration:none}
+.pname a:hover{color:var(--blue)}
+.card{padding:12px 0 14px;border-bottom:1px solid var(--hair)}
+.card:last-child{border-bottom:none}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .star{color:#8a6d1a;font-weight:600}
+.times{border:1px solid var(--hair);padding:6px 10px;font-size:.78em;
+       color:#5c5749;margin:6px 0;background:#fcfaf3;
+       font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.times b{color:var(--ink)}
+.tag{display:inline-block;border:1px solid var(--gray);color:var(--gray);
+     padding:0 5px;font-size:.74em;margin:0 4px 2px 0}
+.card h3{margin:10px 0 2px;font-size:.9em;color:var(--red);
+         letter-spacing:.15em;font-weight:900}
+.card p{margin:4px 0;text-align:justify}
+.plink a{color:var(--blue);text-decoration:none;font-size:.85em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/紫徽章/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .note{background:#fff8e6;border:1px solid #f0e2a0;border-radius:6px}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .card{border-bottom:1px solid #f0f0f0}
+body.finance .pname a{color:#1a4f9c}
+body.finance .times{background:#f8f9fb;border:none;border-radius:6px}
+body.finance .tag{background:#eef4ff;color:#2f6fdd;border:none;border-radius:3px}
+body.finance .card h3{color:#6e40c9;letter-spacing:0;font-size:.95em}
+body.finance .summary-card{background:#fffbe8;border:1px solid #f0e2a0;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{border:none;border-radius:22px;background:#e03328;
+        color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:12px}
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.62}
+body.finance .sheet{background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.08);
+        padding:14px 16px 26px}
+body.finance .masthead h1{font-size:1.3em;letter-spacing:.06em}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:none;justify-content:center;gap:14px;
+        color:#888;font-size:.82em}
+body.finance h2.sect{letter-spacing:.05em;font-size:1.02em;gap:8px;margin:22px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{border-top:none}
+body.finance h2.sect::after{display:none}
+body.finance .card{border-bottom:1px solid #f2f2f2}
+body.finance .pname a{color:#1a4f9c}
+body.finance .pname a:hover{color:#2f6fdd}
+body.finance .badge{background:#6e40c9;border-radius:4px}
+body.finance .times{border:1px solid #f0f0f0;background:#f8f9fb;border-radius:6px}
+body.finance .card h3{color:#6e40c9;letter-spacing:.02em}
+body.finance .tag{border:none;background:#eef4ff;border-radius:3px}
+body.finance .plink a{color:#2f6fdd}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+<div class="masthead">
+  <h1>GitHub 每日热门</h1>
+  <div class="motto">TRENDING · 每项深度介绍</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-29</span><span>周二</span><span>TOP10</span></div>
+
+
+<h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot"><span class="badge">1</span><span class="pname"><a href="https://github.com/agent-sprite-forge">agent-sprite-forge</a></span>
+<div class="reason">展示了如何利用AI技术进行创意内容生成，对审计过程中的数据分析和报告的视觉化有借鉴意义。</div></div>
+
+<div class="hot"><span class="badge">2</span><span class="pname"><a href="https://github.com/Horizon">Horizon</a></span>
+<div class="reason">为审计师提供个性化新闻推荐，帮助快速获取行业动态和法规更新，提高工作效率。</div></div>
+
+<div class="hot"><span class="badge">3</span><span class="pname"><a href="https://github.com/Decepticon">Decepticon</a></span>
+<div class="reason">为安全团队提供自动化黑客代理工具，用于网络安全测试和评估，对审计过程中的安全性检查有帮助。</div></div>
+
+
+<h2 class="sect"><span class="sem">📦</span>今日项目详解</h2>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/0x0funky/agent-sprite-forge">agent-sprite-forge</a></span>
+  　<span class="meta">0x0funky</span></div>
+  <div class="meta"><span class="star">⭐ 11675</span>（今日 +1492） · Python · <span class="tag">agent-skills</span><span class="tag">antigravity</span><span class="tag">claude-code</span><span class="tag">codex</span><span class="tag">gemini</span><span class="tag">grok</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/04/24 04:52</b> ｜ 最近提交 <b>2026/12/28 21:38</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Agent Sprite Forge是一个使用Python编写的技术项目，它可以将请求转换成2D游戏艺术，包括角色、动作、地图，甚至可以在浏览器中玩的全游戏。这个项目适用于 Claude Code、Codex、Grok 和 Antigravity 等AI工具，只需要一个AI订阅，无需API密钥。对于审计师来说，这个项目可能不直接相关，但它展示了如何利用AI技术进行创意内容生成，这在审计过程中对数据分析和报告的视觉化可能有一定的借鉴意义。例如，审计师可以使用这个工具来创建演示文稿中的图表或动画，以更直观地展示数据趋势或流程。</p>
+  <h3>怎么设计的</h3>
+  <p>Agent Sprite Forge的技术栈主要是Python，它的工作机制是将用户的请求转化为2D游戏艺术。核心架构包括AI模型处理请求，生成相应的游戏元素，并通过浏览器展示。这个项目的亮点设计在于其与AI的结合，能够自动生成游戏内容，减少了人工设计的工作量。此外，它支持多种语言，方便不同地区的用户使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的游戏设计工具，如GameMaker或Unity。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师而言，该项目与日常工作的直接关联性较弱，但可以作为一个案例来了解AI在创意设计领域的应用，以及如何利用技术提升审计报告的视觉效果。</p>
+  <span class="plink">▸ <a href="https://github.com/0x0funky/agent-sprite-forge">github.com/0x0funky/agent-sprite-forge</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/Thysrael/Horizon">Horizon</a></span>
+  　<span class="meta">Thysrael</span></div>
+  <div class="meta"><span class="star">⭐ 23092</span>（今日 +1853） · Python · <span class="tag">aggregator</span><span class="tag">feishu-bot</span><span class="tag">llm</span><span class="tag">mcp</span><span class="tag">news</span><span class="tag">openclaw</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/02/20 16:22</b> ｜ 最近提交 <b>2026/12/29 08:02</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Horizon 是一个利用人工智能技术构建的个性化新闻推荐系统。它旨在帮助用户筛选出有价值的信息，减少噪音，提高新闻阅读的效率。对于审计师来说，这个项目可以帮助他们快速获取与审计相关的行业动态和法规更新，提高工作效率。对于备考公务员的朋友来说，可以用来获取政策解读和考试相关新闻，帮助他们更好地准备考试。典型使用场景包括：审计师在审查项目时，需要快速了解最新的行业新闻和政策变化；公务员考生在备考过程中，需要关注政策动态和考试信息。</p>
+  <h3>怎么设计的</h3>
+  <p>Horizon 项目使用 Python 编写，其核心架构包括数据采集、文本处理、机器学习模型和用户界面。技术栈包括但不限于 Flask、Scrapy、TensorFlow 和 Elasticsearch。核心工作机制是：通过爬虫技术收集大量新闻数据，然后利用自然语言处理技术对新闻进行分类和摘要，最后通过机器学习算法为用户提供个性化的新闻推荐。亮点设计包括：高效的新闻分类和摘要算法，以及基于用户行为的个性化推荐机制。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的今日头条或知乎日报</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Horizon 可以帮助他们快速获取行业新闻和法规更新，提高工作效率；对于备考公务员的朋友，可以用来获取政策解读和考试信息，帮助他们更好地准备考试。</p>
+  <span class="plink">▸ <a href="https://github.com/Thysrael/Horizon">github.com/Thysrael/Horizon</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/thisnick/agent-wechat">agent-wechat</a></span>
+  　<span class="meta">thisnick</span></div>
+  <div class="meta"><span class="star">⭐ 4454</span>（今日 +841） · Rust</div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/02/01 18:54</b> ｜ 最近提交 <b>2026/12/28 19:16</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Agent WeChat 是一个开源的微信客户端替代品，它支持桌面端、命令行（CLI）、HTTP API 以及 AI 智能体（如 OpenClaw）。这个项目的主要目的是为用户提供一种无需运行官方微信客户端即可使用微信的方式。对于审计师来说，它可以作为一个工具来监控和记录微信聊天记录，帮助审计师在审计过程中收集和分析数据。对于备考公务员的朋友来说，它可以作为一个便捷的沟通工具，用于与同学、老师或家人保持联系。典型使用场景包括：审计师在审计过程中使用 Agent WeChat 来监控员工的微信聊天记录，确保合规性；公务员考生使用 Agent WeChat 来管理自己的微信群组，方便信息交流和资源共享。</p>
+  <h3>怎么设计的</h3>
+  <p>Agent WeChat 使用 Rust 语言编写，其技术栈包括桌面端GUI框架、命令行解析库、HTTP服务器框架以及AI智能体框架。核心架构包括：桌面客户端，负责用户界面和交互；命令行接口，允许用户通过命令行与微信进行交互；HTTP API，允许其他应用程序通过HTTP请求与微信进行通信；AI智能体框架，支持与OpenClaw等AI智能体集成。项目的亮点设计包括：高度模块化的架构，便于扩展和维护；跨平台支持，可在Windows、Linux和macOS上运行；支持多种自动化场景，如消息自动回复、定时任务等。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的微信客户端</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Agent WeChat 可以作为监控和记录微信聊天记录的工具，有助于审计过程中的合规性检查。对于公务员考生，它提供了一个便捷的沟通平台，有助于信息交流和资源共享。</p>
+  <span class="plink">▸ <a href="https://github.com/thisnick/agent-wechat">github.com/thisnick/agent-wechat</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/BitterSecurity/Decepticon">Decepticon</a></span>
+  　<span class="meta">BitterSecurity</span></div>
+  <div class="meta"><span class="star">⭐ 28925</span>（今日 +1546） · Python · <span class="tag">agent</span><span class="tag">ai</span><span class="tag">ai-penetration-testing</span><span class="tag">aof</span><span class="tag">autonomous-exploit-testing</span><span class="tag">cybersecurity</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2025/06/06 20:55</b> ｜ 最近提交 <b>2026/12/29 16:22</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Decepticon是一个用于红队（Red Team）的自主黑客代理工具。它可以帮助安全团队模拟黑客攻击，以评估组织的网络安全防御能力。这个项目解决了安全测试过程中手动执行攻击的繁琐和低效问题，使得安全测试更加自动化和高效。它可以用来进行渗透测试、漏洞评估和安全审计。典型的使用场景包括：安全团队在内部网络中模拟黑客攻击，以发现潜在的安全漏洞；审计师在审计过程中使用Decepticon来检测和评估信息系统的安全性。</p>
+  <h3>怎么设计的</h3>
+  <p>Decepticon使用Python编写，其技术栈包括但不限于Python的内置库、网络通信库和自动化测试框架。核心架构包括代理模块、攻击模块和报告模块。代理模块负责与目标系统进行交互；攻击模块包含多种攻击手段，如SQL注入、跨站脚本等；报告模块则负责生成测试报告。Decepticon的亮点设计在于其高度模块化的架构，使得用户可以根据需要自定义攻击策略和测试流程。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Metasploit，帮助读者秒懂定位。</p>
+  <h3>与你的关联</h3>
+  <p>Decepticon对于审计师来说，可以作为一个辅助工具来检测和评估信息系统的安全性，特别是在进行网络安全审计时，可以用来发现潜在的安全风险。</p>
+  <span class="plink">▸ <a href="https://github.com/BitterSecurity/Decepticon">github.com/BitterSecurity/Decepticon</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/NVIDIA/warp">NVIDIA Warp</a></span>
+  　<span class="meta">NVIDIA</span></div>
+  <div class="meta"><span class="star">⭐ 8869</span>（今日 +680） · Python · <span class="tag">cuda</span><span class="tag">differentiable-programming</span><span class="tag">gpu</span><span class="tag">gpu-acceleration</span><span class="tag">nvidia</span><span class="tag">nvidia-warp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2022/03/19 05:56</b> ｜ 最近提交 <b>2026/12/23 02:35</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>NVIDIA Warp 是一个用于 GPU 加速仿真、机器人和机器学习的 Python 框架。它可以将常规的 Python 函数即时编译成高效的内核代码，这些代码可以在 CPU 或 GPU 上运行。对于审计师来说，Warp 可以帮助他们在处理大量数据时进行高效的模拟和计算，尤其是在进行风险评估和财务分析时。例如，当审计师需要分析复杂的财务模型或进行风险评估时，Warp 可以提供快速的计算能力，从而提高工作效率。对于备考公务员的朋友来说，Warp 可以用于模拟和优化算法，这对于解决行政管理和公共政策的计算问题非常有用。</p>
+  <h3>怎么设计的</h3>
+  <p>Warp 使用 Python 语言编写，其核心架构是通过即时编译（JIT）技术将 Python 函数转换为高效的内核代码。这种设计允许用户直接在 CPU 或 GPU 上运行代码，从而实现加速。Warp 提供了一套丰富的原语，包括物理模拟、机器人、几何处理等，这些原语可以用于构建复杂的模拟和机器学习模型。其亮点设计在于其跨平台的兼容性和高效的计算能力，这使得它能够处理大量的数据和复杂的计算任务。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 MATLAB 或 Simulink，Warp 提供了类似的仿真和机器学习功能，但专注于 GPU 加速。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Warp 可以帮助进行高效的财务模型模拟和风险评估。对于备考公务员的朋友，Warp 可以用于优化算法和模拟政策效果。</p>
+  <span class="plink">▸ <a href="https://github.com/NVIDIA/warp">github.com/NVIDIA/NVIDIA Warp</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/lusor-ai/lusor">lusor</a></span>
+  　<span class="meta">lusor-ai</span></div>
+  <div class="meta"><span class="star">⭐ 2908</span>（今日 +920） · TypeScript · <span class="tag">android</span><span class="tag">android-automation</span><span class="tag">blood</span><span class="tag">herdr-layout</span><span class="tag">herdr-mod</span><span class="tag">ios-automation</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/10/01 22:47</b> ｜ 最近提交 <b>2026/12/29 12:43</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Lusor是一个开源项目，旨在将代理部署到移动设备上。它允许用户在云端大规模部署真实的iPhone和Android设备。这意味着，无论你是在审计一个移动应用的安全性，还是在备考公务员时需要模拟移动设备的使用场景，Lusor都能提供帮助。它解决了在云端模拟真实移动设备操作的问题，使得开发者能够更真实地测试和评估移动应用。典型使用场景包括移动应用的性能测试、安全审计、用户体验测试等。对于审计师来说，Lusor可以帮助他们模拟移动设备的使用，从而更全面地评估移动应用的风险和合规性；对于备考公务员的朋友来说，Lusor可以模拟考试环境，帮助他们更好地准备考试。</p>
+  <h3>怎么设计的</h3>
+  <p>Lusor使用TypeScript编写，其技术栈包括云服务、移动设备模拟和API接口。核心架构包括云平台、设备池和代理管理。云平台负责管理设备和资源，设备池提供真实的iPhone和Android设备，代理管理则负责设备的分配和监控。Lusor的亮点设计在于其能够大规模部署真实设备，并且提供灵活的API接口，方便用户进行定制化操作。此外，Lusor还提供了详细的文档和示例代码，帮助用户快速上手。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的移动设备云平台，如AWS Device Farm或Google Play Console的替代品。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Lusor可以帮助他们模拟移动设备的使用，从而更全面地评估移动应用的风险和合规性。对于财务专业背景的审计师，Lusor可以用于测试移动端财务软件的准确性和安全性。对于备考公务员的朋友，Lusor可以模拟考试环境，帮助他们更好地准备考试，尤其是在模拟移动设备操作的部分。</p>
+  <span class="plink">▸ <a href="https://github.com/lusor-ai/lusor">github.com/lusor-ai/lusor</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/google/or-tools">or-tools</a></span>
+  　<span class="meta">google</span></div>
+  <div class="meta"><span class="star">⭐ 16761</span>（今日 +605） · C++ · <span class="tag">combinatorial-optimization</span><span class="tag">linear-programming</span><span class="tag">operations-research</span><span class="tag">optimization</span><span class="tag">or-tools</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2015/02/21 09:25</b> ｜ 最近提交 <b>2026/12/29 01:20</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>OR-Tools 是 Google 提供的一套开源的、快速且可移植的软件工具，主要用于组合优化。它可以帮助用户解决各种优化问题，比如资源分配、路径规划、调度等。对于审计师来说，OR-Tools 可以用来帮助分析复杂的财务数据，优化资源配置，提高工作效率。例如，在审计过程中，可以使用 OR-Tools 来优化审计路线，减少审计时间，提高审计效率。对于备考公务员的朋友来说，OR-Tools 可以用于解决一些逻辑推理和数学计算问题，提高解题速度和准确性。典型使用场景包括财务数据分析、审计路线优化、公务员考试训练等。</p>
+  <h3>怎么设计的</h3>
+  <p>OR-Tools 使用 C++ 编写，提供了丰富的优化算法和模型，包括线性规划、整数规划、网络流、约束满足问题等。其核心架构包括算法库、模型库和接口库。算法库提供了各种优化算法的实现，模型库提供了构建优化问题的框架，接口库则提供了与不同编程语言的接口。OR-Tools 的亮点设计包括跨平台支持、高性能算法和易于使用的接口。例如，它支持多种编程语言，包括 Python、Java、C# 等，方便用户在不同环境中使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的 CPLEX 或 Gurobi，这些工具在商业领域被广泛用于解决复杂的优化问题。</p>
+  <h3>与你的关联</h3>
+  <p>OR-Tools 对于审计师来说非常有用，可以帮助他们优化审计流程，提高审计效率。例如，在审计财务数据时，可以使用 OR-Tools 来优化数据分析和报告流程。对于备考公务员的朋友，OR-Tools 可以帮助他们提高解决逻辑和数学问题的能力，这在公务员考试中非常重要。</p>
+  <span class="plink">▸ <a href="https://github.com/google/or-tools">github.com/google/or-tools</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/yushui2022/Moltskin-Browser">Moltskin-Browser</a></span>
+  　<span class="meta">yushui2022</span></div>
+  <div class="meta"><span class="star">⭐ 1924</span>（今日 +532） · Python · <span class="tag">ai-agent</span><span class="tag">anti-detect-browser</span><span class="tag">browser-automation</span><span class="tag">claude-code</span><span class="tag">fingerprint-browser</span><span class="tag">mcp</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/10/25 23:39</b> ｜ 最近提交 <b>2026/12/29 16:32</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Moltskin-Browser是一个开源的反检测指纹浏览器，基于修复过的Chromium构建。它提供了隔离的配置文件、代理和本地运行时，适用于多账号管理和AI代理（如Claude、GPT/Codex、Antigravity和MCP）。这个项目旨在解决用户在访问网站时，避免被网站检测到重复访问的问题，特别是在需要同时管理多个账号或使用AI代理进行自动化操作时。它适用于需要保护隐私、避免账号被封禁或数据泄露的场景，例如审计师在检查多个账户的财务数据时，或者公务员在备考公务员考试时需要同时访问多个网站进行学习和模拟测试。</p>
+  <h3>怎么设计的</h3>
+  <p>Moltskin-Browser使用Python编写，基于Chromium内核，通过修改和增强Chromium的功能来实现反检测指纹的目的。其核心架构包括隔离的配置文件，用于保护用户数据不被泄露；代理功能，允许用户通过不同的服务器访问网站，以避免IP地址被追踪；以及本地运行时，支持AI代理的运行。项目的亮点设计在于其高度的可定制性和安全性，能够有效防止用户行为被网站检测系统识别。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的隐私浏览器，如Tor Browser，但更专注于多账号管理和AI代理的使用。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Moltskin-Browser可以帮助他们在检查多个账户的财务数据时，避免因为频繁访问而被系统封锁。对于备考公务员的朋友，它可以用来同时访问多个学习资源网站，提高学习效率。虽然与审计工作的直接关联性不强，但其在隐私保护和数据安全方面的功能对于审计师来说具有一定的参考价值。</p>
+  <span class="plink">▸ <a href="https://github.com/yushui2022/Moltskin-Browser">github.com/yushui2022/Moltskin-Browser</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/Panniantong/Agent-Reach">Agent-Reach</a></span>
+  　<span class="meta">Panniantong</span></div>
+  <div class="meta"><span class="star">⭐ 129310</span>（今日 +2232） · Python · <span class="tag">agent-infrastructure</span><span class="tag">ai-agent</span><span class="tag">ai-search</span><span class="tag">automation</span><span class="tag">bilibili</span><span class="tag">claude-code</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2026/02/24 10:10</b> ｜ 最近提交 <b>2026/12/28 17:25</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>Agent-Reach是一个开源项目，旨在为AI代理提供访问整个互联网的能力。它能够读取和搜索Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台的内容，而不需要支付API费用。对于审计师来说，这个项目可以帮助他们快速获取和分析来自不同社交平台和论坛的信息，这对于审计过程中的数据收集和分析非常有用。例如，审计师可以通过Agent-Reach来监控特定关键词或主题的讨论，以便更好地理解相关领域的市场趋势或潜在风险。对于备考公务员的朋友来说，这个工具可以帮助他们收集和整理各种考试相关的信息，如政策解读、考试动态等。典型使用场景包括：审计师在审计过程中使用Agent-Reach来监控社交媒体上的评论和讨论，公务员考生利用它来收集考试相关的资料和信息。</p>
+  <h3>怎么设计的</h3>
+  <p>Agent-Reach项目使用Python编写，其技术栈包括但不限于网络爬虫、数据解析和自然语言处理。核心架构包括数据采集模块、数据存储模块、搜索和检索模块以及用户界面。数据采集模块负责从各个平台抓取数据，数据存储模块负责将数据存储在本地数据库中，搜索和检索模块允许用户通过关键词快速找到所需信息，用户界面则提供了友好的操作方式。亮点设计包括：支持多种数据源，无需API费用，易于集成到现有的AI代理中，以及提供云端版本，方便用户无需安装即可使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的搜索引擎，为AI代理提供更丰富的数据来源和更便捷的搜索功能。</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，Agent-Reach可以帮助他们更全面地收集和分析审计相关的信息，提高审计效率和质量。对于备考公务员的朋友，它可以帮助他们更有效地收集考试资料，提高备考效率。</p>
+  <span class="plink">▸ <a href="https://github.com/Panniantong/Agent-Reach">github.com/Panniantong/Agent-Reach</a></span>
+</div>
+
+<div class="card">
+  <div><span class="pname"><a href="https://github.com/opendatalab/MinerU">MinerU</a></span>
+  　<span class="meta">opendatalab</span></div>
+  <div class="meta"><span class="star">⭐ 88737</span>（今日 +1071） · Python · <span class="tag">ai4science</span><span class="tag">document-analysis</span><span class="tag">docx</span><span class="tag">extract-data</span><span class="tag">layout-analysis</span><span class="tag">ocr</span></div>
+  <div class="times">
+    抓取 <b>2026/12/29 16:33</b> ｜ 仓库创建 <b>2024/02/29 16:52</b> ｜ 最近提交 <b>2026/12/29 16:19</b>（北京时间）
+  </div>
+  <h3>这是什么</h3>
+  <p>MinerU是一个Python编写的工具，主要用于将复杂的文档，如PDF和Office文档，转换为适用于Agentic工作流程的Markdown或JSON格式。它能够读取和解析PDF和Office文件，对扫描件和文档图像进行OCR处理，并将文档转换为Markdown或结构化的JSON格式。MinerU可以提取文本、表格、公式和图像，分节阅读长文档，并引用原始页面或区块。这对于需要处理大量文档的审计师来说非常有用，因为它可以帮助他们快速提取关键信息，同时对于备考公务员的朋友来说，也可以帮助他们更高效地处理和整理学习资料。</p>
+  <h3>怎么设计的</h3>
+  <p>MinerU的技术栈主要是Python，它利用了多种库来处理文档解析和转换。核心架构包括文档读取模块、OCR处理模块和转换模块。亮点设计包括支持多种文档格式、高精度的OCR识别能力以及灵活的输出格式。MinerU的设计注重于易用性和高效性，使得即使是没有任何编程经验的用户也能轻松使用。</p>
+  <h3>类比成熟工具</h3>
+  <p>相当于开源版的Adobe Acrobat或Microsoft Word的文档转换功能</p>
+  <h3>与你的关联</h3>
+  <p>对于审计师来说，MinerU可以帮助他们快速提取和分析文档中的关键信息，提高工作效率。对于备考公务员的朋友，MinerU可以将大量的学习资料转换为易于阅读和整理的格式，提高学习效率。虽然与审计工作的直接关联性不强，但它在处理文档方面提供了便利，间接地提高了工作效率。</p>
+  <span class="plink">▸ <a href="https://github.com/opendatalab/MinerU">github.com/opendatalab/MinerU</a></span>
+</div>
+
+
+<h2 class="sect"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">今日项目列表中，agent-sprite-forge、Horizon和Decepticon因其在创意内容生成、个性化新闻推荐和网络安全测试方面的应用潜力而值得重点关注。</div>
+<div class="footer">GitHub 每日热门 · 右下角可朗读全文</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
