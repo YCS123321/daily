@@ -1,0 +1,1241 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日新闻日报 2026-12-29 · 古巴人在美打击中看到希望</title>
+<style>
+:root{--ink:#1c1a17;--paper:#fffdf6;--bg:#efece3;--red:#a63a2b;
+     --hair:#d8d2c2;--gray:#7a7568;--blue:#1e4a75;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",
+                  "SimSun",serif;
+     font-size:16px;line-height:1.75}
+.sheet{max-width:700px;margin:0 auto;background:var(--paper);
+       padding:18px 20px 30px;min-height:100vh;
+       box-shadow:0 0 14px rgba(60,50,20,.12)}
+/* ── 报头 ── */
+.masthead{text-align:center;padding:10px 0 2px}
+.masthead h1{font-size:1.9em;margin:0;letter-spacing:.18em;font-weight:900}
+.masthead .motto{font-size:.72em;color:var(--gray);letter-spacing:.32em;
+                 margin:2px 0 6px}
+.rule-double{border-top:3px double var(--ink);margin:6px 0}
+.dateline{display:flex;justify-content:space-between;font-size:.78em;
+          padding:4px 2px;border-bottom:1px solid var(--ink)}
+.dateline span{letter-spacing:.05em}
+/* ── 头条（TLDR 式开篇）── */
+.headlines{padding:10px 0 4px;border-bottom:1px solid var(--ink)}
+.headlines a{display:block;color:var(--ink);text-decoration:none;
+             font-size:1.06em;font-weight:700;line-height:1.9}
+.headlines a b{color:var(--red);font-family:Georgia,serif;margin-right:6px}
+.headlines a:visited{color:var(--ink)}
+/* ── 行情条 ── */
+.mkt{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;
+     scrollbar-width:none;padding:6px 2px;font-size:.78em;color:var(--ink);
+     border-bottom:1px solid var(--hair);font-family:inherit}
+.mkt::-webkit-scrollbar{display:none}
+.mchip{flex:0 0 auto}
+.mchip b{font-weight:700}
+.mchip.up{color:var(--red)}
+.mchip.dn{color:#1d6b40}
+/* ── 导航 ── */
+.nav{position:sticky;top:0;background:var(--paper);z-index:20;display:flex;
+     gap:14px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;
+     border-bottom:2px solid var(--ink);padding:8px 2px;
+     -webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--ink);text-decoration:none;font-size:.85em;
+       flex:0 0 auto;letter-spacing:.04em}
+/* ── 栏目标题：── 政 治 ── ── */
+h2.sect{display:flex;align-items:center;gap:12px;font-size:1.12em;
+        margin:26px 0 10px;letter-spacing:.3em;font-weight:900}
+[id]{scroll-margin-top:64px}   /* 锚点跳转不被吸顶导航盖住 */
+h2.sect::before,h2.sect::after{content:"";flex:1;
+        border-top:1px solid var(--ink);box-shadow:0 3px 0 -1px var(--paper)}
+h2.sect::after{box-shadow:none;border-bottom:none}
+.sub{font-size:.82em;color:var(--red);letter-spacing:.2em;margin:12px 0 4px;
+     font-weight:700}
+.sub.intl{color:#1d6b40}
+/* ── 条目 ── */
+.item{padding:10px 0 12px;border-bottom:1px solid var(--hair)}
+.item:last-child{border-bottom:none}
+.headline{font-weight:700;font-size:1.05em;line-height:1.6}
+.meta{color:var(--gray);font-size:.78em;margin:3px 0 6px;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+.meta .src{color:#5c5749}
+.tag{display:inline-block;border:1px solid var(--ink);padding:0 4px;
+     font-size:.74em;margin-right:6px;letter-spacing:.1em}
+.tag.aux{border-color:var(--gray);color:var(--gray)}
+.item p{margin:6px 0;text-align:justify}
+.item p.sig{color:#4a463c;background:#f6f2e6;padding:7px 10px;
+            border-left:3px solid var(--red)}
+.item a,.tlink{color:var(--blue);text-decoration:none}
+.item a:hover,.tlink:hover{text-decoration:underline}
+.rlink{font-size:.8em;font-family:-apple-system,"Microsoft YaHei",sans-serif;
+       color:var(--blue);text-decoration:none;letter-spacing:.05em}
+.readmin{color:var(--gray);font-size:.78em}
+/* ── TOP3 ── */
+.badge{display:inline-block;min-width:22px;text-align:center;
+       background:var(--ink);color:var(--paper);font-weight:700;
+       font-size:.85em;padding:1px 6px;margin-right:8px;vertical-align:2px;
+       font-family:Georgia,serif}
+.badge.o{background:var(--red)}
+.badge.y{background:#6b6353}
+.hot{padding:10px 0;border-bottom:1px solid var(--hair)}
+.hot:last-child{border-bottom:none}
+.hot .reason{color:#4a463c;font-size:.95em;margin-top:4px}
+/* ── 热榜（紧凑单行）── */
+.hotlist{border-top:1px solid var(--hair)}
+.hrow{display:flex;align-items:baseline;gap:8px;padding:4px 0;
+      border-bottom:1px dotted var(--hair);font-size:.9em}
+.hrow:last-child{border-bottom:none}
+.hno{flex:0 0 18px;color:var(--gray);font-weight:700;font-family:Georgia,
+     serif}
+.hno.top{color:var(--red)}
+.hno.zh{color:var(--blue)}
+.htitle{flex:1;color:var(--ink);text-decoration:none}
+.htitle:hover{color:var(--blue)}
+.hval{flex:0 0 auto;color:#a49e8e;font-size:.78em;
+      font-family:-apple-system,"Microsoft YaHei",sans-serif}
+/* ── 联播：速览 + 折叠 ── */
+.digest{border:3px double var(--ink);padding:10px 14px;margin:4px 0 10px;
+        background:#fbf8ef}
+.digest h3{margin:0 0 6px;font-size:.9em;letter-spacing:.25em;
+           text-align:center;font-weight:900}
+.digest li{margin:4px 0;font-size:.92em;text-align:justify}
+details.xb{border-bottom:1px dotted var(--hair)}
+details.xb:last-child{border-bottom:none}
+details.xb summary{display:flex;align-items:baseline;gap:8px;padding:6px 0;
+                   cursor:pointer;list-style:none;font-size:.95em}
+details.xb summary::-webkit-details-marker{display:none}
+details.xb summary .xt{flex:1;font-weight:700;color:var(--ink)}
+details.xb summary .xno{color:var(--red);font-family:Georgia,serif;
+                        font-weight:700;flex:0 0 16px}
+details.xb summary .xd{color:#a49e8e;font-size:.76em;font-family:
+                       -apple-system,"Microsoft YaHei",sans-serif}
+details.xb summary:hover .xt{color:var(--blue)}
+details.xb .xtext{margin:2px 0 10px;color:#33302a;font-size:.9em;
+                  line-height:1.85;text-align:justify}
+/* ── 语言栏目 ── */
+.lang-card{border:1px solid var(--hair);padding:10px 14px;margin-bottom:10px;
+           background:#fcfaf3}
+.lang-card h3{margin:0 0 6px;font-size:.95em;font-weight:900;
+              letter-spacing:.08em}
+.mini{font-size:.8em;color:var(--gray)}
+.mini a{color:var(--blue);text-decoration:none}
+.wprop{display:flex;gap:8px;padding:4px 0;
+       border-bottom:1px dotted var(--hair);font-size:.9em}
+.wprop:last-child{border-bottom:none}
+.wprop b{flex:0 0 3.6em;color:var(--red);font-family:Georgia,serif}
+.wprop span{flex:1}
+.idiom-row{display:flex;gap:10px;padding:4px 0;
+           border-bottom:1px dotted var(--hair);font-size:.92em}
+.idiom-row:last-child{border-bottom:none}
+.idiom-row b{flex:0 0 6em}
+.idiom-row span{flex:1;color:#4a463c}
+.word-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+@media(max-width:420px){.word-grid{grid-template-columns:1fr}}
+.word-row{display:flex;gap:8px;padding:3px 0;font-size:.86em;
+          border-bottom:1px dotted var(--hair)}
+.word-row a{flex:0 0 5.5em;color:var(--blue);text-decoration:none;
+            font-weight:700}
+.word-row span{flex:1;color:#4a463c}
+/* ── 黄帝内经（平铺）── */
+.hd-block{border:1px solid var(--ink);margin:14px 0 4px;background:#fbf8ee}
+.hd-head{background:var(--ink);color:var(--paper);padding:6px 12px;
+         font-size:.95em;font-weight:900;letter-spacing:.1em}
+.hd-body{padding:12px 14px}
+.hd-taojie{font-size:.86em;color:var(--gray);text-align:justify;
+           border-bottom:1px solid var(--hair);padding-bottom:8px;
+           margin-bottom:8px}
+.hd-text{font-size:1.02em;line-height:2;margin:8px 0;text-align:justify}
+.hd-note{font-size:.78em;color:var(--gray);line-height:1.7;text-align:
+         justify;border-left:3px solid var(--hair);padding-left:8px;
+         margin:8px 0}
+.hd-trans{background:#f4efdd;padding:10px 12px;margin:10px 0 4px;
+          font-size:.92em;line-height:1.9;text-align:justify}
+.hd-trans-label{font-weight:900;color:var(--red);letter-spacing:.2em;
+                font-size:.8em;display:block;margin:0 0 4px}
+/* ── 视角/总结 ── */
+.pcard{border-top:1px solid var(--hair);padding:8px 0}
+.pcard h3{margin:0 0 4px;font-size:.9em;color:var(--red);
+          letter-spacing:.15em;font-weight:900}
+.pcard p{margin:0;text-align:justify;font-size:.95em}
+.summary-card{border:3px double var(--ink);padding:12px 16px;
+              line-height:1.85;text-align:justify;background:#fbf8ef}
+.footer{margin-top:26px;border-top:1px solid var(--ink);padding-top:8px;
+        font-size:.72em;color:var(--gray);text-align:center;
+        letter-spacing:.08em}
+#ttsBtn{position:fixed;right:14px;bottom:18px;z-index:99;border:1px solid
+        var(--ink);background:var(--paper);color:var(--ink);font-size:.9em;
+        font-family:inherit;padding:8px 14px;cursor:pointer;
+        box-shadow:2px 2px 0 var(--ink);letter-spacing:.1em}
+#ttsBtn.stop{background:var(--ink);color:var(--paper)}
+audio{width:100%;height:36px;margin:2px 0}
+.audiobox{margin:8px 0 2px}
+.audiobox .alabel{color:var(--gray);font-size:.76em;margin:2px 0 6px;
+        font-family:-apple-system,"Microsoft YaHei",sans-serif}
+body.finance .sub{color:#b0500e;letter-spacing:.05em}
+body.finance .sub.intl{color:#0f6b3e}
+body.finance .mkt{border-bottom:1px solid #f0f0f0;color:#555}
+#themeBtn{border:1px solid var(--ink);background:var(--paper);color:var(--ink);
+        font-size:.8em;font-family:inherit;padding:2px 8px;cursor:pointer;
+        letter-spacing:.05em}
+/* 切换按钮固定右上角（2026-10-28 教训：藏在横向滚动导航最右端，
+   窄屏永远看不见——用户截图点名后改为悬浮） */
+#themeBtn.theme-fab{position:fixed;top:12px;right:14px;z-index:98;
+        box-shadow:1px 1px 0 var(--ink)}
+.sem{display:none}   /* 财经风才显示 emoji 栏标 */
+/* ══ 财经风皮肤（=v8 原版观感：白底/无衬线/emoji栏标/圆角）══ */
+body.finance{font-family:-apple-system,"Microsoft YaHei",sans-serif;
+        font-size:15.5px;line-height:1.6}
+body.finance .sheet{background:#fff;box-shadow:none;max-width:660px;
+        padding:0 12px 18px;min-height:100vh}
+body.finance .masthead{padding-top:14px}
+body.finance .masthead h1{font-size:1.15em;letter-spacing:0}
+body.finance .masthead .motto{display:none}
+body.finance .rule-double{border-top:none;margin:0}
+body.finance .dateline{border-bottom:1px solid #f0f0f0;justify-content:center;
+        gap:14px;color:#999;font-size:.8em}
+body.finance .headlines{border-bottom:1px solid #f0f0f0}
+body.finance .headlines a{color:#1a4f9c;font-size:1em;line-height:2}
+body.finance .headlines a b{color:#e03328}
+body.finance h2.sect{letter-spacing:.02em;font-size:1.02em;gap:6px;
+        color:#1a1a1a;margin:16px 0 8px}
+body.finance h2.sect::before,body.finance h2.sect::after{display:none}
+body.finance .sem{display:inline}
+body.finance .nav a::before{content:attr(data-e) " "}
+body.finance .item{border-bottom:1px solid #f2f2f2}
+body.finance .item .headline{font-size:1em}
+body.finance .item p.sig{background:#f8f8f8;border-left:none;border-radius:6px}
+body.finance .item a,body.finance .tlink{color:#2f6fdd}
+body.finance .rlink{color:#2f6fdd}
+body.finance .tag{border:none;background:#eef4ff;color:#2f6fdd;border-radius:3px}
+body.finance .tag.auth{background:#fdecec;color:#d6392f}
+body.finance .badge{background:#e03328;border-radius:4px}
+body.finance .badge.o{background:#f08c00}
+body.finance .badge.y{background:#e8b400}
+body.finance .hot .reason{color:#555}
+body.finance .hrow{border-bottom:1px solid #f7f7f7}
+body.finance .htitle{color:#1a4f9c}
+body.finance .hno.top{color:#e03328}
+body.finance .digest{border:1px solid #f0e2a0;background:#fffbe8;border-radius:8px;
+        border-style:solid}
+body.finance .digest h3{color:#8a6d1a;letter-spacing:.1em}
+body.finance details.xb{border-bottom:1px solid #f7f7f7}
+body.finance details.xb summary{font-family:inherit}
+body.finance details.xb summary .xt{font-weight:600}
+body.finance .lang-card{background:#faf6fd;border:1px solid #ecdcf5;
+        border-radius:8px}
+body.finance .lang-card h3{color:#7a3fa0}
+body.finance .idiom-row b{color:#7a3fa0}
+body.finance .wprop b{color:#7a3fa0}
+body.finance .word-row a{color:#2f6fdd}
+body.finance .hd-block{border:1px solid #ecdcf5;background:#faf6fd;
+        border-radius:8px;overflow:hidden}
+body.finance .hd-head{background:#7a3fa0}
+body.finance .hd-taojie{border-bottom:1px solid #f0eaf5;color:#8b8696}
+body.finance .hd-note{border-left:3px solid #ecdcf5;color:#8b8696}
+body.finance .hd-trans{background:#f3eefb;border-radius:6px}
+body.finance .hd-trans-label{color:#7a3fa0}
+body.finance .pcard h3{color:#d6392f}
+body.finance .summary-card{border:1px solid #f0e2a0;background:#fffbe8;
+        border-radius:8px}
+body.finance .footer{border-top:1px solid #f0f0f0}
+body.finance #ttsBtn{box-shadow:0 2px 8px rgba(0,0,0,.18);border-radius:20px;
+        border:none;background:#e03328;color:#fff}
+body.finance #themeBtn{border:1px solid #ddd;border-radius:14px}
+</style></head><body class="paper">
+<div class="sheet">
+<div class="masthead">
+  <h1>每日新闻日报</h1>
+  <div class="motto">政治 · 经济 · 科技 · 文学 · 医学</div>
+</div>
+<div class="rule-double"></div>
+<div class="dateline"><span>2026-12-29</span><span>周二</span><span>第 10 条联播</span></div>
+
+<div class="headlines">
+  
+  <a target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"><b>1</b>古巴人在美打击中看到希望</a>
+  
+  <a target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"><b>2</b>古巴誓言对抗美国军事打击</a>
+  
+  <a target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"><b>3</b>特朗普称美联储是美国‘最大敌人’，呼吁降低利率</a>
+  
+</div>
+
+
+<div class="mkt">
+<span class="mchip up">上证指数 <b>3562.5</b> +0.25%</span><span class="mchip up">深证成指 <b>10317.81</b> +0.42%</span><span class="mchip up">创业板指 <b>2199.48</b> +0.23%</span>
+<span class="mchip up">伦敦金 <b>3618.84</b> +0.68%</span>
+</div>
+
+<div class="nav"><a href="#top3" data-e="🎯">必看</a><a href="#weibo" data-e="🔥">微博</a><a href="#zhihu" data-e="💡">知乎</a><a href="#major" data-e="📌">大事</a><a href="#xwlb" data-e="📺">联播</a><a href="#lang" data-e="🗣️">语言</a><a href="#words" data-e="📘">单词</a><a href="#thought" data-e="🧠">思维</a><a href="#cat-政治" data-e="🏛️">政治</a><a href="#cat-经济" data-e="📈">经济</a><a href="#cat-科技" data-e="🤖">科技</a><a href="#cat-文学" data-e="📖">文学</a><a href="#cat-医学" data-e="🏥">医学</a><a href="#huangdi" data-e="🌿">内经</a><a href="#persp" data-e="🧭">视角</a></div>
+<button id="themeBtn" class="theme-fab" onclick="return toggleTheme()">🎨 财经风</button>
+
+<div class="audiobox"><audio controls preload="none" style="width:100%;height:40px" src="news.mp3"></audio><div class="alabel">🎧 全文朗读（云扬·新闻播音男声）</div></div><h2 class="sect" id="top3"><span class="sem">🎯</span>今日必看 TOP3</h2>
+
+<div class="hot">
+  <div><span class="badge ">1</span><span class="headline"><a class="tlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike">古巴人在美打击中看到希望</a></span></div>
+  <div class="meta"><span class="src">NPR</span> · 12/29 07:12 · <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike">原文</a></div>
+  <div class="reason">古巴人在美国对古巴军事设施的打击中感到高兴，看到了一线希望。</div>
+</div>
+
+<div class="hot">
+  <div><span class="badge o">2</span><span class="headline"><a class="tlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes">古巴誓言对抗美国军事打击</a></span></div>
+  <div class="meta"><span class="src">NPR</span> · 12/29 05:59 · <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes">原文</a></div>
+  <div class="reason">古巴在遭受美国军事打击后表示将进行抵抗。</div>
+</div>
+
+<div class="hot">
+  <div><span class="badge y">3</span><span class="headline"><a class="tlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html">特朗普称美联储是美国‘最大敌人’，呼吁降低利率</a></span></div>
+  <div class="meta"><span class="src">CNBC</span> · 12/28 22:33 · <a class="rlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html">原文</a></div>
+  <div class="reason">特朗普批评美联储是美国的最大敌人，并呼吁降低利率。</div>
+</div>
+
+
+
+<h2 class="sect" id="weibo"><span class="sem">🔥</span>微博热搜榜</h2>
+<div class="mini" style="margin:-4px 0 6px">口径：昨日多次抓取·全天热度汇总</div>
+<div class="hotlist">
+
+<div class="hrow"><span class="hno top">1</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%87%BB%E5%8F%A4%E5%B7%B4" class="htitle">美国打击古巴</a><span class="hval">117.3万</span></div>
+
+<div class="hrow"><span class="hno top">2</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F2%E5%8E%9F%E7%8F%AD%E4%BA%BA%E9%A9%AC" class="htitle">曝后会友期2原班人马</a><span class="hval">90.0万</span></div>
+
+<div class="hrow"><span class="hno top">3</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E6%8F%90%E5%8D%87%E5%85%A8%E6%B0%91%E7%A7%91%E5%AD%A6%E7%B4%A0%E8%B4%A8%E5%AE%9E%E6%96%BD%E6%96%B9%E6%A1%88%E6%9D%A5%E4%BA%86" class="htitle">提升全民科学素质实施方案来了</a><span class="hval">68.8万</span></div>
+
+<div class="hrow"><span class="hno ">4</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%AE%8B%E9%9B%A8%E7%90%A6%E7%AB%9F%E7%84%B6%E5%92%8C%E5%85%B3%E6%99%93%E5%BD%A4%E7%9C%8B%E8%B5%B7%E6%9D%A5%E5%B7%AE%E4%B8%8D%E5%A4%9A%E9%AB%98" class="htitle">宋雨琦竟然和关晓彤看起来差不多高</a><span class="hval">55.4万</span></div>
+
+<div class="hrow"><span class="hno ">5</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%8F%A4%E5%B7%B4%E5%AE%A3%E5%B8%83%E5%B0%86%E4%BA%88%E4%BB%A5%E5%86%9B%E4%BA%8B%E5%9B%9E%E5%BA%94" class="htitle">古巴宣布将予以军事回应</a><span class="hval">55.1万</span></div>
+
+<div class="hrow"><span class="hno ">6</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C" class="htitle">特朗普把台湾放进括号里</a><span class="hval">45.6万</span></div>
+
+<div class="hrow"><span class="hno ">7</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E6%B5%B7%E5%8F%A3%E9%A9%AC%E6%8B%89%E6%9D%BE%E8%87%B4%E6%AD%89" class="htitle">海口马拉松致歉</a><span class="hval">45.5万</span></div>
+
+<div class="hrow"><span class="hno ">8</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E8%AD%A6%E6%A0%A1%E7%94%9F%20%E6%9D%8E%E7%8E%B0" class="htitle">警校生 李现</a><span class="hval">44.7万</span></div>
+
+<div class="hrow"><span class="hno ">9</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F" class="htitle">美顺与长生</a><span class="hval">44.4万</span></div>
+
+<div class="hrow"><span class="hno ">10</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=PEL%E7%96%91%E4%BC%BC%E7%A6%81%E6%AD%A2%E8%BF%90%E5%8A%A8%E4%BC%9A%E9%80%89%E6%89%8B%E5%8D%95%E4%BA%BA%E7%9B%B4%E6%92%AD" class="htitle">PEL疑似禁止运动会选手单人直播</a><span class="hval">44.1万</span></div>
+
+<div class="hrow"><span class="hno ">11</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E6%96%87%E7%8E%8B%E7%BE%8E%E9%A2%9C%E6%8E%89%E4%BA%86" class="htitle">文王美颜掉了</a><span class="hval">43.3万</span></div>
+
+<div class="hrow"><span class="hno ">12</span><a target="_blank" rel="noopener" href="https://s.weibo.com/weibo?q=%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9" class="htitle">哈利波特</a><span class="hval">42.9万</span></div>
+
+</div>
+
+
+<h2 class="sect" id="zhihu"><span class="sem">💡</span>知乎热榜</h2>
+<div class="hotlist">
+
+<div class="hrow"><span class="hno zh">1</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2120901671320666347" class="htitle">美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？</a></div>
+
+<div class="hrow"><span class="hno zh">2</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/10945556179" class="htitle">试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？</a></div>
+
+<div class="hrow"><span class="hno zh">3</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2120261987703714511" class="htitle">个人所得税 App 更名为「个人税费」，为什么改名？</a></div>
+
+<div class="hrow"><span class="hno zh">4</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2120780257141847135" class="htitle">京沪高铁告别和谐号，仅需 4 小时 08 分即可「一站直达」，意味着啥？将给乘客带来哪些便利？</a></div>
+
+<div class="hrow"><span class="hno zh">5</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2120793174608310646" class="htitle">如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？</a></div>
+
+<div class="hrow"><span class="hno zh">6</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2115876463077503137" class="htitle">宋朝官员被贬岭南，都说岭南瘴气弥漫,现在广东怎么没有瘴气之说了?</a></div>
+
+<div class="hrow"><span class="hno zh">7</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2120904374054675917" class="htitle">美国打击古巴，古巴宣布将予以军事回应，以他们的军事力量能撑多久？</a></div>
+
+<div class="hrow"><span class="hno zh">8</span><a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2119082943712907717" class="htitle">小店员工刚缴社保就说怀孕，店主称其压力大难承受，你怎么看待孕期劳动者权益与小微个体户用工成本间的矛盾？</a></div>
+
+</div>
+
+
+
+<h2 class="sect" id="major"><span class="sem">📌</span>今日大事</h2>
+
+<div class="item"><span class="headline"><a class="tlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike">Cubans in Florida rejoice, see glimmer of hope in US strike</a></span>
+  <div class="meta"><span class="src">NPR</span> · 12/29 07:12 · <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike">原文</a></div>
+  <p><b>背景</b>：美国对古巴的军事设施进行了打击，古巴流亡者在佛罗里达州庆祝这一事件，希望这能带来改变。</p>
+  <p><b>影响</b>：这一事件可能加剧美古关系紧张，影响地区稳定。</p>
+  <p><b>与你</b>：弱</p>
+</div>
+
+<div class="item"><span class="headline"><a class="tlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes">Cuba vows defiance after U.S. military strikes</a></span>
+  <div class="meta"><span class="src">NPR</span> · 12/29 05:59 · <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes">原文</a></div>
+  <p><b>背景</b>：美国对古巴的军事打击后，古巴表示将保持抵抗。</p>
+  <p><b>影响</b>：这一事件可能加剧美古之间的紧张关系，对地区安全产生重大影响。</p>
+  <p><b>与你</b>：弱</p>
+</div>
+
+
+
+
+<h2 class="sect" id="xwlb"><span class="sem">📺</span>新闻联播</h2>
+<div class="mini" style="text-align:center;margin:-4px 0 8px">昨晚 19:00 播出 · 全部 10 条文字实录 · 点击条目展开全文</div>
+
+<div class="digest">
+  <h3>要点速览</h3>
+  <ol><li>{&#39;title&#39;: &#39;李强出席澜沧江—湄公河合作第五次领导人会议&#39;, &#39;text&#39;: &#39;李强出席澜湄合作第五次领导人会议，强调推动澜湄国家命运共同体建设&#39;}</li><li>{&#39;title&#39;: &#39;李强主持中柬泰三方领导人会晤&#39;, &#39;text&#39;: &#39;李强主持中柬泰三方领导人会晤，强调维护边境和平稳定&#39;}</li><li>{&#39;title&#39;: &#39;十四届全国人大常委会第二十六次会议在京举行&#39;, &#39;text&#39;: &#39;全国人大常委会审议国有资产法草案、刑事诉讼法修正草案等&#39;}</li><li>{&#39;title&#39;: &#39;中央广播电视总台发布2026国内十大新闻&#39;, &#39;text&#39;: &#39;中央广播电视总台发布2026国内十大新闻，涵盖政治、经济、社会等领域&#39;}</li><li>{&#39;title&#39;: &#39;全国铁路今起实行新的列车运行图&#39;, &#39;text&#39;: &#39;全国铁路实行新的列车运行图，提升客货运输能力&#39;}</li></ol>
+</div>
+
+<div class="hotlist">
+
+<details class="xb">
+  <summary><span class="xno">1</span><span class="xt">【我们的2026】在新的长征路上奋力创造新的辉煌</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：2026年，是充满考验和挑战的一年，百年变局加速演进，国内经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难。以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，中国经济航船稳健前行，在“十五五”开局之年，交出了沉甸甸的高质量发展“中国答卷”。再有几天，2026年就要结束了，奋斗的脚步一刻也没有停下。位于合肥的“人造太阳”实验装置，科学家们正加紧开展新一轮聚变能源研究物理实验，向着更稳定、更高参数运行发起冲刺。刚刚贯通的崇太长江隧道中，工程人员正加紧修建连接长江经济带沿线城市的跨江高铁。深圳盐田港，又一艘满载着智能家具和机器人等高科技产品的远洋货轮离港驶向远方。眼下，这里每周有百条航线通达全球。稳步前行，活力蒸腾，这是14亿多中国人共同奋斗的一年。这同样也是充满挑战、攻坚克难的一年。国际形势更趋严峻复杂，世界经济运行和全球产业链供应链稳定遭遇严重冲击。贸易保护主义抬头带来的摩擦，落到从事贸易救济服务的钱月萍这儿，是电脑里一桩桩新增的案子。隔着1000多公里，河北邢台小城沙河从事玻璃制造的周建波对“转型中的阵痛”感触更深。几个月前，他的企业关掉了运转15年的玻璃生产线，能耗高、产品低端，传统的老路已经走不通了。在河南漯河，种粮户王朝锁为自家1000亩麦田焦虑着，今年夏天当地遭遇台风“白海豚”，他所在的泥河洼地区12.5万亩农田全部受了灾。难，是2026年中国经济绕不开的考验。迎难而上，是最好的回应。开年伊始，习近平总书记强调，只要保持战略定力，一步一个脚印坚定朝前走，一个阶段一个阶段扎实推进，党和国家事业就一定会不断积小胜为大胜，我们的目标就一定能实现。这一年，以习近平同志为核心的党中央审时度势，统筹国内国际两个大局，统筹发展和安全，对经济形势作出科学、精准的判断。在一次次重要会议和地方考察中，习近平总书记瞄准发展中的新变化新问题，立足当下，着眼长远，以一系列有效有力部署，精准调校中国经济航线。从前瞻布局和发展未来产业到持续推动传统产业改造升级，再到推动科技创新与产业创新深度融合，大国经济发展的定力一以贯之；从坚持走清洁、低碳发展的路子到保障粮食等重要农产品稳定供给，再到着力提高防范应对自然灾害能力，大国经济发展的底盘始终稳固。2026年，在爬坡过坎、奋力跋涉中，中国经济向前突破，无数人的点滴奋斗汇聚成前行的力量。泥河洼的种粮户们把焦虑转化为行动，清淤、整地、抢农时，当地整合涉农资金1628万元，对受灾田地进行免费修复，农技专家上门指导科学种植，安装了北斗导航系统的智慧农机，精准提升播种质量。赶在11月底前，全部受灾的田地都完成了冬小麦播种。做玻璃的周建波没时间迷茫，年底要忙的事太多了：停掉的旧产线要技改升级，新投产的高端玻璃生产线要优化流程，他和同事还在琢磨怎么把生产能耗再往下压。面对外部世界的不确定性，中国的外贸企业选择用行动回应。浙江嘉兴的外贸人许会勤和同事们这一年跑遍了北美、欧洲、非洲和中东的市场，针对每个市场的特点研发新产品，一个单一个单，攒出了增长新空间。当地政府也搭建起全链条的涉外合规服务体系，帮助外贸企业用规则捍卫权益、规避风险。千磨万击还坚韧。今年前三季度，中国经济走出了4.6%的增长速度，在全球主要经济体中位居前列。就在几天前，世界银行还将2026年中国经济增长预期上调了0.1个百分点。稳稳的增长中，新的力量也在生长。这一年，中国的版图上，水网、新型电网、算力网等现代化基础设施网络跨越山海，浇筑出中国经济现代化的基石。这一年，从“九章四号”光量子计算领跑全球到中国火箭海陆回收双双成功，再到世界最快高铁列车CR450动车组完成设计定型，中国的科技创新正持续转化为产业竞争力。这一年，现代化产业体系加速构建，催生出源源不断的新质生产力。在长三角，上万个汽车零部件4小时就能集齐；在大湾区，半小时车程内可以配齐一台机器人。如今，以高端制造、数智经济、现代服务为代表的新动能，对经济增长的贡献率超过40%。新动能持续壮大，高质量发展的基础和优势在攻坚克难中不断巩固拓展。道阻且长，行则将至。今天，我们正阔步行进在全面建设社会主义现代化国家的新征程上。新征程是充满光荣和梦想的远征，是党和人民的新长征。我们还有许多“雪山”“草地”需要跨越，还有许多“娄山关”“腊子口”需要征服。坚定信心，攻坚克难。14亿多中国人民同心奋进，必将汇聚起推进中国式现代化的强大合力！</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">2</span><span class="xt">李强出席澜沧江—湄公河合作第五次领导人会议</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：国务院总理李强28日在广西桂林出席澜沧江—湄公河合作第五次领导人会议。李强和泰国总理阿努廷共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。李强表示，澜湄合作启动10年来，在习近平主席同五国领导人战略引领下，取得了一系列丰硕成果，为区域各国现代化建设注入了“源头活水”。面向未来，各国应当坚持睦邻友好、发展优先、以人为本，推动构建澜湄国家命运共同体取得新的更大成就，为人类命运共同体建设增添强劲动能。李强表示，中方愿同各方加快打造“澜湄合作2.0”。一是建设具有韧性的澜湄流域经济发展带，推动水陆空互联互通，建设更加开放的区域大市场。二是培育壮大新兴领域经济动能，加强数字经济、人工智能、新能源汽车等领域合作，维护产供链稳定安全。三是持续提升生态治理水平，推进“绿色澜湄计划”，提升防灾减灾救灾能力和水资源综合治理水平。四是增进地区民众交流往来，加强人文合作，加大打击网赌电诈，营造良好安全环境。与会领导人认为，澜湄合作已成为最具活力、最富成果的区域合作机制之一。各方感谢中方发挥的引领作用，愿深化各领域合作，携手构建澜湄合作新的“金色十年”，更好造福地区人民。会议通过《桂林宣言》《澜湄合作2.0概念文件》等多份成果文件。越南接任下届澜湄合作共同主席国。吴政隆出席会议。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">3</span><span class="xt">李强主持中柬泰三方领导人会晤</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：12月28日，国务院总理李强和柬埔寨首相洪玛奈、泰国总理阿努廷在广西桂林共同出席中柬泰三方领导人会晤。李强表示，去年5月柬泰边境冲突发生以来，中方落实习近平主席提出的全球安全倡议，同柬泰双方保持良好密切沟通，积极劝和促谈。经过共同努力，当前柬泰边境保持停火态势，各层级恢复接触，两国关系逐步趋稳向好。这充分表明，和平安宁始终是各方的共同追求，值得我们为之携手努力。李强指出，柬泰两国是搬不走的邻居，是澜湄合作和东盟的重要成员，维护边境和平稳定符合双方根本和长远利益，也是地区国家的共同期待。希望柬泰两国持续释放相向而行的善意，在对话沟通中增进互信，在双向奔赴中化解分歧，努力为解决问题积累条件、营造环境。中国作为负责任大国，将始终秉持公道公允立场，坚定奉行亲诚惠容周边外交理念，为实现柬泰关系转圜、维护地区和平稳定发挥建设性作用。柬泰两国领导人感谢中方主持三方会晤，赞赏中国始终以建设性方式积极推动化解冲突、缓和局势、促进和平。柬泰愿落实此前达成的共识，巩固停火局面，保持互动对话，重建互信，推动解决分歧，尽早恢复正常关系，实现持久和平。会后发表中柬泰领导人会晤桂林共识。吴政隆出席会晤。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">4</span><span class="xt">十四届全国人大常委会第二十六次会议在京举行 审议国有资产法草案、刑事诉讼法修正草案等 赵乐际主持</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：十四届全国人大常委会第二十六次会议28日上午在京举行第一次全体会议。赵乐际委员长主持。会议听取了全国人大宪法法律委副主任委员王洪祥作的关于国有资产法草案修改情况的汇报，宪法法律委副主任委员沈春耀作的关于刑事诉讼法修正草案修改情况的汇报。宪法法律委建议经本次会议审议后，由常委会决定将这两项法律草案提请十四届全国人大五次会议审议。会议听取了宪法法律委主任委员信春鹰作的关于金融法草案审议结果的报告，宪法法律委副主任委员袁曙宏作的关于银行业监督管理法修订草案审议结果的报告，沈春耀作的关于中国人民银行法修订草案审议结果的报告，宪法法律委副主任委员黄明作的关于国家消防救援人员法草案审议结果的报告、关于招标投标法修订草案修改情况的汇报，宪法法律委副主任委员丛斌作的关于托育服务法草案修改情况的汇报。受委员长会议委托，全国人大常委会代表工委主任郭振华作了关于十四届全国人大五次会议关于十五届全国人大代表名额和选举问题的决定草案的说明；全国人大常委会法工委主任沈春耀分别作了关于香港特别行政区、澳门特别行政区选举十五届全国人大代表的办法草案的说明。全国人大社会委提出了关于提请审议产业工人队伍建设法草案的议案，社会委主任委员杨振武作了说明。国务院提出了关于提请审议价格法修正草案、人工智能法草案的两个议案。受国务院委托，司法部部长贺荣分别作了说明。国务院提出了关于提请审议教师法修订草案的议案。受国务院委托，教育部部长怀进鹏作了说明。国务院提出了关于提请审议公路法修正草案的议案。受国务院委托，交通运输部部长刘伟作了说明。会议审议了委员长会议关于提请审议全国人大常委会关于召开十四届全国人大五次会议的决定草案的议案。会议听取了全国人大民委主任委员巴音朝鲁、宪法法律委主任委员信春鹰、教科文卫委主任委员雒树刚、外事委主任委员娄勤俭、华侨委主任委员于伟国分别作的关于十四届全国人大四次会议主席团交付审议的代表提出的议案审议结果的报告。会议审议了赵乐际委员长访问阿尔及利亚、印度尼西亚情况的书面报告，听取了全国人大常委会代表资格审查委员会主任委员杨晓超作的关于个别代表的代表资格的报告，还审议了有关任免案。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">5</span><span class="xt">中央广播电视总台发布2026国内十大新闻 国际十大新闻</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：今天（12月28日），中央广播电视总台发布2026国内十大新闻、国际十大新闻。2026国内十大新闻包括：1.党的二十届五中全会审议通过《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》《决定》全面贯彻习近平党建思想是推进新时代党的建设新的伟大工程的纲领性文件2.庆祝中国共产党成立105周年大会隆重举行习近平总书记发表重要讲话深刻总结党的六大优秀特质3.“十五五”规划纲要发布蓝图落定开局之年我国经济稳健前行动能向新结构向优4.为人民出政绩以实干出政绩全党深入开展树立和践行正确政绩观学习教育5.纪念中国工农红军长征胜利90周年大会隆重举行习近平总书记就弘扬伟大长征精神走好新的长征路提出“五个必须”6.亚太经合组织深圳会议达成《深圳展望》中俄美三国元首历史上首次面对面会晤并发表《和平宣言》7.全球首部以“生态环境”命名的法典——《生态环境法典》施行开启我国生态环境保护“法典化”时代8.我国人工智能技术创新产业应用持续突破人工智能加速赋能千行百业9.推动常住地基本公共服务均等化实施就业优先战略长护险全国推行……民生福祉不断增进10.中餐申遗成功我国46个项目列入联合国教科文组织非物质文化遗产名录名册总数位居世界第一2026国际十大新闻包括：1.中国元首外交引领和平发展合作共赢时代潮流推动构建更加公正合理的全球治理体系2.美以打击伊朗令霍尔木兹海峡通航严重受阻美伊谈判无果陷入“不战不和”3.俄乌冲突陷入长期消耗和平进程举步维艰4.日本“再军事化”加速推进严重威胁亚洲及世界和平稳定5.全球人工智能发展机遇与挑战并存中国倡议成立的世界人工智能合作组织投入实体化运行6.世界经济面临多重冲击与考验中国经济稳健前行实现“十五五”良好开局7.欧洲多国出现社会动荡治理之困导致政局失稳8.美国扣押委内瑞拉总统夫妇推行霸权主义政策遭地区国家反对9.欧盟气候监测机构称2026年或成有记录以来最热年份全球极端天气与自然灾害频发10.神舟二十四号载人飞船成功发射首次中外航天员联合飞行顺利完成</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">6</span><span class="xt">【学习贯彻党的二十届五中全会精神】丰富宣讲形式 推动全会精神落地生根</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：连日来，黑龙江、浙江、广东、中国社科院在基层宣讲中用身边事例、通俗话语阐释党的二十届五中全会精神，推动全会精神落地生根。学习贯彻党的二十届五中全会精神，黑龙江组建各级党委宣讲团和分领域、分行业特色宣讲队伍，立足基层发展实际，根据不同群体特点，以受众听得懂、能共情的话语开展宣讲。浙江构建全方位、立体化的多元宣讲格局，由宣讲名师、行业骨干等组成上千支特色宣讲团，尤其是发挥“80”“90”和“00后”新时代理论宣讲团的5万多名青年宣讲力量，深入开展分众化、对象化宣讲。 广东组建各级党委宣讲团，发动省市县镇村五级宣讲队伍，依托全省2.8万多个新时代文明实践阵地，推动全会精神进企业、进农村、进各类新经济组织和新社会组织等，让大家听得进、记得住、用得上。中国社会科学院汇集全国哲学社会科学界优秀学者，组建学术讲师团和青年学者讲师团，通过理论阐释、学术研讨等途径，推动全会精神在学术研究、人才培养与社会服务中落地见效。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">7</span><span class="xt">全国铁路今起实行新的列车运行图</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：从今天（12月28日）零时起，全国铁路实行2027年一季度列车运行图。我国铁路网整体效能得到有效提升，客货运输能力不断优化。调图后，全国铁路安排图定旅客列车12418列、货物列车24068列。今天，河北衡水至黄骅港高速铁路、银川至巴彦浩特铁路两条新线同步开通，全国路网通达性和覆盖面进一步提升。 干线高铁列车开行更加优化。其中，京沪高铁列车全部采用复兴号动车组担当，并按时速350公里高标运行，平均旅行速度提升3.6%。货运方面，优化调整主要线路货物列车，提升西煤东运、疆煤外运、北粮南运保障能力。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">8</span><span class="xt">国内联播快讯</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：2025年我国GDP终核后为1400573亿元国家统计局今天（12月28日）发布最终核实后的2025年国内生产总值。经最终核实，2025年GDP现价总量为1400573亿元，比初步核算数减少1306亿元；按不变价格计算，比上年增长5.0%，与初步核算数相同。  央企资产总额首次突破百万亿元今年1至11月，中央企业实现增加值9.9万亿元，资产总额首次突破百万亿元。规模稳步提升的同时，创新能力不断增强。今年央企研发经费投入达8935.5亿元，原创技术策源地建设第一阶段收获384项标志性成果，6大未来产业24个领域完成前瞻布局。明年起我国将对936项商品实施低于最惠国税率的进口暂定税率国务院关税税则委员会今天（12月28日）发布《2027年关税调整方案》，从明年1月1日起，我国将对936项商品实施低于最惠国税率的进口暂定税率，数量与2026年持平。继续对25项自由贸易协定或优惠贸易安排下、原产于35个国家或者地区的部分进口货物实施协定税率。为加强全球南方团结合作，共享发展机遇，明年继续对部分国家实施特惠税率。黄河宁夏段出现2026至2027年度首次封河黄河宁蒙段封冻河面日前进入宁夏境内，石嘴山麻黄沟以上3公里河段已经封冻，黄河宁夏段出现2026至2027年度首次封河。目前，黄河宁夏段有144公里出现流凌，密度5%—80%，凌情总体平稳。2026贺岁档2027元旦档电影片单发布2026贺岁档、2027元旦档电影片单今天（12月28日）在京发布。《明天，会更好》《无名之辈：意义非凡》《见春天》等多部中外影片为观众提供了丰富的观影选择。同步启动的“2026中国电影活力之夜”“春暖2027新春电影总动员”系列活动，将在节日期间营造浓厚的文化氛围。“2026央视财经论坛”在京举办中央广播电视总台“2026央视财经论坛”28日在京举行。论坛以“向新而行实干开局”为主题，与会的政府部门、专家学者、企业代表和国际机构人士围绕中央经济工作会议部署的重点任务展开深入探讨，为中国经济持续向新向优向好发展凝聚共识与力量。论坛现场，大型纪录片《能源革命》启动播出，并发布多个重点财经节目。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">9</span><span class="xt">美称对古巴发动军事行动 古巴强烈谴责美国对古实施侵略</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：美国今天（12月28日）对古巴无人机和导弹项目发动军事行动。古巴国家主席迪亚斯-卡内尔今天表示，美国袭击已造成1人受伤，部分基础设施受损。他谴责美国采取卑劣的侵略行径，古巴将予以有力回击。根据美国总统特朗普和国防部长赫格塞思发布的消息，美国南方司令部派出F-35战斗机，使用了32枚精确制导炸弹，摧毁了位于哈瓦那港的相关军事设施和海军造船厂，行动不涉及地面部队。特朗普还称，目前无意对古巴发动进一步打击。美国务卿鲁比奥正与古巴官员对话。古巴共产党中央机关报《格拉玛报》今天谴责美军袭击哈瓦那港部分区域违反国际法，侵犯古巴主权。古巴外交部发表声明说，美国的袭击是毫无道理的侵略行为，侵犯古巴主权和领土完整。多名美国两党国会议员此前要求美国政府不要对古巴采取军事行动。多国谴责美国对古巴军事行动是侵略行为俄罗斯总统府及外交部表示，俄方强烈谴责美国蓄意侵略古巴，俄方已准备好寻求和平解决途径。伊朗外交部谴责美国严重违反《联合国宪章》和国际法基本原则，再次暴露其侵略性。南非国际关系与合作部发表声明说，历史反复证明，针对主权国家采取单边胁迫措施只会造成动荡和危机。</div>
+</details>
+
+<details class="xb">
+  <summary><span class="xno">10</span><span class="xt">国际联播快讯</span><span class="xd">12/28 19:00</span></summary>
+  <div class="xtext">央视网消息（新闻联播）：俄总统称希望乌克兰尽快实现和平俄罗斯总统普京在俄媒27日播出的采访中表示，希望乌克兰实现和平，越快越好。他同时表示，俄方愿恢复与欧洲的全面关系，恢复程度和时机取决于欧洲方面的意愿。同一天，俄国防部称，俄防空部队击落乌军多枚导弹和479架无人机。乌克兰总统泽连斯基27日称，乌军当天首次使用本国的弹道导弹成功打击俄境内目标。黎真主党称以杀害其指挥官将致严重后果27日，黎巴嫩真主党证实，该组织高级军事指挥官阿布·伊萨遭以军空袭身亡。黎真主党警告说，以军此举将给整个地区带来“严重后果”，黎真主党保留所有选项。黎总统奥恩谴责以色列袭击构成“危险升级”。</div>
+</details>
+
+</div>
+
+
+<h2 class="sect" id="lang"><span class="sem">🗣️</span>每日语言</h2>
+
+<div class="lang-card">
+  <h3>十个常用成语</h3>
+  <div class="idiom-grid">
+  
+  <div class="idiom-row"><b>张本继末</b><span>把事情的本末说明白。</span></div>
+  
+  <div class="idiom-row"><b>碧空如洗</b><span>碧空浅蓝色的天空。蓝色的天空明净得像洗过一样。形容天气晴朗。</span></div>
+  
+  <div class="idiom-row"><b>大梦初醒</b><span>象做了一场大梦才醒。比喻被错误的东西蒙蔽了许久，开始醒悟过来。</span></div>
+  
+  <div class="idiom-row"><b>改过从善</b><span>改正错误，决心向善。指去恶就善。同改过迁善”。</span></div>
+  
+  <div class="idiom-row"><b>疾雨暴风</b><span>指来势急遽而猛烈的风雨。同暴风疾雨”。</span></div>
+  
+  <div class="idiom-row"><b>联篇累牍</b><span>形容文字冗长而繁琐。</span></div>
+  
+  <div class="idiom-row"><b>七高八低</b><span>形容道路不平坦。</span></div>
+  
+  <div class="idiom-row"><b>神施鬼设</b><span>形容诗文十分精妙。</span></div>
+  
+  <div class="idiom-row"><b>望文生义</b><span>文文字，指字面；义意义。不了解某一词句的确切涵义，光从字面上去牵强附会，做出不确切的解释。</span></div>
+  
+  <div class="idiom-row"><b>杳无人烟</b><span>僻远无人居住。形容荒凉，偏僻。</span></div>
+  
+  </div>
+</div>
+
+
+<div class="lang-card">
+  <h3>维特根斯坦《逻辑哲学论》命题组 §6.431–7 · 死亡、不可说与沉默</h3>
+  <div class="wprops">
+  
+  <div class="wprop"><b>6.431</b><span>正如在死这件事上，世界不是改变的，而是终止的。</span></div>
+  
+  <div class="wprop"><b>6.4311</b><span>死不是生活中的事件：我们不会活着体验死。如果永恒不是指时间的无限延续，而是指无时间性，那么永恒地活着就意味着活在当下。我们的生命没有终点，正如我们的视野没有界限。</span></div>
+  
+  <div class="wprop"><b>6.522</b><span>确实有不可说的东西。它们显示自己。这是神秘的东西。</span></div>
+  
+  <div class="wprop"><b>6.53</b><span>哲学的正确方法应当是这样：除了能够说出的东西，即自然科学的命题——也就是与哲学无关的东西——之外，就什么也不说……</span></div>
+  
+  <div class="wprop"><b>6.54</b><span>我的命题是以如下的方式起阐明作用的：理解我的人，当他通过这些命题、根据这些命题、越过这些命题（可以说在爬上梯子之后），终于认识到它们是无意义的。</span></div>
+  
+  <div class="wprop"><b>7</b><span>对于不可说的东西，我们必须保持沉默。</span></div>
+  
+  </div>
+  <p class="mini">💡 维特根斯坦的命题暗示了存在的不可言说性，与新闻中关于政治冲突、经济波动和科技发展的报道形成对比，引发对现实世界复杂性的思考。</p>
+  <p class="mini"><a class="tlink" target="_blank" rel="noopener" href="https://zh.wikipedia.org/wiki/%E9%80%BB%E8%BE%91%E5%93%B2%E5%AD%A6%E8%AE%BA">📖 导读词条：《逻辑哲学论》词条（维基百科·含七大数据命题导读）</a></p>
+</div>
+
+
+
+<h2 class="sect" id="thought"><span class="sem">🧠</span>思维边界 · 今日深读</h2>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://www.chinawriter.com.cn/n1/2026/1228/c404030-40859172.html">王清辉：经验的在地性与散文的文体可能</a></div>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://daily.zhihu.com/story/9794988">电影中人仰马翻的镜头是如何拍摄的，为此造成真马伤亡的可能性大不大？</a></div>
+
+<div class="lang-card"><a class="tlink" target="_blank" rel="noopener" href="https://daily.zhihu.com/story/9794996">长江口的水是淡水还是海水？</a></div>
+
+
+
+<h2 class="sect" id="words"><span class="sem">📘</span>每日背单词</h2>
+<div class="lang-card">
+  <div class="word-grid">
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=perspective&amp;lang=en">perspective</a><span>n.视角、观点</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=persuade&amp;lang=en">persuade</a><span>v.说服</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=phenomenon&amp;lang=en">phenomenon</a><span>n.现象</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=philosophy&amp;lang=en">philosophy</a><span>n.哲学</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=physical&amp;lang=en">physical</a><span>adj.身体的、物质的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=pledge&amp;lang=en">pledge</a><span>n./v.承诺、抵押</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=plunge&amp;lang=en">plunge</a><span>v.使突陷、骤降</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=policy&amp;lang=en">policy</a><span>n.政策、保险单</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=polish&amp;lang=en">polish</a><span>v.润色、磨光</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=pollute&amp;lang=en">pollute</a><span>v.污染</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=popular&amp;lang=en">popular</a><span>adj.受欢迎的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=portion&amp;lang=en">portion</a><span>n.部分、一份</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=portray&amp;lang=en">portray</a><span>v.描绘、扮演</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=pose&amp;lang=en">pose</a><span>v.造成 n.姿势</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=positive&amp;lang=en">positive</a><span>adj.积极的、肯定的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=possess&amp;lang=en">possess</a><span>v.拥有</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=postpone&amp;lang=en">postpone</a><span>v.推迟</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=potential&amp;lang=en">potential</a><span>adj.潜在的 n.潜力</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=poverty&amp;lang=en">poverty</a><span>n.贫困</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=practice&amp;lang=en">practice</a><span>n.实践、惯例</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=precede&amp;lang=en">precede</a><span>v.先于</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=precise&amp;lang=en">precise</a><span>adj.精确的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=predict&amp;lang=en">predict</a><span>v.预测</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=predominant&amp;lang=en">predominant</a><span>adj.占主导的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=preference&amp;lang=en">preference</a><span>n.偏好</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=prejudice&amp;lang=en">prejudice</a><span>n.偏见</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=preliminary&amp;lang=en">preliminary</a><span>adj.初步的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=premium&amp;lang=en">premium</a><span>n.保费、溢价</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=prepare&amp;lang=en">prepare</a><span>v.准备</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=prescribe&amp;lang=en">prescribe</a><span>v.规定、开处方</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=present&amp;lang=en">present</a><span>adj.当前的 v.呈现</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=preserve&amp;lang=en">preserve</a><span>v.保存、保护</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=pressure&amp;lang=en">pressure</a><span>n.压力</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=pretend&amp;lang=en">pretend</a><span>v.假装</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=prevail&amp;lang=en">prevail</a><span>v.盛行、获胜</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=previous&amp;lang=en">previous</a><span>adj.先前的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=primary&amp;lang=en">primary</a><span>adj.主要的、初级的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=prime&amp;lang=en">prime</a><span>adj.首要的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=principal&amp;lang=en">principal</a><span>adj.主要的 n.本金</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=principle&amp;lang=en">principle</a><span>n.原则、原理</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=priority&amp;lang=en">priority</a><span>n.优先事项</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=privacy&amp;lang=en">privacy</a><span>n.隐私</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=procedure&amp;lang=en">procedure</a><span>n.程序、手续</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=proceed&amp;lang=en">proceed</a><span>v.继续进行</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=process&amp;lang=en">process</a><span>n.过程 v.处理</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=proclaim&amp;lang=en">proclaim</a><span>v.宣告</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=profession&amp;lang=en">profession</a><span>n.职业</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=proficient&amp;lang=en">proficient</a><span>adj.熟练的</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=profile&amp;lang=en">profile</a><span>n.简介、轮廓</span></div>
+  
+  <div class="word-row"><a target="_blank" rel="noopener" href="https://dict.youdao.com/result?word=profit&amp;lang=en">profit</a><span>n.利润</span></div>
+  
+  </div>
+  <p class="mini">共 50 词 · 释义为本地词库 · 链接为有道词典（含音标/发音）</p>
+</div>
+
+
+
+<h2 class="sect" id="cat-政治"><span class="sem">🏛️</span>政治</h2>
+
+<div class="sub">国 内</div>
+
+<div class="item">
+  <div class="headline">公安部刑侦局：银企直联遭AI攻击，请企事业单位立即排查安全风险</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">凤凰网</span> · 12/29 页面核实</div>
+  <p>公安部刑侦局提醒企事业单位，银行与企业直接连接系统遭到AI攻击，要求立即排查安全风险。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一事件提醒公务员和企事业单位对网络安全的高度重视，特别是在数字化时代，网络安全是维护社会稳定和经济发展的重要保障。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.ifeng.com/c/8zFhAJ10MG7">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">我国将对936项商品实施低于最惠国税率的进口暂定税率</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">央视网</span> · 12/29 页面核实</div>
+  <p>我国将对936项商品实施低于最惠国税率的进口暂定税率，以促进贸易平衡和经济发展。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一政策调整对进出口贸易和国内市场有重要影响，对于从事国际贸易和市场监管的公务员来说，了解这一政策变化及其影响是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.cctv.com/2026/12/29/ARTIgYyYdjhkm1M5TXswkM6c261229.shtml">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">“十五五”期间我国汽车行业将制修订超1000项标准</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">央视网</span> · 12/29 页面核实 · 多来源：央视网</div>
+  <p>在“十五五”期间，我国汽车行业将制修订超过1000项标准，以推动行业发展和技术创新。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一举措对汽车行业的发展具有重要意义，对于未来从事相关工作的公务员来说，了解行业标准和政策变化是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.cctv.com/2026/12/29/ARTIUTNFUfSOIUND73yhKBL9261229.shtml">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">新版家用清洁机器人性能测试国标发布</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">央视网</span> · 12/29 页面核实</div>
+  <p>新版家用清洁机器人性能测试国家标准发布，旨在提高产品质量和消费者使用体验。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一标准的发布对家用清洁机器人行业有重要影响，对于未来从事相关工作的公务员来说，了解行业标准和政策变化是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.cctv.com/2026/12/29/ARTIbp3qoDxB8eki05Wgw9xJ261229.shtml">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">“5次逃兵役的总统，把别人家的孩子送上战场”</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">凤凰网</span> · 12/29 页面核实</div>
+  <p>报道指出某总统多次逃避兵役，却将他人子女送上战场。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一事件反映了政治道德和领导力问题，对于未来从事政治管理和公共服务的公务员来说，了解此类事件及其影响是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://original.ifeng.com/c/8zFhXCImiRS">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">缺席卢秀燕活动被解读挺韩国瑜？江启臣：你们想太多了</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">凤凰网</span> · 12/29 页面核实</div>
+  <p>报道指出某政治人物缺席活动被解读为支持韩国瑜，但该人物表示这只是误解。</p>
+  <p class="sig"><b>意义</b>：【考公视角】这一事件反映了政治解读和舆论引导的重要性，对于未来从事政治管理和公共服务的公务员来说，了解此类事件及其影响是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.ifeng.com/c/8zFhAJ10MFz">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">资深议员跑票致使国民党痛失新竹市副议长，市党部决议开除党籍</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">凤凰网</span> · 12/29 页面核实</div>
+  <p>资深议员因跑票导致国民党在新竹市副议长选举中失利，市党部决定开除其党籍。</p>
+  <p class="sig"><b>意义</b>：【考公视角】此次事件反映了政治选举中的党内纪律问题，对考公者了解政治生态和党内管理有参考价值。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.ifeng.com/c/8zFhGElCBEX">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">谭秦东死了，鸿茅药酒这事儿没完</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">凤凰网</span> · 12/29 页面核实</div>
+  <p>谭秦东事件中涉及的鸿茅药酒问题持续发酵，谭秦东去世但事件未结束。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】此事件涉及药品监管和审计问题，对考公者了解相关法规和监管机制有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://news.ifeng.com/c/8zFhMg9eyMP">▸ 阅读原文</a>
+</div>
+
+
+
+<div class="sub intl">国 际</div>
+
+<div class="item">
+  <div class="headline">Cubans in Florida rejoice, see glimmer of hope in US strike</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">NPR</span> · 12/29 07:12</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Cuba vows defiance after U.S. military strikes</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">NPR</span> · 12/29 05:59</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Military analyst calls U.S. strikes on Cuba &#39;reckless&#39;</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">NPR</span> · 12/29 05:56</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Trump invokes the Monroe Doctrine to justify attacking Cuba. Here&#39;s its history</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">NPR</span> · 12/29 03:34</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine">▸ 阅读原文</a>
+</div>
+
+
+
+<h2 class="sect" id="cat-经济"><span class="sem">📈</span>经济</h2>
+
+<div class="sub">国 内</div>
+
+<div class="item">
+  <div class="headline">中华人民共和国工业和信息化部财政部公告2026年第40号</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">工信部</span> · 12/28 页面核实 · 多来源：工信部</div>
+  <p>工信部财政部发布2026年第40号公告，内容未公开。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】此公告可能涉及经济政策和财政审计，对考公者了解政策走向和审计标准有参考价值。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="http://www.miit.gov.cn/zwgk/zcwj/wjfb/gg/art/2026/art_88df4d0ff3c64be8992cf151556463b2.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">2025年全国农业及相关产业增加值占GDP比重为14.98%</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">国家统计局</span> · 12/29 页面核实 · 多来源：国家统计局、国家统计局</div>
+  <p>2025年，全国农业及相关产业增加值占GDP比重为14.98%。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】农业产业对GDP的贡献率反映了国家经济结构，对考公者了解宏观经济和产业政策有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">2025年全国旅游及相关产业增加值占GDP比重为4.48%</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">国家统计局</span> · 12/29 页面核实 · 多来源：国家统计局、国家统计局</div>
+  <p>2025年，全国旅游及相关产业增加值占GDP比重为4.48%。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】旅游产业对GDP的贡献率反映了国家经济结构，对考公者了解宏观经济和产业政策有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">2025年全国文化及相关产业增加值占GDP比重为4.75%</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">国家统计局</span> · 12/29 页面核实 · 多来源：国家统计局、国家统计局</div>
+  <p>2025年，全国文化及相关产业增加值占GDP比重为4.75%。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】文化产业对GDP的贡献率反映了国家经济结构，对考公者了解宏观经济和产业政策有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">2025年全国数字经济核心产业增加值占GDP比重为11.0%</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">国家统计局</span> · 12/29 页面核实 · 多来源：国家统计局、国家统计局</div>
+  <p>2025年，全国数字经济核心产业增加值占GDP比重为11.0%。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】数字经济对GDP的贡献率反映了国家经济结构，对考公者了解宏观经济和产业政策有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">国家统计局关于2025年国内生产总值最终核实的公告</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">国家统计局</span> · 12/28 页面核实 · 多来源：国家统计局、国家统计局</div>
+  <p>国家统计局发布关于2025年国内生产总值最终核实的公告。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】国内生产总值是衡量国家经济的重要指标，对考公者了解宏观经济和统计方法有重要意义。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html">▸ 阅读原文</a>
+</div>
+
+
+
+<div class="sub intl">国 际</div>
+
+<div class="item">
+  <div class="headline">The housing market is still struggling, but prices keep rising. Here&#39;s why</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">CNBC</span> · 12/29 03:56</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">The Federal Reserve is the &#39;most dangerous enemy&#39; of the U.S., Trump says, calling for lower rates</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">CNBC</span> · 12/28 22:33</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">U.S. investors double down on domestic prediction markets after regulatory losses in India</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">CNBC</span> · 12/29 06:02</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">How the world’s super rich are investing in 2027 — and what they’re avoiding</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">CNBC</span> · 12/28 14:00</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html">▸ 阅读原文</a>
+</div>
+
+
+
+<h2 class="sect" id="cat-科技"><span class="sem">🤖</span>科技</h2>
+
+<div class="sub">国 内</div>
+
+<div class="item">
+  <div class="headline">港中深刘桂良：一套 「省钱版」具身智能方案，从虚实融合到世界模型自进化 | GAIR 2026</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">雷峰网</span> · 12/28 18:29</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.leiphone.com/category/ai/TykGzWkzqMdjxGSl.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">建议连夜卸载Claude，这才叫AI 安全</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">虎嗅</span> · 12/29 09:53</div>
+  <p></p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.huxiu.com/article/4917894.html?f=rss">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">OpenAI让iPhone用户造App，苹果审核员要头大了</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">虎嗅</span> · 12/29 09:48</div>
+  <p>OpenAI发布新功能，支持iOS应用的实时交互预览，用户无需编程即可在iPhone上创建App，预计将增加App Store审核员的工作量。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】这一功能降低了App开发的门槛，对普通用户和开发者来说是个好消息，但同时也可能给苹果的App Store审核带来新的挑战。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.huxiu.com/article/4917878.html?f=rss">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">量子位</span> · 12/28 15:32</div>
+  <p>谷歌限制了Gemini的数学能力，若触及特定红线将直接拒绝回答。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】谷歌的这一举措可能旨在确保AI系统的安全性和可靠性，避免潜在的风险。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519945.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">量子位</span> · 12/28 13:51</div>
+  <p>MiniMax公开了AI管家Bunny的底层架构，该系统可在一个窗口中同时处理20项并行任务。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】Bunny的架构展示了AI在多任务处理方面的进步，可能对提高工作效率有重要影响。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519897.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">量子位</span> · 12/28 11:59</div>
+  <p>360首次揭露“打金”攻击，并发布了针对金融行业的AI安全防护方案。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】360的方案有助于提升金融行业对AI攻击的防御能力，保护用户资金安全。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519893.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">20%任务吃掉80%Token预算！大模型算账指南来了</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">量子位</span> · 12/28 10:58</div>
+  <p>腾讯云发布《企业级Token治理实践指南》，探讨如何按任务算账，平衡成本与业务效果。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】指南为企业使用大模型提供了成本控制的方法，有助于优化AI资源分配。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519889.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">1B DiT＋三项技术创新，昆仑万维将AI人声演唱推向毫秒级生成时代</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">雷峰网</span> · 12/28 22:31</div>
+  <p>昆仑万维利用1B DiT等技术，将AI人声演唱推向毫秒级生成时代。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】这一技术进步将极大地提升AI音乐创作的效率和质量。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.leiphone.com/category/ai/HbpHZyHFdEmcX5fc.html">▸ 阅读原文</a>
+</div>
+
+
+
+<div class="sub intl">国 际</div>
+
+<div class="item">
+  <div class="headline">2026 was the year that AI changed security forever</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">ArsTechnica</span> · 12/28 21:00</div>
+  <p>2026年AI在安全领域产生了深远影响。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】文章探讨了AI在安全领域的应用及其带来的正面和负面影响。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Trump&#39;s attempts to prop up coal aren&#39;t working</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">ArsTechnica</span> · 12/29 05:06</div>
+  <p>特朗普试图支持煤炭的努力并未奏效，煤炭价格较去年下跌超过6%，风能和太阳能仍在扩张。</p>
+  <p class="sig"><b>意义</b>：【经济】【考公+审计】这一趋势反映了能源市场的变化，对能源政策和相关行业有重要影响。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Scientists turned fish cells into lasers</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">ArsTechnica</span> · 12/29 03:35</div>
+  <p>科学家将鱼细胞转化为激光。</p>
+  <p class="sig"><b>意义</b>：【科技】这一研究展示了生物技术在材料科学领域的创新应用。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Why zombie-ant corpses linger longer</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">ArsTechnica</span> · 12/29 01:05</div>
+  <p>僵尸蚂蚁尸体比其他受感染节肢动物尸体存留时间更长。</p>
+  <p class="sig"><b>意义</b>：【科技】这一发现有助于理解蚂蚁社会行为和生态系统的复杂性。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">基于物品的互联网：网络自主人工智能系统的物品中心范式</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">arxiv</span> · 12/29 收录</div>
+  <p>这篇论文提出了一个以物品为中心的范式，用于网络自主人工智能系统，关注用户对物品的需求而非构建物品的代理。这一范式在理论上具有创新性，但离实际应用可能还需要一段时间来完善。</p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="http://arxiv.org/abs/2612.44684v1">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">使用EP2D信道预测的6G非地面网络中减少DM-RS开销</div>
+  <div class="meta"><span class="tag aux">辅助</span><span class="src">arxiv</span> · 12/29 收录</div>
+  <p>该论文探讨了在6G非地面网络中通过EP2D信道预测技术减少DM-RS开销的方法，这对于提高6G网络的频谱效率具有重要意义。这项技术已经较为成熟，应用前景广阔。</p>
+  
+  <a class="rlink" target="_blank" rel="noopener" href="http://arxiv.org/abs/2612.44678v1">▸ 阅读原文</a>
+</div>
+
+
+
+<h2 class="sect" id="cat-文学"><span class="sem">📖</span>文学</h2>
+
+<div class="sub">国 内</div>
+
+<div class="item">
+  <div class="headline">王清辉：经验的在地性与散文的文体可能</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">中国作家网</span> · 12/28 页面核实</div>
+  <p>王清辉探讨经验的在地性与散文文体之间的关系。</p>
+  <p class="sig"><b>意义</b>：【知识向】王清辉的讨论对理解散文创作和文学理论有参考价值，但对考公者的直接关联有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.chinawriter.com.cn/n1/2026/1228/c404030-40859172.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">国家大剧院芭蕾舞团首演亮相</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>国家大剧院芭蕾舞团进行首演。</p>
+  <p class="sig"><b>意义</b>：【知识向】此次首演丰富了文化艺术领域，但对考公者的直接关联有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/81962b4a0f8246df88476e43f4d361d9/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">第39届哈尔滨太阳岛雪博会正式开园</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>第39届哈尔滨太阳岛雪博会于2026年12月29日正式开园，展示了丰富的冰雪艺术作品。</p>
+  <p class="sig"><b>意义</b>：雪博会作为哈尔滨冬季旅游的重要活动，不仅丰富了市民的文化生活，也推动了冰雪产业的发展。对考公者而言，了解地方特色文化活动有助于拓宽视野，增强文化素养，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/3ac77acc7c6f40fb8709187700b0bd92/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">圆明园第六届文创设计大赛成果展举行</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>圆明园第六届文创设计大赛成果展于2026年12月29日举行，展示了众多优秀文创设计作品。</p>
+  <p class="sig"><b>意义</b>：文创设计大赛的举办有助于传承和弘扬中华优秀传统文化，对考公者而言，此类活动体现了文化创新的重要性，有助于理解文化传承与发展的关系，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/9e511ef61c8e4701b10f182b15fee5d5/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">甘肃敦煌：打造灯会迎新年</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>甘肃敦煌于2026年12月29日开始举办灯会，以迎接新年的到来。</p>
+  <p class="sig"><b>意义</b>：敦煌灯会是当地重要的民俗活动，展示了敦煌文化的独特魅力。对考公者而言，了解地方民俗文化有助于丰富知识储备，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/064b4a1a611949a3a16752f3203795b5/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">“珠阙千辉——莫卧儿王朝宫廷珍宝展”在河北博物院开展</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>“珠阙千辉——莫卧儿王朝宫廷珍宝展”于2026年12月29日在河北博物院开展，展示了莫卧儿王朝的珍贵文物。</p>
+  <p class="sig"><b>意义</b>：此次展览为公众提供了了解莫卧儿王朝历史文化的机会。对考公者而言，此类展览有助于拓宽国际视野，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/659ce2fc4fe74ede8f2d1506d1872d46/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">贵州余庆：“村晚”点热冬夜斗舞燃动小城</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>贵州余庆于2026年12月29日举办了“村晚”活动，通过斗舞等形式点燃了冬夜的激情。</p>
+  <p class="sig"><b>意义</b>：“村晚”活动是农村文化生活的缩影，展现了民间艺术的魅力。对考公者而言，了解民间文化有助于增强文化自信，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/a1b1416f74034f209ec1bd13381cdd92/c.html">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">舞剧《生生不息》在湖南长沙首演</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">新华网文化</span> · 12/29 页面核实</div>
+  <p>舞剧《生生不息》于2026年12月29日在湖南长沙首演，以独特的舞蹈语言展现了生命的力量。</p>
+  <p class="sig"><b>意义</b>：舞剧《生生不息》的演出丰富了地方文化娱乐生活，对考公者而言，此类文化活动有助于提升审美能力，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.news.cn/culture/20261229/bc2a4ce34a8a4c608c841c4f72e36097/c.html">▸ 阅读原文</a>
+</div>
+
+
+
+
+<h2 class="sect" id="cat-医学"><span class="sem">🏥</span>医学</h2>
+
+<div class="sub">国 内</div>
+
+<div class="item">
+  <div class="headline">做手术，全程贯彻肌肉保护</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">人民网健康</span> · 12/29 页面核实</div>
+  <p>手术中全程贯彻肌肉保护，有助于减少手术创伤，促进患者康复。</p>
+  <p class="sig"><b>意义</b>：在医学领域，全程贯彻肌肉保护是手术技术进步的体现，有助于提高手术安全性，减少术后并发症。对考公者而言，了解医学新技术有助于提升对医疗行业的认识，但在考公中直接关联性有限。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="http://health.people.com.cn/n1/2026/1229/c14739-40859454.html">▸ 阅读原文</a>
+</div>
+
+
+
+<div class="sub intl">国 际</div>
+
+<div class="item">
+  <div class="headline">Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">STAT新闻</span> · 12/28 17:30</div>
+  <p>文章指出多囊卵巢综合征（PCOS）现在被称为PMOS，而保险仍然将其中一种治疗方法视为美容治疗。</p>
+  <p class="sig"><b>意义</b>：【养生】这一观点提醒我们，保险公司在治疗决策中可能忽视了某些疾病的实际医疗需求，对患者的治疗选择和健康造成影响。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">Opinion: HIV prevention is being held back by American health policy</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">STAT新闻</span> · 12/28 17:30</div>
+  <p>文章认为美国健康政策阻碍了HIV预防的进展，指出HIV不应成为检验美国健康政策能否跟上生物制药创新的试金石。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】这一新闻揭示了健康政策对公共卫生的影响，对于未来从事公共卫生和医疗管理工作的公务员来说，了解政策与医疗创新的关系至关重要。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">California extending genetic privacy protections to life and disability insurance on Jan. 1</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">STAT新闻</span> · 12/28 17:30</div>
+  <p>从2027年1月1日起，加州将扩大基因隐私保护范围至人寿和残疾保险，成为第二个填补联邦反基因歧视规则的漏洞的州。</p>
+  <p class="sig"><b>意义</b>：【考公+审计】这一法律变化对保险行业和消费者权益保护具有重要意义，对于未来从事相关工作的公务员和审计人员来说，了解这一变化及其影响是必要的。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss">▸ 阅读原文</a>
+</div>
+
+<div class="item">
+  <div class="headline">STAT+: 3 major trends to watch in telehealth</div>
+  <div class="meta"><span class="tag auth">权威</span><span class="src">STAT新闻</span> · 12/28 17:30</div>
+  <p>文章预测了2027年远程医疗的三大趋势：保险覆盖政策、药物营销趋势之后的发展，以及人工智能的作用。</p>
+  <p class="sig"><b>意义</b>：【AI/机器人】远程医疗的发展趋势表明，人工智能在医疗领域的应用将越来越广泛，对医疗行业和普通人的生活产生深远影响。</p>
+  <a class="rlink" target="_blank" rel="noopener" href="https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss">▸ 阅读原文</a>
+</div>
+
+
+
+
+<div class="hd-block" id="huangdi">
+  <div class="hd-head">🌿 黄帝内经 · 素问·刺热篇第三十二</div>
+  <div class="hd-body">
+    
+      <div class="hd-text">本篇主要论述了五脏热病的症状、演变、预后，及其针刺疗法，热病的色诊、针刺热病的孔穴以及护理方法。因本篇主要论述热病的刺法，所以篇名《刺热》。肝热病者，小便先黄，腹痛多卧の，身热。热争，则狂言及惊，胁满痛，手足躁，不得安卧；庚辛甚，甲乙大汗，气逆则庚辛死?。刺足厥阴少阳。其逆则头痛员员，脉引冲头也。</div>
+    
+      <div class="hd-note">【注】①多卧：张琦：“肝胆同气，胆热故好眠。”卧，这里指睡眠。②“庚辛甚”两句：肝属木，庚辛属金，金能克木，故肝病逢庚辛日加重。甲乙属木，为肝旺之日，肝病逢甲乙日则气旺，正能胜邪，故可大汗出而热退。此据五行生克之理，推测疾病预后。其余四脏可类推。③气逆则庚辛死：邪热内淫而肝气逆乱，又遇庚辛所不胜之日，故死。素问：刺热篇第三十二④员员：眩晕。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>肝脏发生热病，小便先发黄，腹痛，喜卧，身体发热。热邪和正气相争，就会狂言惊骇，胁肋胀满疼痛，手足躁动，不能安卧；遇庚辛日病情加重，遇甲乙日则大汗出而热退，如果邪气上逆，庚辛日会死。刺治足厥阴和足少阴两经。如果肝气上逆，则头痛昏晕，这是热邪由肝脉上冲牵引头部所致。心热病者，先不乐，数日乃热。热争，则卒心痛，烦闷善呕，头痛面赤无汗；壬癸甚，丙丁大汗，气逆则壬癸死。刺手少阴太阳。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>心脏发生热病，病人先感到不高兴，过几天才发热。热邪与正气相争，出现突然心痛，烦闷，时时作呕，头痛、面赤、无汗；遇壬癸日，病情加重，逢丙丁日则大汗出而热退，如果邪气上逆，壬癸日当死。刺治手少阴和手太阳两经。脾牌热病者，先头重，颊痛，烦心颜青，欲呕，身热。热争，则腰痛不可用俯仰，腹满泄，两痛，甲乙甚，戊已大汗，气逆则甲乙死。刺足太阴阳明。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>脾脏发生热病，病人先感到头重，面颊疼痛，心烦，额部发青，想呕吐，身体发热。热邪与正气相争，则腰痛不可以俯仰，腹部胀满而泄泻，两领疼痛，遇甲乙日，病情加重，遇戊己日则大汗出而热退，如果邪气上逆，甲乙日当死。剩治足太阴和足阳明两经。肺热病者，先淅然厥?，起毫毛，恶风寒，舌上黄，身热。热争，则喘，痛走胸膺背?，不得太息，头痛不堪，汗出而寒;丙丁甚，庚辛大汗，气逆则丙丁死。刺手太阴阳明，出血如大豆，立已?。</div>
+      
+    
+      <div class="hd-note">【注】①浙然：突然感到寒冷貌。②胸膺：胸之两旁高起处叫“膺”，两膺之间为“胸”。③“出血”两句：高世拭认为这七个字应移在“刺足少阴、太阳”之下。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>肺脏发生热病，病人先突然感到寒冷，汗毛竖起，恶风寒，舌苔发黄，身体发热。热邪与正气相争，则气喘咳嗽，疼痛走窜胸臀背部，不能长呼吸，头痛难以忍受，汗出怕冷；遇丙丁日，病情加重，遇庚辛日则大汗出而热退，如果邪气上逆，丙丁日当死。刺治手太阴和手阳明两经，使其出血如黄豆大，立即痊愈。肾热病者，先腰痛疫，苦渴数饮，身热。热争，则项痛而强，寒且疫，足下热，不欲言，其逆则项痛员员澹澹然①，戊已甚，王癸大汗，气逆则戊已死。刺足少阴太阳。诸汗者，至其所胜日，汗出也。</div>
+      
+    
+      <div class="hd-note">【注】①澹然：水摇动起伏貌。素间·剃热篇第三十二②“诸汗者”三句：高世：“此衍文也。下文云：诸当汗者，至其所胜日，汗大出也。误重于此。”可参。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>肾脏发生热病，病人先感到腰痛，小腿发疫，口渴多饮，身体发热。热邪与正气相争，则项痛而强，小腿发冷而疫软，足心发热，不欲言语，如果肾气上逆，则颈项疼痛，头晕掉摇不定，遇戊已日，病情加重，遇壬癸日则大汗出而热退，如邪气上逆，戊己日当死。剩治足少阴和足太阳两经。以上所说的诸脏大汗出，都是在五脏各自当旺之日，正胜邪退，故可汗出而愈。肝热病者，左颊先赤；心热病者，颜先赤；脾热病者，鼻先赤；肺热病者，右颊先赤；肾热病者，颐先赤。病虽未发，见赤色者刺之，名日治未病。热病从部所起者，至期而已；其刺之反者，三周而已?，重逆则死。诸当汗者，至其所胜日，汗大出也。</div>
+      
+    
+      <div class="hd-note">【注】①部所：五脏病色在面部所反映的部位，如心颜、牌鼻、肾颐等。②期：指所胜日。③三周：三遇所胜之日。不要把“三周”误解为现在的概念。④重逆：治疗一误再误。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>肝热病人，左颊先见红色；心热病人，额部先见红色；牌热病人，鼻部先见赤色；肺热病人，右颊先见红色；肾热病人，颐部先见红色。疾病尚未发生，见到面部的红色，就针刺治疗，这叫治未病。热病刚开始，只表现在五脏部所，疾病尚轻浅，及时治疗，到所胜之日，就可痊愈；如果刺治反了，势必延长病程，以致过“三周”才能病愈，如果治疗一再失误，就会死亡。热病应当汗出，到所胜之日，才能够汗大出而痊愈。诸治热病，以饮之寒水，乃刺之，必寒衣之，居止寒处，身寒而止也。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>凡治疗热病，应让病人饮用凉饮，然后针刺，必须使病人少穿衣服，居处清凉，这样才能使热退身凉而病愈。热病先胸胁痛，手足躁，刺足少阳，补足太阴。病甚者为五十九刺。热病始手臂痛者，刺手阳明太阴而汗出止。热病始于头首者，刺项太阳而汗出止。热病始于足胫者，刺足阳明而汗出止。热病先身重骨痛，耳聋好膜?，刺足少阴，病甚为之五十九刺。热病先眩冒而热，胸胁满，刺足少阴少阳。</div>
+      
+    
+      <div class="hd-note">【注】①五十九刺：指治热病的五十九穴，见《水热穴论》。②膜通“眠”，小睡，假。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>热病先出现胸胁痛的，手足躁动不安的，应刺足少阳经，补足太阴经。病情较重的，用五十九刺的方法。热病开始时手臂疼痛的，应刺手阳明、手太阴两经，汗出而热止。热病起始于头部的，刺足太阳经，汗出而热止。热病起始于足腔的，可刺足阳明经，汗出而热止。热病先感觉身体沉重，骨节疼痛，耳聋、嗜睡，当刺足少阴经，病重的，用五十九刺的素间·刺热篇第三十二28.5方法。热病先出现头昏眩冒而后发热，胸胁胀闷的，应刺足少阴和足少阳两经。太阳之脉，色荣颧骨，热病也，荣未交，日今且得汗，待时而已③。与厥阴脉争见者①，死期不过三日，其热病内连肾,少阳之脉色也。少阳之脉,色荣颊前,热病也,荣未交，日今且得汗，待时而已，与少阴脉争见者，死期不过三日。</div>
+      
+    
+      <div class="hd-note">【注】①色荣额骨：赤色显现于颧骨部位。荣，指光耀、显现。②荣未交：据新校正：交，当作“天”。“荣未天”指色泽未恶，病气尚浅，故可汗而已。③待时：指当旺之时。④与厥阴脉争见：少阳与厥阴脉证同时出现。张介宾：“六经热病之序，其始太阳，其终厥阴，今始终争见，则六经两感俱已传导，故当三日而死。证之下文，义尤明显。”③少阳之脉色也：新校正疑为衍文。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>太阳经脉的病，红色显现于两颧骨，是热病的象征，如果荣色未恶，只要得汗，至其当旺之时，就可痊愈。如果同时又见到厥阴经的脉证，那么死期不过三日，因为热病已内连肾脏，兼见少阳脉色。少阳经脉的病，红色显现于面颊前方，是热病之征，如果荣色未恶，只要得汗，至其当旺之时，就可痊愈，如果同时兼见少阴经的脉证，那死期就不过三日。热病气穴?：三椎下间主胸中热，四椎下间主隔中热，五椎下间主肝热，六椎下间主脾热，七椎下间主肾热。荣在骶
+
+也。项上三椎陷者中也③。颊下逆为大瘢，下牙车为腹满，颤后为胁痛。颊上者，隔上也。</div>
+      
+    
+      <div class="hd-note">【注】①热病气穴：治疗热病的穴。②荣在也：张介宾：“盖既取阳邪于上，仍当补阴于下，故日荣在骶也。”骶，指脊椎末端的尾骶骨，有长强穴。③“项上”句：张介宾：“此取脊椎之大法也。项上三椎者，乃项骨三节，非脊椎也。三椎之下陷者中，方是第一节，穴名大椎。”④大痕：大痕泄，是下痫的一种，症状为腹泻里急后重而茎中痛。</div>
+      
+    
+      <div class="hd-trans"><span class="hd-trans-label">📖 译文</span>治疗热病的瑜穴：第三脊椎下，主治胸中的热病；第四脊椎下，主治隔中的热病；第五脊椎下，主治肝热病；第六脊椎下，主治脾热病；第七脊椎下，主治肾热病。治疗热病，既取上部穴以泻阳邪，又当取下部瑜穴以补阴气，所以在下取尾骶骨处的长强穴。颈项第三椎以下的凹陷中央，是大椎穴。如面颊红色由下上逆到颧骨的，为大疲泄；红色自颊下行至颊车的，为腹部胀满；赤色见于颧骨后部的，为胁肋痛。红色见于颊上的，病在膈上。</div>
+      
+    
+    <p class="mini">💡 本段主要讲述了五脏热病的症状、治疗方法和护理措施，强调了根据五行生克原理推测疾病预后。对现代养生启示：注意观察身体变化，合理饮食，适时调整生活习惯，遵循中医理论进行养生保健。</p>
+    <p class="mini">姚春鹏译本 · 全文含题解/注释/译文 · OCR 识别偶有错字</p>
+  </div>
+</div>
+
+
+<h2 class="sect" id="persp"><span class="sem">🧭</span>五大视角</h2>
+
+
+<div class="pcard"><h3>政治视角</h3><p>美国对古巴的军事打击引发国际关注，古巴民众在迈阿密的小哈瓦那庆祝，而古巴政府誓言抵抗。考公考点包括常识判断中的国际关系、申论素材中的外交政策分析，以及面试题中的对国际冲突的立场和策略。</p></div>
+
+
+
+<div class="pcard"><h3>经济视角</h3><p>美国房地产市场面临挑战，但房价持续上涨。特朗普批评美联储，呼吁降低利率。考公考点包括宏观经济学中的房地产市场分析、审计中的利率和货币政策影响，以及财务和注会中的市场趋势分析。</p></div>
+
+
+
+<div class="pcard"><h3>科技视角</h3><p>AI和机器人领域有新进展，包括AI音乐创作、AI安全防护方案等。考公考点包括AI在音乐创作中的应用、AI安全防护的重要性，以及AI在医疗领域的潜在应用。</p></div>
+
+
+
+<div class="pcard"><h3>文学视角</h3><p>今日无重要文学新闻。</p></div>
+
+
+
+<div class="pcard"><h3>医学视角</h3><p>手术中全程贯彻肌肉保护有助于减少手术创伤，促进患者康复。考公考点包括养生知识中的手术安全性和术后康复，以及医疗管理中的手术技术进步。</p></div>
+
+
+
+<h2 class="sect" id="summary"><span class="sem">📋</span>今日总结</h2>
+<div class="summary-card">美国对古巴的军事打击引发古巴人民的庆祝和美国的否认，同时特朗普引用门罗主义作为攻击理由；美国房地产市场尽管销售下降，但价格持续上涨；特朗普批评美联储是美国的最大敌人；美国投资者在印度监管打击后转向国内预测市场；AI技术在各个领域的发展和应用受到关注，包括AI音乐创作、网络安全、生物技术等；国家统计局发布2025年国内生产总值数据，显示农业、旅游、文化和数字经济对GDP的贡献；公安部提醒企事业单位防范AI攻击；工信部财政部发布公告，内容未公开。</div>
+<div class="footer">每日新闻日报 · 右下角可朗读全文 · 页内 mp3 为新闻播音男声版</div>
+</div>
+<script>
+/* ===== 双画风切换（报纸风/财经风，记住选择） ===== */
+(function(){
+  var KEY='report_theme';
+  function set(t){
+    t=(t==='finance')?'finance':'paper';
+    document.body.classList.toggle('finance',t==='finance');
+    document.body.classList.toggle('paper',t!=='finance');
+    var b=document.getElementById('themeBtn');
+    if(b){b.textContent=t==='finance'?'📰 报纸风':'🎨 财经风';}
+    try{localStorage.setItem(KEY,t);}catch(e){}
+  }
+  var saved='paper';
+  try{saved=localStorage.getItem(KEY)||'paper';}catch(e){}
+  set(saved);
+  window.toggleTheme=function(){
+    set(document.body.classList.contains('finance')?'paper':'finance');
+    return false;
+  };
+})();
+(function(){
+  var KEY="scroll_y:"+location.pathname+location.search;
+  if("scrollRestoration" in history){history.scrollRestoration="manual";}
+  var t=0;
+  function save(){try{sessionStorage.setItem(KEY,String(window.scrollY));}catch(e){}}
+  window.addEventListener("scroll",function(){
+    if(!t){t=setTimeout(function(){t=0;save();},200);}
+  },{passive:true});
+  window.addEventListener("pagehide",save);
+  function restore(){var y=0;try{y=parseInt(sessionStorage.getItem(KEY)||"0",10);}catch(e){}
+    if(y>2){window.scrollTo(0,y);}}
+  restore();
+  window.addEventListener("load",function(){setTimeout(restore,60);setTimeout(restore,500);});
+})();
+/* ===== 朗读 ===== */
+var _ttsOn=false, _lastBlock=null;
+function _pickVoice(){
+  var vs=window.speechSynthesis.getVoices().filter(function(v){return /^zh/i.test(v.lang);});
+  var male=vs.filter(function(v){return /云希|Yunxi|云健|Yunjian|康康|Kangkang|云野|Yunye|男|male/i.test(v.name);});
+  return male[0]||vs[0]||null;
+}
+try{speechSynthesis.getVoices();}catch(e){}
+function _blocks(){
+  var host=document.querySelector(".sheet")||document.body;
+  return [].slice.call(host.children).filter(function(e){
+    if(e.tagName==="SCRIPT"||e.tagName==="STYLE"||e.id==="ttsBtn"||e.id==="themeBtn")return false;
+    return (e.innerText||"").trim().length>1;});
+}
+function _chunks(text){
+  text=(text||"").replace(/🔊\s*朗读|⏹\s*停止/g,"").replace(/\s+/g," ").trim();
+  return text.match(/[^。！？.!]{1,160}(?:[。！？.!]|$)/g)||[];
+}
+function _speakChunks(chunks){
+  speechSynthesis.cancel();
+  chunks.forEach(function(p){
+    var u=new SpeechSynthesisUtterance(p);
+    u.lang="zh-CN";u.rate=1;
+    var v=_pickVoice();if(v){u.voice=v;}
+    speechSynthesis.speak(u);
+  });
+  _ttsOn=true;
+  var btn=document.getElementById("ttsBtn");
+  btn.textContent="⏹ 停止";btn.className="stop";
+  var timer=setInterval(function(){
+    if(!speechSynthesis.speaking&&!speechSynthesis.pending){
+      clearInterval(timer);_ttsOn=false;_lastBlock=null;
+      btn.textContent="🔊 朗读";btn.className="";}
+  },1000);
+}
+function _readFrom(block){
+  var bs=_blocks(),i=bs.indexOf(block);
+  if(i<0){i=0;}
+  var text=bs.slice(i).map(function(e){return e.innerText||"";}).join(" ");
+  _lastBlock=block;
+  _speakChunks(_chunks(text));
+}
+function ttsToggle(){
+  if(!window.speechSynthesis){alert("当前浏览器不支持朗读");return false;}
+  var btn=document.getElementById("ttsBtn");
+  if(_ttsOn){speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    btn.textContent="🔊 朗读";btn.className="";return false;}
+  var sel=(window.getSelection?String(window.getSelection()):"").trim();
+  if(sel){_lastBlock=null;_speakChunks(_chunks(sel));return false;}
+  _readFrom(_blocks()[0]||document.body);
+  return false;
+}
+document.addEventListener("click",function(ev){
+  if(ev.target.closest("a,button,summary"))return;
+  var host=ev.target.closest(".sheet > *");
+  if(!host)return;
+  var bs=_blocks();
+  if(bs.indexOf(host)<0)return;
+  if(_ttsOn&&_lastBlock===host){          /* 再点同一段：停止 */
+    speechSynthesis.cancel();_ttsOn=false;_lastBlock=null;
+    var btn=document.getElementById("ttsBtn");
+    btn.textContent="🔊 朗读";btn.className="";return;
+  }
+  if(_ttsOn){                              /* 朗读中点别的段：换起点 */
+    speechSynthesis.cancel();
+  }
+  _readFrom(host);
+});
+</script>
+</body></html>
